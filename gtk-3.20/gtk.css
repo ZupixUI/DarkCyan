@@ -2431,16 +2431,17 @@ scrollbar.vertical .slider:hover {
 scrollbar.horizontal slider,
 scrollbar.horizontal .slider {
     min-height: 16px;
-    border: solid;
- 	border-image: url("darkelements/scrollbars/slider-horiz.png") 8 2 8 2 / 8px 2px 8px 2px stretch stretch;
+    min-width: 50px;
+    /* poprawka: bez "border: solid" - inaczej GTK dolicza 2x8px obramowania
+       do min-height i suwak ma 32px zamiast 16px (rozciągnięty, pusty środek) */
+    border-image: url("darkelements/scrollbars/slider-horiz.png") 8 2 8 2 / 8px 2px 8px 2px stretch stretch;
     border-width: 8px 2px;
 }
 
 scrollbar.horizontal slider:hover,
 scrollbar.horizontal .slider:hover {
- 	border: solid;
-    border-image: url("darkelements/scrollbars/slider-horiz-active.png") 8 2 8 2 / 8px 2px 8px 2px stretch round;
-    border-width: 8px 2px;; 
+    border-image: url("darkelements/scrollbars/slider-horiz-active.png") 8 2 8 2 / 8px 2px 8px 2px stretch stretch;
+    border-width: 8px 2px;
 }
 
 /*********
@@ -4338,3 +4339,32 @@ dialog.background dialog-vbox.vertical .vertical {
     background: transparent;
 }
 
+
+/*****************************************************************
+ * MATE panel - separator (mate-panel: PanelSeparator)
+ * Zamiast grubej belki: grafika line-v.png (panel poziomy)
+ * albo line-h.png (panel pionowy - PanelToplevel ma klasę .vertical).
+ * Kreska zajmuje 60% grubości panelu, więc skaluje się z jego rozmiarem.
+ * https://github.com/originalseed/darkcold/issues/19
+ *****************************************************************/
+PanelSeparator {
+    border: none;
+    border-image: none;
+    box-shadow: none;
+    background-color: transparent;
+    color: transparent;            /* chowa cienką linię rysowaną przez samo MATE */
+    background-image: url("darkelements/line-v.png");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: 2px 60%;
+    min-width: 12px;
+    margin: 0;
+    padding: 0;
+}
+
+PanelToplevel.vertical PanelSeparator {
+    background-image: url("darkelements/line-h.png");
+    background-size: 60% 2px;
+    min-width: 0;
+    min-height: 12px;
+}
