@@ -234,7 +234,7 @@ combobox button.combo:insensitive {
 /* mouse selection - icon selection*/
 .view.rubberband,
 .rubberband {
-    background-color: alpha (@theme_selected_bg_color, 0.35);
+    background-color: alpha(@theme_selected_bg_color, 0.35);
     border-color: @theme_selected_bg_color;
     border-style: solid;
     border-width: 1px;
@@ -1068,7 +1068,7 @@ menuitem:prelight,
 }
 
 .menuitem .accelerator:insensitive {
-    color: mix (@menu_fg_color, @menu_bg_color, 0.7);
+    color: mix(@menu_fg_color, @menu_bg_color, 0.7);
 }
 
 .menuitem .accelerator {
@@ -1442,7 +1442,7 @@ GtkCheckButton:selected:focus {
 
 .primary-toolbar .toolbar .button *:insensitive,
 .primary-toolbar.toolbar .button *:insensitive {
-    color: shade (@insensitive_fg_color, 0.85);
+    color: shade(@insensitive_fg_color, 0.85);
 }
 
 .primary-toolbar .toolbar .button:hover,
@@ -1699,7 +1699,7 @@ GtkPathBar .button:active:hover {
 }
 
 .sidebar .scrollbar.trough {
-    background-color: shade (@theme_bg_color, 1.02);
+    background-color: shade(@theme_bg_color, 1.02);
 }
 
 .sidebar .radio,
@@ -1725,7 +1725,7 @@ GtkAssistant .sidebar {
     border-style: solid;
     border-color: @inactive_frame_color;
 
-    color: mix (@theme_fg_color, @theme_bg_color, 0.40);
+    color: mix(@theme_fg_color, @theme_bg_color, 0.40);
 
     background-color: @theme_bg_color;
 }
@@ -1912,7 +1912,7 @@ row:selected {
     border-style: solid;
     border-width: 2px;
 
-    border-color: shade (@internal_element_color, 1.40);
+    border-color: shade(@internal_element_color, 1.40);
 
     color: @internal_element_color;
     background-color: @theme_base_color;
@@ -1923,7 +1923,7 @@ row:selected {
     border-width: 2px;
 
     color: @internal_element_color;
-    border-color: shade (@internal_element_color, 1.40);
+    border-color: shade(@internal_element_color, 1.40);
 
     background-color: @theme_base_color;
 }
@@ -1933,9 +1933,9 @@ row:selected {
     border-width: 2px;
 
     color: @internal_element_color;
-    border-color: shade (@internal_element_color, 1.40);
+    border-color: shade(@internal_element_color, 1.40);
 
-    background-color: shade (@theme_bg_color, 1.02);
+    background-color: shade(@theme_bg_color, 1.02);
 }
 
 .expander row:selected,
@@ -2006,13 +2006,13 @@ GtkCalendar.highlight {
 }
 
 .dim-label {
-    color: mix (@theme_fg_color, @theme_bg_color, 0.50);
+    color: mix(@theme_fg_color, @theme_bg_color, 0.50);
 }
 
 .dim-label:focused,
 .dim-label:selected,
 .dim-label:selected:focused {
-    color: mix (@theme_selected_fg_color, @theme_base_color, 0.50);
+    color: mix(@theme_selected_fg_color, @theme_base_color, 0.50);
 }
 
 /**********************

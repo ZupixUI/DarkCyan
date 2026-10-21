@@ -88,7 +88,7 @@ NautilusSearchBar .entry.image {
 
 #nautilus-search-button *:active,
 #nautilus-search-button *:active:prelight {
-    color: darker (@nautilus_cluebar_color);
+    color: darker(@nautilus_cluebar_color);
 }
 
 NautilusFloatingBar {

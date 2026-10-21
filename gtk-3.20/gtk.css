@@ -48,7 +48,7 @@
 @define-color menu_fg_color @theme_text_color;
 
 @define-color menu_combobox_border @theme_selected_bg_color;
-@define-color menu_separator mix (@theme_bg_color, @menu_bg_color, 0.90);
+@define-color menu_separator mix(@theme_bg_color, @menu_bg_color, 0.90);
 
 @define-color theme_tooltip_bg_color #0b0b0d;
 @define-color theme_tooltip_fg_color #eeeeee;
@@ -62,7 +62,7 @@
 @define-color insensitive_fg_color alpha(#717171, 0.50);
 @define-color insensitive_border_color alpha(#717171, 0.50);
 
-@define-color inactive_frame_color shade (@theme_bg_color, 0.8);
+@define-color inactive_frame_color shade(@theme_bg_color, 0.8);
 
 @define-color notebook_border @button_border;
 
@@ -321,8 +321,8 @@ rubberband,
 .rubberband {
     background-color: alpha(@theme_selected_bg_color, 0.35);
     background-image: linear-gradient(to bottom,
-                                      alpha (@theme_selected_bg_color, 0.35),
-                                      alpha (@theme_selected_bg_color, 0.35));
+                                      alpha(@theme_selected_bg_color, 0.35),
+                                      alpha(@theme_selected_bg_color, 0.35));
     border-color: @theme_selected_bg_color;
     border-style: solid;
     border-width: 1px;
@@ -824,8 +824,8 @@ treeview.view.trough:hover,
 treeview.view.trough:selected {
     background-image: -gtk-gradient (linear,
                       left top, left bottom,
-                      from (mix (@trough_gradient_a, @theme_selected_bg_color, 0.25)),
-                      to (mix (@trough_gradient_b, @theme_selected_bg_color, 0.25)));
+                      from (mix(@trough_gradient_a, @theme_selected_bg_color, 0.25)),
+                      to (mix(@trough_gradient_b, @theme_selected_bg_color, 0.25)));
     border-radius: 3px;
     border-width: 1px;
     border-style: solid;
@@ -2539,21 +2539,21 @@ menuitem button.flat:focus {
 menu menuitem:disabled,
 .menu menuitem:disabled {
 
-    color: mix (@menu_fg_color, @menu_bg_color, 0.6);
+    color: mix(@menu_fg_color, @menu_bg_color, 0.6);
 
 }
 
 menu menuitem accelerator:disabled,
 .menu menuitem accelerator:disabled {
-    color: mix (@menu_fg_color, @menu_bg_color, 0.7);
+    color: mix(@menu_fg_color, @menu_bg_color, 0.7);
 }
 
 menuitem accelerator {
-    color: alpha (@menu_fg_color, 0.4);
+    color: alpha(@menu_fg_color, 0.4);
 }
 
 menuitem accelerator:hover {
-    color: alpha (@menu_fg_color, 0.3);
+    color: alpha(@menu_fg_color, 0.3);
 }
 
 menuitem > arrow {
@@ -2720,7 +2720,7 @@ menu > arrow:hover,
 
 menu > arrow:disabled,
 .menu > arrow:disabled {
-    color: mix (@menu_fg_color, @menu_bg_color, 0.6);
+    color: mix(@menu_fg_color, @menu_bg_color, 0.6);
     background-color: transparent;
     background-image: none;
 }
@@ -2830,7 +2830,7 @@ toolbar button {
 }
 
 toolbar:disabled {
-    color: alpha (@theme_fg_color, 0.6);
+    color: alpha(@theme_fg_color, 0.6);
 }
 
 /********************
@@ -3042,7 +3042,7 @@ overlay.osd {
 }
 
 .osd button {
-    border-color: shade (@theme_bg_color, 0.4);
+    border-color: shade(@theme_bg_color, 0.4);
 }
 .osd button:disabled {
     border-color: alpha(@osd_button_border,0.5);
@@ -3050,7 +3050,7 @@ overlay.osd {
 
 .osd button:hover,
 .osd button:checked {
-    border-color: shade (@theme_selected_bg_color, 0.5);
+    border-color: shade(@theme_selected_bg_color, 0.5);
 }
 
 .osd button {
@@ -3167,7 +3167,7 @@ toolbar.osd {
     padding: 5px;
     border-style: solid;
     border-width: 1px;
-    border-color: shade (@theme_bg_color, 0.4);
+    border-color: shade(@theme_bg_color, 0.4);
     border-radius: 2px;
     background-image: linear-gradient(to bottom,
                                       @osd_toolbar_bg_a,
@@ -3197,7 +3197,7 @@ toolbar.osd .linked button:focus:hover:active,
 toolbar.osd .linked button:checked,
 toolbar.osd .linked button:hover:active,
 toolbar.osd .linked button:disabled {
-    border-color: shade (@theme_bg_color, 0.4);
+    border-color: shade(@theme_bg_color, 0.4);
     border-style: solid;
     border-image: none;
     padding: 8px;
@@ -3269,7 +3269,7 @@ toolbar.osd separator {
 }
 /*
 .osd scale trough {
-    border-color: shade (@theme_bg_color, 0.4);
+    border-color: shade(@theme_bg_color, 0.4);
     border-image: none;
     background-color: @osd_scale_trough_bg_color;
 }
@@ -3290,7 +3290,7 @@ toolbar.osd separator {
     color: @osd_fg;
     border-style: solid;
     border-width: 1px;
-    border-color: shade (@theme_bg_color, 0.4);
+    border-color: shade(@theme_bg_color, 0.4);
     border-radius: 2px;
     background-image: linear-gradient(to bottom,
                                       @osd_toolbar_bg_a,
@@ -3319,7 +3319,7 @@ toolbar.osd separator {
 }
 
 .osd popover.background.scale-popup button.flat.image-button:disabled {
-    border-color: alpha (shade(@theme_bg_color, 0.4), 0.0);
+    border-color: alpha(shade(@theme_bg_color, 0.4), 0.0);
     background-image: none;
     background-color: transparent;
 }
@@ -3418,8 +3418,8 @@ assistant .sidebar {
     border-radius: 2px;
     border-style: solid;
     border-color: @gtkassistant_sidebar_border_color;
-    color: mix (@theme_fg_color, @theme_bg_color, 0.40);
-    background-color: shade (@theme_bg_color, 0.97);
+    color: mix(@theme_fg_color, @theme_bg_color, 0.40);
+    background-color: shade(@theme_bg_color, 0.97);
     /* shall we make it like sidebars in general? */
 }
 
@@ -3853,12 +3853,12 @@ infobar:last-child,
 .dim-label,
 .dim-label:hover,
 .dim-label:focus {
-    color: mix (@theme_fg_color, @theme_bg_color, 0.50);
+    color: mix(@theme_fg_color, @theme_bg_color, 0.50);
 }
 
 .dim-label:selected,
 .dim-label:selected:focus {
-    color: mix (@theme_selected_fg_color, @theme_base_color, 0.50);
+    color: mix(@theme_selected_fg_color, @theme_base_color, 0.50);
 }
 
 /**************
@@ -4188,10 +4188,10 @@ stacksidebar.sidebar viewport.frame {
 stacksidebar.sidebar list row.activatable:selected {
     border-style: none;
     border-width: 0px;
-    box-shadow: inset  0px  1px shade (@theme_selected_bg_color, 0.8),
-                inset  1px  0px shade (@theme_selected_bg_color, 0.8),
-                inset -1px  0px shade (@theme_selected_bg_color, 0.8),
-                inset  0px -1px shade (@theme_selected_bg_color, 0.8);
+    box-shadow: inset  0px  1px shade(@theme_selected_bg_color, 0.8),
+                inset  1px  0px shade(@theme_selected_bg_color, 0.8),
+                inset -1px  0px shade(@theme_selected_bg_color, 0.8),
+                inset  0px -1px shade(@theme_selected_bg_color, 0.8);
 }
 
 /* address entry */
@@ -4307,7 +4307,7 @@ dialog scrolledwindow.frame {
 
 /* credits in GtkAbout windows */
 dialog .dialog-vbox scrolledwindow.frame > viewport.view.frame {
-    background-color: shade (@theme_bg_color, 1.04);
+    background-color: shade(@theme_bg_color, 1.04);
 }
 
 dialog scrolledwindow.frame viewport .vertical expander .vertical {
@@ -4320,7 +4320,7 @@ dialog scrolledwindow.frame viewport .vertical expander .vertical {
 
 /* print dialog */
 printdialog.background > box.view.vertical.dialog-vbox {
-    background-color: shade (@theme_bg_color, 1.0);
+    background-color: shade(@theme_bg_color, 1.0);
 }
 
 printdialog.background paper {

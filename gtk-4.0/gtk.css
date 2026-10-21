@@ -47,7 +47,7 @@
 @define-color menu_fg_color @theme_text_color;
 
 @define-color menu_combobox_border @theme_selected_bg_color;
-@define-color menu_separator mix (@theme_bg_color, @menu_bg_color, 0.90);
+@define-color menu_separator mix(@theme_bg_color, @menu_bg_color, 0.90);
 
 @define-color theme_tooltip_bg_color #0b0b0d;
 @define-color theme_tooltip_fg_color #eeeeee;
@@ -61,7 +61,7 @@
 @define-color insensitive_fg_color alpha(#717171, 0.50);
 @define-color insensitive_border_color alpha(#717171, 0.50);
 
-@define-color inactive_frame_color shade (@theme_bg_color, 0.8);
+@define-color inactive_frame_color shade(@theme_bg_color, 0.8);
 
 @define-color notebook_border @button_border;
 
