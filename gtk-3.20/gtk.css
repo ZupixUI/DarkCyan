@@ -1,6 +1,8 @@
 /**
- * DarkCold GTK Theme
- * @author originalseed
+ * DarkCyan GTK Theme (GTK 3.20+)
+ * Fork motywu DarkCold - autor oryginału: originalseed (https://github.com/originalseed/darkcold)
+ * Wersja GTK4: robson-66 (https://github.com/robson-66/DarkCold)
+ * DarkCyan (cyjanowy akcent + poprawki): Zupix
  */
 
 @define-color insensitive_base_color @theme_bg_color;
@@ -10,9 +12,9 @@
 @define-color theme_unfocused_base_color @theme_bg_color;
 @define-color borders #2b2e39;
 @define-color unfocused_borders #2b2e39;
-@define-color warning_color #F27835;
-@define-color error_color #FC4138;
-@define-color success_color #73d216;
+@define-color warning_color #f57900;
+@define-color error_color #cc0000;
+@define-color success_color #4e9a06;
 @define-color placeholder_text_color #A8A8A8;
 @define-color link_color #65d0f0;
 @define-color content_view_bg @theme_bg_color;
@@ -41,7 +43,12 @@
 @define-color theme_bg_color #252525;
 @define-color theme_fg_color @theme_text_color;
 @define-color selected_bg_color #3299BB;
-@define-color selected_fg_color #BAE8F5;
+@define-color selected_fg_color #060A0F; /* ciemny tekst na cyjanowym zaznaczeniu (kontrast 6,1:1) */
+/* kolory, do których odwołują się reguły zaznaczenia, a których wcześniej nie zdefiniowano
+   (GTK używał wtedy białego): */
+@define-color theme_selected_fg_color @selected_fg_color;
+@define-color row_selected_color @selected_fg_color;
+@define-color row_selected_border_color @selected_fg_color;
 @define-color theme_selected_bg_color @selected_bg_color;
 
 @define-color menu_bg_color #555753;
@@ -59,7 +66,7 @@
 @define-color button_raised_linked_shadow alpha(#000000, 0.14);
 
 @define-color insensitive_bg_color alpha(#0b0b0d, 0.0);
-@define-color insensitive_fg_color alpha(#717171, 0.50);
+@define-color insensitive_fg_color alpha(#65d0f0, 0.45); /* przygaszony cyjan (było alpha(#717171, 0.50), kontrast 1,8:1 -> 2,9:1) */
 @define-color insensitive_border_color alpha(#717171, 0.50);
 
 @define-color inactive_frame_color shade(@theme_bg_color, 0.8);
@@ -106,12 +113,6 @@
 @define-color trough_bg_color_b #41433f;
 
 
-/* FIXME: needs dark colors from here */
-@define-color link_color #65d0f0;
-@define-color warning_color #f57900;
-@define-color error_color #cc0000;
-@define-color success_color #4e9a06;
-
 @define-color info_fg_color rgb (181, 171, 156);
 @define-color info_bg_color rgb (252, 252, 189);
 @define-color warning_fg_color rgb (173, 120, 41);
@@ -151,7 +152,7 @@
     -GtkIMHtml-hyperlink-color: @link_color;
     -GtkHTML-link-color: @link_color;
     -WnckTasklist-fade-overlay-rect: 0;
-    outline-color: @focus_border_color;
+    outline-color: currentColor; /* było @focus_border_color – kolor niezdefiniowany, GTK używał tej wartości */
     outline-style: dotted;
     outline-offset: 2px;
     outline-width: 0px; /* disable ugly focus-line */
@@ -188,7 +189,7 @@ window {
 *:disabled {
     background-color: @insensitive_bg_color;
     color: @insensitive_fg_color;
-    text-shadow: 1px 1px @insensitive_text_shadow_color;
+    text-shadow: none; /* było @insensitive_text_shadow_color – kolor niezdefiniowany, GTK używał tej wartości */
     border-color: @insensitive_border_color;
 }
 
@@ -437,16 +438,7 @@ paned > separator.wide:backdrop {
 
 /* displays at end of mouse scrolling */
 overshoot.top {
-    background-image: -gtk-gradient(radial,
-                                    center top, 0,
-                                    center top, 0.5,
-                                    to(@overshoot_bg_color),
-                                    to(rgba(158, 179, 137, 0))),
-                      -gtk-gradient(radial,
-                                    center top, 0,
-                                    center top, 0.6,
-                                    from(rgba(73, 87, 56, 0.17)),
-                                    to(rgba(73, 87, 56, 0)));
+    background-image: none; /* było @overshoot_bg_color – kolor niezdefiniowany, GTK używał tej wartości */
     background-size: 100% 20%, 100% 100%;
     background-repeat: no-repeat;
     background-position: center top;
@@ -456,11 +448,7 @@ overshoot.top {
 }
 
 overshoot.top:backdrop {
-    background-image: -gtk-gradient(radial,
-                                    center top, 0,
-                                    center top, 0.5,
-                                    to(@overshoot_backdrop_bg_color),
-                                    to(rgba(137, 145, 131, 0)));
+    background-image: none; /* było @overshoot_backdrop_bg_color – kolor niezdefiniowany, GTK używał tej wartości */
     background-size: 100% 20%;
     background-repeat: no-repeat;
     background-position: center top;
@@ -470,16 +458,7 @@ overshoot.top:backdrop {
 }
 
 overshoot.bottom {
-    background-image: -gtk-gradient(radial,
-                                    center bottom, 0,
-                                    center bottom, 0.5,
-                                    to(@overshoot_bg_color),
-                                    to(rgba(158, 179, 137, 0))),
-                      -gtk-gradient(radial,
-                                    center bottom, 0,
-                                    center bottom, 0.6,
-                                    from(rgba(73, 87, 56, 0.17)),
-                                    to(rgba(73, 87, 56, 0)));
+    background-image: none; /* było @overshoot_bg_color – kolor niezdefiniowany, GTK używał tej wartości */
     background-size: 100% 20%, 100% 100%;
     background-repeat: no-repeat;
     background-position: center bottom;
@@ -489,11 +468,7 @@ overshoot.bottom {
 }
 
 overshoot.bottom:backdrop {
-    background-image: -gtk-gradient(radial,
-                                    center bottom, 0,
-                                    center bottom, 0.5,
-                                    to(@overshoot_backdrop_bg_color),
-                                    to(rgba(137, 145, 131, 0)));
+    background-image: none; /* było @overshoot_backdrop_bg_color – kolor niezdefiniowany, GTK używał tej wartości */
     background-size: 100% 20%;
     background-repeat: no-repeat;
     background-position: center bottom;
@@ -503,16 +478,7 @@ overshoot.bottom:backdrop {
 }
 
 overshoot.left {
-    background-image: -gtk-gradient(radial,
-                                    left center, 0,
-                                    left center, 0.5,
-                                    to(@overshoot_bg_color),
-                                    to(rgba(158, 179, 137, 0))),
-                      -gtk-gradient(radial,
-                                    left center, 0,
-                                    left center, 0.6,
-                                    from(rgba(73, 87, 56, 0.07)),
-                                    to(rgba(73, 87, 56, 0)));
+    background-image: none; /* było @overshoot_bg_color – kolor niezdefiniowany, GTK używał tej wartości */
     background-size: 20% 100%, 100% 100%;
     background-repeat: no-repeat;
     background-position: left center;
@@ -522,11 +488,7 @@ overshoot.left {
 }
 
 overshoot.left:backdrop {
-    background-image: -gtk-gradient(radial,
-                                    left center, 0,
-                                    left center, 0.5,
-                                    to(@overshoot_backdrop_bg_color),
-                                    to(rgba(137, 145, 131, 0)));
+    background-image: none; /* było @overshoot_backdrop_bg_color – kolor niezdefiniowany, GTK używał tej wartości */
     background-size: 20% 100%;
     background-repeat: no-repeat;
     background-position: left center;
@@ -536,16 +498,7 @@ overshoot.left:backdrop {
 }
 
 overshoot.right {
-    background-image: -gtk-gradient(radial,
-                                    right center, 0,
-                                    right center, 0.5,
-                                    to(@overshoot_bg_color),
-                                    to(rgba(158, 179, 137, 0))),
-                      -gtk-gradient(radial,
-                                    right center, 0,
-                                    right center, 0.6,
-                                    from(rgba(73, 87, 56, 0.07)),
-                                    to(rgba(73, 87, 56, 0)));
+    background-image: none; /* było @overshoot_bg_color – kolor niezdefiniowany, GTK używał tej wartości */
     background-size: 20% 100%, 100% 100%;
     background-repeat: no-repeat;
     background-position: right center;
@@ -555,11 +508,7 @@ overshoot.right {
 }
 
 overshoot.right:backdrop {
-    background-image: -gtk-gradient(radial,
-                                    right center, 0,
-                                    right center, 0.5,
-                                    to(@overshoot_backdrop_bg_color),
-                                    to(rgba(137, 145, 131, 0)));
+    background-image: none; /* było @overshoot_backdrop_bg_color – kolor niezdefiniowany, GTK używał tej wartości */
     background-size: 20% 100%;
     background-repeat: no-repeat;
     background-position: right center;
@@ -659,7 +608,7 @@ image {
 }
 
 image:hover {
-    color: @internal_element_hover_color;
+    color: #ffffff; /* było @internal_element_hover_color – kolor niezdefiniowany, GTK używał tej wartości */
 }
 
 image:selected {
@@ -675,14 +624,14 @@ colorswatch:selected {
     border-width: 1px;
     border-style: solid;
     border-radius: 3px;
-    border-color: @color_swatch_border_color;
+    border-color: currentColor; /* było @color_swatch_border_color – kolor niezdefiniowany, GTK używał tej wartości */
     background-color: transparent;
     background-clip: border-box;
 }
 
 colorswatch:hover,
 colorswatch:selected:hover {
-    border-color: @color_swatch_hover_border_color;
+    border-color: currentColor; /* było @color_swatch_hover_border_color – kolor niezdefiniowany, GTK używał tej wartości */
 }
 
 colorchooser #add-color-button:hover,
@@ -698,14 +647,14 @@ colorchooser #add-color-button:selected:hover {
 
 .color-active-badge.color-light,
 .color-active-badge.color-light:hover {
-    border-color: @color_active_badge_light_border_color;
-    color: @color_active_badge_light_color;
+    border-color: currentColor; /* było @color_active_badge_light_border_color – kolor niezdefiniowany, GTK używał tej wartości */
+    color: #ffffff; /* było @color_active_badge_light_color – kolor niezdefiniowany, GTK używał tej wartości */
 }
 
 .color-active-badge.color-dark,
 .color-active-badge.color-dark:hover {
-    border-color: @color_active_badge_dark_border_color;
-    color: @color_active_badge_dark_color;
+    border-color: currentColor; /* było @color_active_badge_dark_border_color – kolor niezdefiniowany, GTK używał tej wartości */
+    color: #ffffff; /* było @color_active_badge_dark_color – kolor niezdefiniowany, GTK używał tej wartości */
 }
 
 GtkColorEditor colorswatch.color-light:hover,
@@ -793,7 +742,7 @@ row:selected:focus progressbar progress {
 
 row:selected progressbar trough,
 row:selected:focus progressbar trough {
-    border-color: shade(@progressbar_border_color, 0.85);
+    border-color: currentColor; /* było @progressbar_border_color – kolor niezdefiniowany, GTK używał tej wartości */
 }
 
 progressbar.vertical progress {
@@ -822,14 +771,11 @@ row:selected:focus progressbar trough {
 treeview.view.trough,
 treeview.view.trough:hover,
 treeview.view.trough:selected {
-    background-image: -gtk-gradient (linear,
-                      left top, left bottom,
-                      from (mix(@trough_gradient_a, @theme_selected_bg_color, 0.25)),
-                      to (mix(@trough_gradient_b, @theme_selected_bg_color, 0.25)));
+    background-image: none; /* było @trough_gradient_a, @trough_gradient_b – kolor niezdefiniowany, GTK używał tej wartości */
     border-radius: 3px;
     border-width: 1px;
     border-style: solid;
-    border-color: @progressbar_border_color;
+    border-color: currentColor; /* było @progressbar_border_color – kolor niezdefiniowany, GTK używał tej wartości */
     padding: 0px;
 }
 
@@ -1516,7 +1462,7 @@ spinbutton entry{
      * also applies to the progressbar.
      */
     padding: 4px 3px;
-    color: @entry_text_colo
+    color: @entry_text_color; /* była literówka @entry_text_colo (GTK dawał biały) */
 }
 
 
@@ -1600,7 +1546,7 @@ spinbutton.vertical > button:focus:active:last-child {
     border-radius: 0px;
     border-width: 0 0 0 1px;
     border-image: none;
-    border-color: @spinbutton_border_color;
+    border-color: currentColor; /* było @spinbutton_border_color – kolor niezdefiniowany, GTK używał tej wartości */
     padding: 6px;
 }
 
@@ -1672,16 +1618,12 @@ trough,
 trough highlight,
 trough row,
 trough row:hover {
-    background-image: linear-gradient(to bottom,
-                      @trough_gradient_a,
-                      @trough_gradient_b 4px);
+    background-image: none; /* było @trough_gradient_a, @trough_gradient_b – kolor niezdefiniowany, GTK używał tej wartości */
 }
 
 /* Flipped pushed button background for vertical progressbar through and the like */
 trough.vertical {
-    background-image: linear-gradient(to right,
-                      @trough_gradient_a,
-                      @trough_gradient_b 4px);
+    background-image: none; /* było @trough_gradient_a, @trough_gradient_b – kolor niezdefiniowany, GTK używał tej wartości */
 }
 
 /* Prelight button background */
@@ -1983,75 +1925,90 @@ notebook header.top tab+tab:checked {
 	margin-left:-2px;
 }
 
-notebook header.right tab {
-    margin: -1px 0px 0px 0px;
-    padding: 2px 4px 2px 1px;
-    border-width: 1px 0px 1px 1px;
-    border-radius: 0px 3px 3px 0px;
-    background-image: linear-gradient(to left,
-                      @notebook_tab_gradient_a,
-                      @notebook_tab_gradient_b 50%,
-                      @notebook_tab_gradient_c 50%,
-                      @notebook_tab_gradient_d);
+/* Karty na dole, z lewej i z prawej (DarkCyan, 08.11.2026).
+   Te same grafiki co karty górne, przekształcone (darkelements/tabs/):
+   bottom = odbicie w pionie, left = transpozycja, right = obrót o 90° w prawo.
+   Wycinki border-image i szerokości obramowań przeliczone tak samo.
+   Wcześniej te reguły używały kolorów, których motyw nie definiuje
+   (@notebook_tab_gradient_* itd.), więc karty nie miały tła ani podświetlenia. */
+notebook header.bottom {
+    border-bottom: none;
+    border-top: 1px solid #3D3D3D;
 }
-
-notebook header.right tab:checked {
-    padding: 2px 4px 2px 2px;
-    border-width: 1px 0px 1px 0px;
-    border-right-color: @notebook_active_tab_border;
-    background-image: linear-gradient(to left,
-                      @notebook_active_tab_strip_gradient_a,
-                      @notebook_active_tab_strip_gradient_b 3px,
-                      @notebook_active_tab_strip_border_bottom_color 4px,
-                      @notebook_active_tab_gradient_a 4px,
-                      @notebook_active_tab_gradient_b);
+notebook header.left {
+    border-bottom: none;
+    border-right: 1px solid #3D3D3D;
+}
+notebook header.right {
+    border-bottom: none;
+    border-left: 1px solid #3D3D3D;
 }
 
 notebook header.bottom tab {
-    margin: 0px 0px 0px -1px;
-    padding: 0px 2px 4px 2px;
-    border-width: 1px 1px 0px 1px;
-    border-radius: 0px 0px 3px 3px;
-    background-image: linear-gradient(to top,
-                      @notebook_tab_gradient_a,
-                      @notebook_tab_gradient_b 50%,
-                      @notebook_tab_gradient_c 50%,
-                      @notebook_tab_gradient_d);
+    padding: 0 4px 2px 4px;
+    border: solid;
+    background-image: url("darkelements/tabs/bottom.png");
+    border-image: url("darkelements/tabs/bottom-border.png") 0 2 2 2 / 0 2px 2px 2px stretch stretch;
+    border-width: 0 1px 2px 2px;
+    background-size: 100% 100%;
 }
-
+notebook header.bottom tab+tab {
+    border-image: url("darkelements/tabs/bottom-border.png") 0 2 2 0 / 0 2px 2px 0 stretch stretch;
+    border-width: 0 1px 2px 0;
+}
 notebook header.bottom tab:checked {
-    padding: 1px 2px 4px 2px;
-    border-width: 0px 1px 0px 1px;
-    border-bottom-color: @notebook_active_tab_border;
-    background-image: linear-gradient(to top,
-                      @notebook_active_tab_strip_gradient_a,
-                      @notebook_active_tab_strip_gradient_b 3px,
-                      @notebook_active_tab_strip_border_bottom_color 4px,
-                      @notebook_active_tab_gradient_a 4px,
-                      @notebook_active_tab_gradient_b);
+    padding: 1px 4px 3px 4px;
+    background-image: url("darkelements/tabs/bottom-active.png");
+    border-image: url("darkelements/tabs/bottom-active-border.png") 0 2 2 2 / 0 2px 2px 2px stretch stretch;
+    border-width: 0 2px 2px 2px;
+    margin-right: -1px;
+}
+notebook header.bottom tab+tab:checked {
+    margin-left: -2px;
 }
 
 notebook header.left tab {
-    margin: -1px 0px 0px 0px;
-    padding: 2px 1px 2px 4px;
-    border-width: 1px 1px 1px 0px;
-    border-radius: 3px 0px 0px 3px;
-    background-image: linear-gradient(to right,
-                      @notebook_tab_gradient_a,
-                      @notebook_tab_gradient_b 50%,
-                      @notebook_tab_gradient_c 50%,
-                      @notebook_tab_gradient_d);
+    padding: 3px 6px 3px 6px;
+    border: solid;
+    background-image: url("darkelements/tabs/left.png");
+    border-image: url("darkelements/tabs/left-border.png") 2 0 2 2 / 2px 0 2px 2px stretch stretch;
+    border-width: 2px 0 1px 2px;
+    background-size: 100% 100%;
+}
+notebook header.left tab+tab {
+    border-image: url("darkelements/tabs/left-border.png") 0 0 2 2 / 0 0 2px 2px stretch stretch;
+    border-width: 0 0 1px 2px;
+}
+notebook header.left tab:checked {
+    background-image: url("darkelements/tabs/left-active.png");
+    border-image: url("darkelements/tabs/left-active-border.png") 2 0 2 2 / 2px 0 2px 2px stretch stretch;
+    border-width: 2px 0 2px 2px;
+    margin-bottom: -1px;
+}
+notebook header.left tab+tab:checked {
+    margin-top: -2px;
 }
 
-notebook header.left tab:checked {
-    border-width: 1px 0px 1px 0px;
-    border-left-color: @notebook_active_tab_border;
-    background-image: linear-gradient(to right,
-                      @notebook_active_tab_strip_gradient_a,
-                      @notebook_active_tab_strip_gradient_b 3px,
-                      @notebook_active_tab_strip_border_bottom_color 4px,
-                      @notebook_active_tab_gradient_a 4px,
-                      @notebook_active_tab_gradient_b);
+notebook header.right tab {
+    padding: 3px 6px 3px 6px;
+    border: solid;
+    background-image: url("darkelements/tabs/right.png");
+    border-image: url("darkelements/tabs/right-border.png") 2 2 2 0 / 2px 2px 2px 0 stretch stretch;
+    border-width: 2px 2px 1px 0;
+    background-size: 100% 100%;
+}
+notebook header.right tab+tab {
+    border-image: url("darkelements/tabs/right-border.png") 0 2 2 0 / 0 2px 2px 0 stretch stretch;
+    border-width: 0 2px 1px 0;
+}
+notebook header.right tab:checked {
+    background-image: url("darkelements/tabs/right-active.png");
+    border-image: url("darkelements/tabs/right-active-border.png") 2 2 2 0 / 2px 2px 2px 0 stretch stretch;
+    border-width: 2px 2px 2px 0;
+    margin-bottom: -1px;
+}
+notebook header.right tab+tab:checked {
+    margin-top: -2px;
 }
 
 /* close button styling */
@@ -2288,7 +2245,7 @@ combobox .popup menu menuitem:hover cellview {
  **************/
 
 scrollbar {
-    border-color: @scrollbar_trough_border_color;
+    border-color: currentColor; /* było @scrollbar_trough_border_color – kolor niezdefiniowany, GTK używał tej wartości */
     -GtkScrollbar-has-backward-stepper: true;
     -GtkScrollbar-has-forward-stepper: true;
     background-image: none;
@@ -2309,7 +2266,7 @@ scrollbar trough {
 
 scrolledwindow junction {
     background-image: none;
-    background-color: @scrollbars_junction_bg_color;
+    background-color: transparent; /* było @scrollbars_junction_bg_color – kolor niezdefiniowany, GTK używał tej wartości */
 }
 
 scrollbar.horizontal trough {
@@ -2708,13 +2665,7 @@ menu > arrow.bottom,
 
 menu > arrow:hover,
 .menu > arrow:hover {
-    background-image: -gtk-gradient (linear,
-                      left top,
-                      left bottom,
-                      from (@menubar_menuitem_hover_gradient_a),
-                      color-stop (0.50, @menubar_menuitem_hover_gradient_b),
-                      color-stop (0.50, @menubar_menuitem_hover_gradient_c),
-                      to (@menubar_menuitem_hover_gradient_d));
+    background-image: none; /* było @menubar_menuitem_hover_gradient_a, @menubar_menuitem_hover_gradient_b, @menubar_menuitem_hover_gradient_c, @menubar_menuitem_hover_gradient_d – kolor niezdefiniowany, GTK używał tej wartości */
     color: @theme_text_color;
 }
 
@@ -2866,10 +2817,7 @@ toolbar.primary-toolbar:disabled {
 
 /* progressbars on primary toolbar entries are special */
 toolbar.primary-toolbar entry progress {
-    background-image: -gtk-gradient (linear,
-                      left top, left bottom,
-                      from (@trough_gradient_a),
-                      to (@trough_gradient_b));
+    background-image: none; /* było @trough_gradient_a, @trough_gradient_b – kolor niezdefiniowany, GTK używał tej wartości */
     border-width: 1px;
     border-radius: 2px;
     border-style: solid;
@@ -2941,26 +2889,18 @@ placessidebar.sidebar.frame viewport.frame list row.activatable.sidebar-row:sele
 placessidebar.sidebar.frame viewport.frame list row.activatable.sidebar-row:selected:hover,
 dialog filechooser placessidebar.sidebar.frame viewport.frame list row.activatable.sidebar-row:selected,
 dialog filechooser placessidebar.sidebar.frame viewport.frame list row.activatable.sidebar-row:selected:hover {
+    /* pełne zaznaczenie, jak w listach (cyjan + ciemny tekst).
+       Wcześniej tło szło z gradientu niezdefiniowanych @menubar_menuitem_hover_gradient_*,
+       więc go nie było, a ciemny tekst zaznaczenia ginął na ciemnym tle. */
     border-style: none;
+    background-image: none;
+    background-color: @theme_selected_bg_color;
     color: @theme_selected_fg_color;
-    background-image: -gtk-gradient (linear,
-                      left top,
-                      left bottom,
-                      from (@menubar_menuitem_hover_gradient_a),
-                      color-stop (0.50, @menubar_menuitem_hover_gradient_b),
-                      color-stop (0.50, @menubar_menuitem_hover_gradient_c),
-                      to (@menubar_menuitem_hover_gradient_d));
 }
 
 placessidebar.sidebar.frame viewport.frame list row.activatable.sidebar-row:hover,
 dialog filechooser placessidebar.sidebar.frame viewport.frame list row.activatable.sidebar-row:hover {
-    background-image: linear-gradient(to bottom,
-                      shade(@button_active_gradient_a, 1.20),
-                      shade(@button_active_gradient_b, 1.20) 3px,
-                      shade(@button_active_gradient_c, 1.20) 4px,
-                      shade(@button_active_gradient_d, 1.20) 50%,
-                      shade(@button_active_gradient_e, 1.20) 50%,
-                      shade(@button_active_gradient_f, 1.20));
+    background-image: none; /* było @button_active_gradient_a, @button_active_gradient_b, @button_active_gradient_c, @button_active_gradient_d, @button_active_gradient_e, @button_active_gradient_f – kolor niezdefiniowany, GTK używał tej wartości */
     background-color: transparent;
 }
 
@@ -3014,8 +2954,8 @@ placesview stack frame,
  *******/
 
 .background.osd {
-    color: @osd_fg;
-    background-color: @osd_bg;
+    color: #ffffff; /* było @osd_fg – kolor niezdefiniowany, GTK używał tej wartości */
+    background-color: transparent; /* było @osd_bg – kolor niezdefiniowany, GTK używał tej wartości */
 }
 
 overlay.osd {
@@ -3045,7 +2985,7 @@ overlay.osd {
     border-color: shade(@theme_bg_color, 0.4);
 }
 .osd button:disabled {
-    border-color: alpha(@osd_button_border,0.5);
+    border-color: currentColor; /* było @osd_button_border – kolor niezdefiniowany, GTK używał tej wartości */
 }
 
 .osd button:hover,
@@ -3055,13 +2995,10 @@ overlay.osd {
 
 .osd button {
     padding: 6px;
-    background-image: linear-gradient(to bottom,
-                                      @osd_button_bg_a,
-                                      @osd_button_bg_b 68%,
-                                      @osd_button_bg_c);
-    color: @osd_button_fg;
-    text-shadow: 0 -1px @osd_button_shadow;
-    -gtk-icon-shadow: 0 -1px @osd_button_shadow;
+    background-image: none; /* było @osd_button_bg_a, @osd_button_bg_b, @osd_button_bg_c – kolor niezdefiniowany, GTK używał tej wartości */
+    color: #ffffff; /* było @osd_button_fg – kolor niezdefiniowany, GTK używał tej wartości */
+    text-shadow: none; /* było @osd_button_shadow – kolor niezdefiniowany, GTK używał tej wartości */
+    -gtk-icon-shadow: none; /* było @osd_button_shadow – kolor niezdefiniowany, GTK używał tej wartości */
 }
 
 button.osd {
@@ -3076,7 +3013,7 @@ button.osd:checked {
 button.osd,
 button.osd:hover,
 button.osd:checked {
-    background-color: shade(@osd_bg, 1.10);
+    background-color: transparent; /* było @osd_bg – kolor niezdefiniowany, GTK używał tej wartości */
 }
 
 button.osd {
@@ -3097,13 +3034,13 @@ button.osd:focus:hover:active {
 button.osd:disabled,
 .osd button:disabled {
     background-image: none;
-    background-color: @osd_button_bg_insensitive;
+    background-color: transparent; /* było @osd_button_bg_insensitive – kolor niezdefiniowany, GTK używał tej wartości */
 }
 
 button.osd:checked:disabled,
 .osd button:checked:disabled {
     background-image: none;
-    background-color: @osd_button_bg_insensitive_active;
+    background-color: transparent; /* było @osd_button_bg_insensitive_active – kolor niezdefiniowany, GTK używał tej wartości */
 }
 
 button.osd:hover:active,
@@ -3112,25 +3049,22 @@ button.osd:checked,
 button.osd:checked:hover,
 .osd button:checked,
 .osd button:checked:hover {
-    color: @osd_button_fg_active;
+    color: #ffffff; /* było @osd_button_fg_active – kolor niezdefiniowany, GTK używał tej wartości */
 }
 
 button.osd:disabled,
 button.osd:checked:disabled,
 .osd button:disabled,
 .osd button:checked:disabled {
-    color: @osd_button_fg_insensitive;
+    color: #ffffff; /* było @osd_button_fg_insensitive – kolor niezdefiniowany, GTK używał tej wartości */
     text-shadow: none;
     -gtk-icon-shadow: none;
 }
 
 button.osd:hover,
 .osd button:hover {
-    color: @osd_button_fg_hover;
-    background-image: linear-gradient(to bottom,
-                                      @osd_button_bg_hover_a,
-                                      @osd_button_bg_hover_b 68%,
-                                      @osd_button_bg_hover_c);
+    color: #ffffff; /* było @osd_button_fg_hover – kolor niezdefiniowany, GTK używał tej wartości */
+    background-image: none; /* było @osd_button_bg_hover_a, @osd_button_bg_hover_b, @osd_button_bg_hover_c – kolor niezdefiniowany, GTK używał tej wartości */
     border-image: none;
 }
 
@@ -3140,10 +3074,7 @@ button.osd:focus:hover:active,
 .osd button:checked,
 .osd button:checked:hover,
 .osd GtkMenuButton.menu-button:checked {
-    background-image: linear-gradient(to bottom,
-                                      @osd_button_bg_active_a,
-                                      @osd_button_bg_active_b 20%,
-                                      @osd_button_bg_active_c);
+    background-image: none; /* było @osd_button_bg_active_a, @osd_button_bg_active_b, @osd_button_bg_active_c – kolor niezdefiniowany, GTK używał tej wartości */
 }
 
 .osd .linked button:checked:first-child {
@@ -3156,23 +3087,20 @@ button.osd:focus:hover:active,
 
 .osd GtkMenuButton.menu-button:checked {
     background-color: transparent;
-    border-color: @osd_button_border;
-    color: @osd_button_fg_active;
-    text-shadow: 0 -1px @osd_button_shadow;
+    border-color: currentColor; /* było @osd_button_border – kolor niezdefiniowany, GTK używał tej wartości */
+    color: #ffffff; /* było @osd_button_fg_active – kolor niezdefiniowany, GTK używał tej wartości */
+    text-shadow: none; /* było @osd_button_shadow – kolor niezdefiniowany, GTK używał tej wartości */
 }
 
 toolbar.osd {
-    color: @osd_fg;
+    color: #ffffff; /* było @osd_fg – kolor niezdefiniowany, GTK używał tej wartości */
     text-shadow: 0 1px @osd_text_shadow;
     padding: 5px;
     border-style: solid;
     border-width: 1px;
     border-color: shade(@theme_bg_color, 0.4);
     border-radius: 2px;
-    background-image: linear-gradient(to bottom,
-                                      @osd_toolbar_bg_a,
-                                      @osd_toolbar_bg_b 63%,
-                                      @osd_toolbar_bg_c);
+    background-image: none; /* było @osd_toolbar_bg_a, @osd_toolbar_bg_b, @osd_toolbar_bg_c – kolor niezdefiniowany, GTK używał tej wartości */
     background-color: transparent;
     -GtkToolbar-button-relief: normal;
 }
@@ -3206,17 +3134,11 @@ toolbar.osd .linked button:disabled {
 
 toolbar.osd button:checked,
 toolbar.osd button:checked:hover {
-    background-image: linear-gradient(to bottom,
-                                      @osd_button_bg_active_a,
-                                      @osd_button_bg_active_b 20%,
-                                      @osd_button_bg_active_c);
+    background-image: none; /* było @osd_button_bg_active_a, @osd_button_bg_active_b, @osd_button_bg_active_c – kolor niezdefiniowany, GTK używał tej wartości */
 }
 
 toolbar.osd button:hover {
-    background-image: linear-gradient(to bottom,
-                                      @osd_button_bg_hover_a,
-                                      @osd_button_bg_hover_b 68%,
-                                      @osd_button_bg_hover_c);
+    background-image: none; /* było @osd_button_bg_hover_a, @osd_button_bg_hover_b, @osd_button_bg_hover_c – kolor niezdefiniowany, GTK używał tej wartości */
 }
 
 toolbar.osd button:first-child,
@@ -3226,7 +3148,7 @@ toolbar.osd button:hover:active:first-child,
 toolbar.osd button:focus:hover:active:first-child {
     border-radius: 3px 0 0 3px;
     border-width: 1px 0 1px 1px;
-    box-shadow: inset -1px 0 @osd_button_inset;
+    box-shadow: none; /* było @osd_button_inset – kolor niezdefiniowany, GTK używał tej wartości */
 }
 
 toolbar.osd button:last-child,
@@ -3255,17 +3177,17 @@ toolbar.osd GtkToolButton:first-child button {
 }
 
 toolbar.osd separator {
-    color: shade(@osd_lowlight, 0.80);
+    color: #ffffff; /* było @osd_lowlight – kolor niezdefiniowany, GTK używał tej wartości */
 }
 
 /* used by gnome-settings-daemon's media-keys OSD */
 .osd trough {
-    background-color: @osd_trough_bg;
+    background-color: transparent; /* było @osd_trough_bg – kolor niezdefiniowany, GTK używał tej wartości */
     border-width: 0;
 }
 
 .osd progressbar {
-    background-color: @osd_fg;
+    background-color: transparent; /* było @osd_fg – kolor niezdefiniowany, GTK używał tej wartości */
 }
 /*
 .osd scale trough {
@@ -3365,7 +3287,7 @@ progressbar .osd {
 
 .osd view,
 .osd.view {
-    background-color: @osd_view_bg;
+    background-color: transparent; /* było @osd_view_bg – kolor niezdefiniowany, GTK używał tej wartości */
 }
 /**
 .osd scrollbar trough {
@@ -3398,9 +3320,9 @@ progressbar .osd {
 .osd .page-thumbnail {
     border-style: solid;
     border-width: 1px;
-    border-color: @osd_lowlight;
+    border-color: currentColor; /* było @osd_lowlight – kolor niezdefiniowany, GTK używał tej wartości */
     /* when there's no pixbuf yet */
-    background-color: @osd_bg;
+    background-color: transparent; /* było @osd_bg – kolor niezdefiniowany, GTK używał tej wartości */
 }
 
 /****************
@@ -3417,7 +3339,7 @@ assistant .sidebar {
     border-width: 1px;
     border-radius: 2px;
     border-style: solid;
-    border-color: @gtkassistant_sidebar_border_color;
+    border-color: currentColor; /* było @gtkassistant_sidebar_border_color – kolor niezdefiniowany, GTK używał tej wartości */
     color: mix(@theme_fg_color, @theme_bg_color, 0.40);
     background-color: shade(@theme_bg_color, 0.97);
     /* shall we make it like sidebars in general? */
@@ -3636,21 +3558,21 @@ row:selected:focus,
 row:selected:hover,
 row:selected:focus:hover,
 .cell:selected:hover {
-    background-image: -gtk-gradient (linear,
-                      left top,
-                      left bottom,
-                      from (@menubar_menuitem_hover_gradient_a),
-                      to (@menubar_menuitem_hover_gradient_d));
+    background-image: none; /* było @menubar_menuitem_hover_gradient_a, @menubar_menuitem_hover_gradient_d – kolor niezdefiniowany, GTK używał tej wartości */
 }
 
 row:hover,
 row:hover:focus,
 .cell:hover {
-    background-image: -gtk-gradient (linear,
-                      left top,
-                      left bottom,
-                      from (shade(@menubar_menuitem_hover_gradient_a, 1.2)),
-                      to (shade(@menubar_menuitem_hover_gradient_d, 1.3)));
+    background-image: none; /* było @menubar_menuitem_hover_gradient_a, @menubar_menuitem_hover_gradient_d – kolor niezdefiniowany, GTK używał tej wartości */
+}
+
+/* Wiersz listy pod kursorem: delikatna cyjanowa poświata (10%). Wcześniej podświetlenie szło
+   z gradientu niezdefiniowanych kolorów, więc go nie było. Zaznaczony wiersz zostaje bez zmian. */
+row:hover:not(:selected),
+row:hover:focus:not(:selected),
+.cell:hover:not(:selected) {
+    background-color: alpha(#65d0f0, 0.10);
 }
 
 .cell {
@@ -3725,8 +3647,8 @@ expander row:selected,
 expander row:selected:focus {
     border-style: solid;
     border-width: 1px;
-    border-color: @expander_row_selected_border_color;
-    color: @expander_row_selected_color;
+    border-color: currentColor; /* było @expander_row_selected_border_color – kolor niezdefiniowany, GTK używał tej wartości */
+    color: #ffffff; /* było @expander_row_selected_color – kolor niezdefiniowany, GTK używał tej wartości */
     background-color: @theme_selected_bg_color;
 }
 
@@ -3814,11 +3736,7 @@ entry.error:focus,
 
 }
 
-infobar:last-child,
-.info:last-child,
-.warning:last-child,
-.question:last-child,
-.error:last-child {
+infobar:last-child {
     /* only apply a border on the last infobar if
      * there's more than one packed in */
     border-bottom-width: 1px;
@@ -3922,7 +3840,7 @@ headerbar button.titlebutton,
     border-width: 0px;
     border-radius: 7px 7px 0 0;
     border-style: solid;
-    box-shadow: 0 0 0 1px @wm_border, 0 2px 8px 3px @wm_shadow;
+    box-shadow: none; /* było @wm_border – kolor niezdefiniowany, GTK używał tej wartości */
     margin: 10px;
 }
 
@@ -3944,8 +3862,8 @@ decoration:backdrop {
 .solid-csd decoration {
     border-radius: 0;
     margin: 4px;
-    background-color: @wm_bg_a;
-    border: solid 1px @wm_csd_solid_border_color;
+    background-color: transparent; /* było @wm_bg_a – kolor niezdefiniowany, GTK używał tej wartości */
+    border: solid 1px currentColor; /* było @wm_csd_solid_border_color – kolor niezdefiniowany, GTK używał tej wartości */
     box-shadow: none;
 }
 
@@ -4367,4 +4285,48 @@ PanelToplevel.vertical PanelSeparator {
     background-size: 60% 2px;
     min-width: 0;
     min-height: 12px;
+}
+
+/* Wyłączona lista rozwijana: tekst rysuje element komórki (cellview/.cell), który miał na sztywno
+   zwykły kolor tekstu i ignorował stan przycisku – przygaszamy go jak inne wyłączone elementy. */
+combobox button.combo:disabled cellview,
+combobox button.combo:disabled .cell {
+    color: @insensitive_fg_color;
+}
+
+/* ==== Paski informacyjne: kolorowy tekst bez tła (08.11.2026) ====
+   Wcześniej: GTK3 – kolory z jasnego motywu (błąd 2,1:1), GTK4 – wszystko białe.
+   Kolory: informacja #65d0f0, ostrzeżenie #f0b040, pytanie #a99cf0, błąd #ff6b6b */
+infobar.info,
+infobar.info > revealer > box { /* informacja: kolorowy tekst, bez tła */
+    background-color: transparent;
+    color: #65d0f0;
+}
+infobar.warning,
+infobar.warning > revealer > box { /* ostrzeżenie: kolorowy tekst, bez tła */
+    background-color: transparent;
+    color: #f0b040;
+}
+infobar.question,
+infobar.question > revealer > box { /* pytanie: kolorowy tekst, bez tła */
+    background-color: transparent;
+    color: #a99cf0;
+}
+infobar.error,
+infobar.error > revealer > box { /* błąd: kolorowy tekst, bez tła */
+    background-color: transparent;
+    color: #ff6b6b;
+}
+
+/* Napisy oznaczone przez program jako błąd / ostrzeżenie / sukces (np. „Level too low”
+   w gtk4-widget-factory) – kolory jak w paskach informacyjnych. Wcześniej zwykły cyjan,
+   a do tego przypadkowe podkreślenie z reguły dla ostatniego paska informacyjnego. */
+label.error {
+    color: #ff6b6b;
+}
+label.warning {
+    color: #f0b040;
+}
+label.success {
+    color: #73d216;
 }

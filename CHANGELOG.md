@@ -1,0 +1,56 @@
+# DarkCyan – historia zmian
+
+Numeracja `X.Y.Z`: **Z** – drobna poprawka, **Y** – zmiana lub nowość w wyglądzie,
+**X** – duża przebudowa. Aktualny numer jest w pliku `VERSION`.
+
+Wersje **0.x** to rozwój: motyw jest dopracowywany i wciąż mogą się w nim zmieniać rzeczy.
+**1.0.0** będzie wtedy, gdy motyw zostanie uznany za skończony; potem `1.0.x` – poprawki błędów.
+
+> 12.11.2026 numeracja została zmieniona: wydania z 8–12 listopada miały wcześniej numery
+> 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
+> 1.2.2 → 0.6.2). Zawartość wydań się nie zmieniła.
+
+## 0.4.0 – 2026-11-08
+
+Pierwsze wydanie z plikiem `VERSION` (jako 1.0.0, przenumerowane na 0.4.0). Obejmuje pracę z 7–8 listopada 2026.
+
+### Wygląd
+- **Zaznaczenie:** ciemny tekst `#060A0F` na cyjanowym tle `#3299BB` (kontrast 3,3:1 → 6,1:1),
+  w GTK2, GTK3 i GTK4. Wcześniej tekst był przypadkowo biały, bo motyw nie definiował jego koloru.
+- **Wyłączone elementy:** przygaszony cyjan zamiast prawie niewidocznego szarego (1,8:1 → 2,9:1);
+  przygaszana jest też wyłączona lista rozwijana.
+- **Karty na dole i z boków** (GTK3, GTK4): tło i podświetlenie aktywnej karty, jak u góry;
+  karty boczne z gradientem na całej szerokości.
+- **Paski informacyjne:** kolorowy tekst czytelny na ciemnym tle – informacja `#65D0F0`,
+  ostrzeżenie `#F0B040`, pytanie `#A99CF0`, błąd `#FF6B6B` (w GTK4 wcześniej wszystkie białe).
+- **Napisy błąd / ostrzeżenie / sukces** w oknach programów: czerwony, bursztynowy, zielony;
+  usunięte przypadkowe podkreślenie.
+- **Wiersz listy pod kursorem:** delikatna cyjanowa poświata (wcześniej brak podświetlenia).
+- **Pasek boczny okna plików:** zaznaczony folder czytelny (pełne zaznaczenie jak w listach).
+- **Ramki okien Marco i Xfwm4:** przyciski przemalowane na cyjan; tytuł nieaktywnego okna Xfwm4
+  czytelny (przygaszony cyjan zamiast `#303030`).
+
+### Poprawki
+- GTK4: poziomy pasek przewijania (suwak miał 32 px i pusty środek).
+- GTK4: pole liczbowe z tłem i ramką; odstępy w pasku menu; otwarta pozycja menu jak w GTK3.
+- GTK3: literówka w kolorze tekstu pola liczbowego.
+- Ok. 120 odwołań do kolorów, których motyw nie definiował (spadek po DarkCold), zastąpione
+  jawnymi wartościami – wygląd bez zmian, ale nic już nie zależy od przypadku.
+- Marco: usunięty niepasujący plik `metacity-theme-3.xml` (z motywu Arc), przez który Marco przy
+  każdym starcie zgłaszał błąd wczytania motywu.
+- `index.theme` w pełnym formacie – DarkCyan widoczny w *Wygląd → Motyw* (MATE).
+- Porządki: zdublowane definicje kolorów, nieużywane zmienne, stary fallback `gtk-3.0` w kolorach
+  DarkCyan, nowe README.
+
+## 0.3.0 – 2026-10-21
+- Składnia funkcji kolorów bez spacji przed nawiasem (`mix(`, `shade(`) – koniec ostrzeżeń
+  `Theme parser error` w aplikacjach GTK4.
+
+## 0.2.0 – 2026-10-02
+- GTK3: poziomy pasek przewijania (suwak rozciągnięty, z pustym środkiem).
+- Panel MATE: separatory jako cienka linia, poprawne przy panelu poziomym i pionowym
+  ([darkcold#19](https://github.com/originalseed/darkcold/issues/19)).
+
+## 0.1.0 – 2026-09-29
+- Fork motywu DarkCold (wersja z GTK4 od robson-66): niebieski akcent zamieniony na cyjan
+  w CSS i w 143 grafikach PNG, nowa nazwa DarkCyan.

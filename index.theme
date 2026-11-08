@@ -1,4 +1,13 @@
-[X-GNOME-Metatheme]
+[Desktop Entry]
+Type=X-GNOME-Metatheme
 Name=DarkCyan
-Comment=Ciemny motyw
+Comment=Ciemny motyw z cyjanowym akcentem (fork DarkCold)
+Comment[pl]=Ciemny motyw z cyjanowym akcentem (fork DarkCold)
+Comment[en]=Dark theme with a cyan accent (fork of DarkCold)
 Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=DarkCyan
+MetacityTheme=DarkCyan
+IconTheme=mate
+CursorTheme=mate

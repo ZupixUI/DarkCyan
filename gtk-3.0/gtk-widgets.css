@@ -104,7 +104,7 @@ spinbutton:not(.vertical) > button + button {
 
 spinbutton:not(.vertical) > button:hover:not(:active),
 spinbutton:not(.vertical) > button:hover + button {
-  box-shadow: inset 1px 0 #cfd6e6; }
+  box-shadow: inset 1px 0 #cfe1e7; }
 
 spinbutton:not(.vertical) > button:first-child:hover:not(:active),
 spinbutton:not(.vertical) > button.up:dir(rtl):hover:not(:active),
@@ -633,7 +633,7 @@ GtkScrolledWindow.frame {
 	background-size: 100% 100%;
 	background-image: -gtk-gradient (linear,
                                     0 0, 0 1,
-                                    color-stop(0, #0D479F),
+                                    color-stop(0, #0D779F),
                                     color-stop(0.5, #000000),
 									color-stop(1, #252525)
 						);
@@ -1743,7 +1743,7 @@ GtkSwitch.trough:active{
     border-image: url("darkelements/border-passive.png") 2 2 2 2 / 2px 2px 2px 2px stretch;
     background-image:none;
     border-width: 2px;
-    background-color: #4A90D9;
+    background-color: #4AB6D9;
     color:#000000;
 	background-size: 100% 100%;
 }
@@ -1751,7 +1751,7 @@ GtkSwitch.trough{
 	border: solid;
     border-image: url("darkelements/border-passive.png") 2 2 2 2 / 2px 2px 2px 2px stretch;
     border-width: 2px;
-    background-color: #4A90D9;
+    background-color: #4AB6D9;
     color:#000000;
     background-image:none;
 }

@@ -1,11 +1,11 @@
 <?xml version="1.0"?>
 <metacity_theme>
 <info>
-  <name>DarkCold</name>
+  <name>DarkCyan</name>
   <author>OriginalSeed</author>
   <copyright>GPL</copyright>
   <date>Jun, 2011</date>
-  <description>ColdDark based on RoyaleVSQ Black</description>
+  <description>DarkCyan (fork DarkCold), based on RoyaleVSQ Black</description>
 </info>
 
 <constant name="IconTitleSpacing" value="0"/>

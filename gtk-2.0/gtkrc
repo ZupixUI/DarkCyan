@@ -49,7 +49,7 @@ style "default"{
 	fg[PRELIGHT]		= "#65d0f0"
 	fg[ACTIVE]		= "#65d0f0"
 	fg[SELECTED]		= "#909090"
-	fg[INSENSITIVE]		= "#909090"
+	fg[INSENSITIVE]		= "#427280" # przygaszony cyjan: #65d0f0 45% na #252525 (bylo #909090)
 
 	bg[NORMAL]		= "#252525"
 	bg[PRELIGHT]		= "#060A0F"
@@ -66,8 +66,8 @@ style "default"{
 	text[NORMAL]		= "#65d0f0"
 	text[PRELIGHT]		= "#65d0f0"
 	text[ACTIVE]		= "#65d0f0"
-	text[SELECTED]		= "#BAE8F5"
-	text[INSENSITIVE]	= "#606060"
+	text[SELECTED]		= "#060A0F" # ciemny tekst na cyjanowym zaznaczeniu (kontrast 6,1:1)
+	text[INSENSITIVE]	= "#316374" # przygaszony cyjan: #65d0f0 45% na #060A0F (bylo #606060)
 
 	engine "pixmap"{
 		image{
