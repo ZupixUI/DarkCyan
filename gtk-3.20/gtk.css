@@ -3387,6 +3387,13 @@ switch slider {
 	box-shadow: none;
 }
 
+/* GTK 3.24 rysuje na przełączniku własne symbole „I” / „O” (węzły image).
+   Napisy ON/OFF są już w grafice tła, więc symbole chowamy – inaczej „O”
+   nachodzi na napis „OFF”. GTK4 tych symboli nie rysuje. */
+switch image {
+    -gtk-icon-transform: scale(0);
+}
+
 switch slider:disabled {
 
 }
