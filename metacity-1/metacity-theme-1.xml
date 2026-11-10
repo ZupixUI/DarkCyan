@@ -45,12 +45,12 @@
 
 <draw_ops name="title-text-focused">
   <title color="#000000" x="(width - title_width) / 2 +1" y="(height - title_height) / 2 + 1"/>
-  <title color="#ffffff" x="(width - title_width) / 2" y="(height - title_height) / 2"/>
+  <title color="#65d0f0" x="(width - title_width) / 2" y="(height - title_height) / 2"/>
 </draw_ops>
 
 <draw_ops name="title-text-unfocused">
   <title color="#000000" x="(width - title_width) / 2 +1" y="(height - title_height) / 2 + 1"/>
-  <title color="#afafaf" x="(width - title_width) / 2" y="(height - title_height) / 2"/>
+  <title color="#427280" x="(width - title_width) / 2" y="(height - title_height) / 2"/>
 </draw_ops>
 
 <draw_ops name="blank">

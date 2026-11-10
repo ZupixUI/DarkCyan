@@ -10,6 +10,22 @@ Wersje **0.x** to rozwój: motyw jest dopracowywany i wciąż mogą się w nim z
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). Zawartość wydań się nie zmieniła.
 
+## 0.6.0 – 2026-11-10
+
+### Wygląd
+- **Ramki** (GTK3): zwykła ramka (GtkFrame) ma cienką obwódkę `#3D3D3D`, jak wokół list –
+  widać, które opcje tworzą grupę. Wcześniej ramki nie miały żadnej obwódki. Ramki płaskie
+  i pasek stanu bez zmian.
+- **Nagłówki** (GTK4): style tekstu „Large Title”, „Title 1–4”, „Heading”, „Caption” itd.
+  mają różne rozmiary i grubości (jak w domyślnym motywie GTK4); wcześniej wyglądały
+  jak zwykły tekst.
+- **Tytuł okna Marco** w kolorach DarkCyan, jak w Xfwm4: aktywne okno `#65D0F0`,
+  nieaktywne przygaszony cyjan `#427280` (wcześniej biały / szary).
+
+### Poprawki
+- GTK4: strzałki rozwijania ▶/▼ w drzewach, listach z gałęziami i w rozwijanych sekcjach
+  (Expander). Wcześniej nie było ich wcale – GTK4 bierze je tylko z motywu.
+
 ## 0.5.0 – 2026-11-10
 
 ### Wygląd

@@ -4103,3 +4103,66 @@ label.warning {
 label.success {
     color: #73d216;
 }
+
+/*********************************************************************
+ * Strzałki rozwijania (drzewa, listy z gałęziami, Expander).        *
+ * GTK4 – inaczej niż GTK3 – nie ma wbudowanej strzałki, bierze ją    *
+ * tylko z motywu; bez tych reguł strzałek nie było wcale.           *
+ * Kolory jak w gtk-3.20.                                            *
+ *********************************************************************/
+expander,
+treeview.view.expander,
+columnview.view.expander {
+    min-width: 16px;
+    min-height: 16px;
+    -gtk-icon-source: -gtk-icontheme("pan-end-symbolic");
+    color: @theme_fg_color;
+}
+
+expander:dir(rtl),
+treeview.view.expander:dir(rtl),
+columnview.view.expander:dir(rtl) {
+    -gtk-icon-source: -gtk-icontheme("pan-end-symbolic-rtl");
+}
+
+expander:checked,
+treeview.view.expander:checked,
+columnview.view.expander:checked {
+    -gtk-icon-source: -gtk-icontheme("pan-down-symbolic");
+}
+
+treeview.view.expander:hover,
+columnview.view.expander:hover {
+    color: @theme_selected_bg_color;
+}
+
+expander-widget > box > title:hover > expander {
+    color: #888a85;   /* jak GTK3 @internal_element_color */
+}
+
+treeview.view.expander:selected,
+treeview.view.expander:selected:hover,
+columnview.view.expander:selected,
+columnview.view.expander:selected:hover {
+    color: @theme_selected_fg_color;
+}
+
+expander:disabled {
+    color: @insensitive_fg_color;
+}
+
+/*********************************************************************
+ * Style tekstu GTK4 (nagłówki w programach GTK4).                   *
+ * Bez tych reguł „Title 1”, „Heading” itd. wyglądały jak zwykły     *
+ * tekst. Rozmiary i grubości jak w domyślnym motywie GTK4.          *
+ *********************************************************************/
+.large-title     { font-weight: 300; font-size: 240%; }
+.title-1         { font-weight: 800; font-size: 200%; }
+.title-2         { font-weight: 800; font-size: 150%; }
+.title-3         { font-weight: 700; font-size: 150%; }
+.title-4         { font-weight: 700; font-size: 130%; }
+.heading         { font-weight: 700; font-size: 110%; }
+.body            { font-weight: 400; font-size: 110%; }
+.caption-heading { font-weight: 700; font-size: 90%; }
+.caption         { font-weight: 400; font-size: 90%; }
+.monospace       { font-family: monospace; }
