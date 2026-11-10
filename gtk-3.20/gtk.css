@@ -3375,9 +3375,17 @@ switch:backdrop:checked {
     min-height: 24px;
 }
 
+/* Nieaktywny przełącznik: szara wersja grafiki + przezroczystość 60 %
+   (opacity 0.4), żeby był wyraźnie przytłumiony. Napis 2,1:1. */
 switch:disabled,
 switch:backdrop:disabled {
+    background-image: url("darkelements/switch/switcher-off-disabled.png");
+    opacity: 0.4;
+}
 
+switch:checked:disabled,
+switch:backdrop:checked:disabled {
+    background-image: url("darkelements/switch/switcher-on-disabled.png");
 }
 
 switch slider {

@@ -10,6 +10,13 @@ Wersje **0.x** to rozwój: motyw jest dopracowywany i wciąż mogą się w nim z
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). Zawartość wydań się nie zmieniła.
 
+## 0.5.0 – 2026-11-10
+
+### Wygląd
+- **Nieaktywny przełącznik** (GTK3, GTK4): szary i przytłumiony (przezroczystość 60 %),
+  wcześniej wyglądał dokładnie jak aktywny. Napis ON/OFF nadal widoczny (2,1:1).
+  Nowe grafiki `darkelements/switch/switcher-{off,on}-disabled.png`.
+
 ## 0.4.1 – 2026-11-10
 
 ### Poprawki
