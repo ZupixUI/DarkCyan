@@ -17,7 +17,7 @@ Powstał jako fork motywu **DarkCold**: niebieski akcent zamieniony na cyjan, do
   (https://github.com/linuxmint/mint-themes, GPL-3.0), z kolorami i grafikami DarkCyan
 - **Arkusze libadwaita** (`libadwaita-1.5/`, `libadwaita-1.7/`) wzięte z motywu **Mint-L**
   (https://github.com/linuxmint/mint-l-theme, GPL-3.0; to niezmieniony arkusz libadwaita, LGPL-2.1+),
-  z kolorami i paskiem tytułu DarkCyan
+  z kolorami DarkCyan i oknem jak ramka Marco/Muffina
 
 Licencja: GPL-3.0 (pliki `GPL` i `LICENSE`).
 
@@ -68,7 +68,8 @@ tak samo jak GTK3. **Zmienna `GTK_THEME` nie jest potrzebna.**
 Aplikacje oparte na **libadwaita** (np. Dyski, Edytor tekstu, wiele nowych aplikacji GNOME) normalnie
 ignorują motywy GTK. **Linux Mint 22 i LMDE 7** mają poprawioną libadwaitę, która czyta katalog
 `libadwaita-1.5` lub `libadwaita-1.7` z wybranego motywu – DarkCyan je ma, więc takie programy
-dostają kolory i pasek tytułu DarkCyan bez żadnych ustawień.
+dostają kolory DarkCyan bez żadnych ustawień, a ich okna wyglądają jak okna z ramką Marco/Muffina
+(chudy pasek 24 px, boki i dół ramki, te same przyciski okna).
 
 - Nie ustawiaj `GTK_THEME` – przy tej zmiennej libadwaita Minta pomija motyw.
 - Programy z **Flatpaka** mają własną, niepoprawioną libadwaitę i nadal wyglądają jak Adwaita.
@@ -138,6 +139,7 @@ z zachowaniem jasności, nasycenia i przezroczystości, więc faktura oryginału
 - **ramki okien w Cinnamon** z tymi samymi grafikami co Marco, **przyciski okna** z Marco także
   w oknach z własnym paskiem (GTK3, GTK4, libadwaita),
 - **libadwaita** (Linux Mint, LMDE): katalogi `libadwaita-1.5` i `libadwaita-1.7` w kolorach DarkCyan,
+  okna libadwaity z tą samą ramką co Marco i Muffin (od 0.9.0),
 - porządki: zdublowane definicje kolorów, nieużywane zmienne w GTK4.
 
 ---
@@ -163,5 +165,6 @@ disabled widgets, colour-coded info bars, list-row hover, several GTK4 fixes, ~1
 inherited from DarkCold replaced with explicit values, and some clean-up. Since 0.8.0: `libadwaita-1.5`
 and `libadwaita-1.7` folders for Linux Mint's patched libadwaita (Mint 22, LMDE 7) – do not set
 `GTK_THEME`, Flatpak apps are not affected; Cinnamon (Muffin) window borders and the window buttons in
-client-side title bars use the same images as the Marco theme. On MATE, Caja forces white desktop icon labels; see the Polish section above for a one-line
+client-side title bars use the same images as the Marco theme. Since 0.9.0 libadwaita windows are drawn
+with the Marco frame too (24 px title bar, 6 px borders, identical window buttons). On MATE, Caja forces white desktop icon labels; see the Polish section above for a one-line
 user CSS rule that makes selected desktop labels follow the theme.

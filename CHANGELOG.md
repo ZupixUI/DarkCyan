@@ -10,6 +10,24 @@ Wersje **0.x** to rozwój: motyw jest dopracowywany i wciąż mogą się w nim z
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). Zawartość wydań się nie zmieniła.
 
+## 0.9.0 – 2026-11-13
+
+### Wygląd
+- **Okna programów libadwaita wyglądają jak okna z ramką Marco/Muffina** (Linux Mint 22 i LMDE 7):
+  chudy pasek tytułu 24 px, boki i dół ramki 6 px, ten sam pasek z cyjanową poświatą co w MATE i Cinnamon.
+  Libadwaita rysuje okno sama (bez ramki menedżera okien), więc teraz rysuje je tymi samymi grafikami
+  co `metacity-1` – okno libadwaity w LMDE nie różni się ramką od zwykłego okna GTK3.
+  - Przyciski okna (minimalizuj, maksymalizuj, zamknij) 1:1 jak w Marco, także w oknie nieaktywnym
+    (szare grafiki „nieaktywne”, bez przygaszania).
+  - Przyciski programu w pasku (np. +, wstecz, karty widoków, Zapisz, menu ☰) mają 18 px i stoją na
+    środku paska z odstępem 3 px od jego krawędzi; ikony w nich mają 14 px.
+  - W oknie nieaktywnym tytuł jest przygaszony jak w Marco, a przyciski programu półprzezroczyste.
+  - Okno zmaksymalizowane lub przyklejone do krawędzi ekranu: bez boków ramki, jak w Marco.
+  - Drugie okna programu (np. okno pomocnicze, zwykłe okno GTK4 z własnym paskiem w programie
+    libadwaita) dostają tę samą ramkę.
+  - Okna dialogowe wyświetlane wewnątrz okna (np. Preferencje, pytanie „Zapisać zmiany?”) wyglądają
+    jak w 0.8.0.
+
 ## 0.8.0 – 2026-11-12
 
 ### Nowość
