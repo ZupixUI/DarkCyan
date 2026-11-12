@@ -10,6 +10,13 @@ Wersje **0.x** to rozwój: motyw jest dopracowywany i wciąż mogą się w nim z
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). Zawartość wydań się nie zmieniła.
 
+## 0.7.1 – 2026-11-12
+
+### Poprawki
+- **Podgląd w ustawieniach Cinnamon** (*Motywy → Programy*): DarkCyan ma własną miniaturkę
+  (przycisk, pole wyboru i przycisk opcji w wyglądzie motywu) zamiast szarego prostokąta.
+  Plik `gtk-3.0/thumbnail.png`.
+
 ## 0.7.0 – 2026-11-12
 
 ### Nowość
