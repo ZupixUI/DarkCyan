@@ -1,6 +1,7 @@
 # DarkCyan
 
-Ciemny motyw GTK z cyjanowym akcentem: GTK2, GTK3, GTK4, ramki okien Marco/Metacity i Xfwm4.
+Ciemny motyw GTK z cyjanowym akcentem: GTK2, GTK3, GTK4, ramki okien Marco/Metacity i Xfwm4
+oraz powłoka Cinnamon (panel, menu, powiadomienia).
 Powstał jako fork motywu **DarkCold**: niebieski akcent zamieniony na cyjan, do tego kilka poprawek błędów.
 
 **Wersja:** zobacz plik `VERSION`, historia zmian w `CHANGELOG.md`.
@@ -12,6 +13,8 @@ Powstał jako fork motywu **DarkCold**: niebieski akcent zamieniony na cyjan, do
 - **DarkCold**, autor *originalseed*: https://github.com/originalseed/darkcold
 - **DarkCold z GTK4**, fork *robson-66*: https://github.com/robson-66/DarkCold
 - **DarkCyan**, autor *Zupix*: cyjanowy akcent i poprawki opisane niżej
+- **Motyw Cinnamon** (`cinnamon/`) zbudowany na bazie **Mint-Y** z projektu Linux Mint
+  (https://github.com/linuxmint/mint-themes, GPL-3.0), z kolorami i grafikami DarkCyan
 
 Licencja: GPL-3.0 (pliki `GPL` i `LICENSE`).
 
@@ -25,6 +28,7 @@ Licencja: GPL-3.0 (pliki `GPL` i `LICENSE`).
 | `gtk-4.0/` | aplikacje GTK4 |
 | `metacity-1/` | ramki okien Marco (MATE) i Metacity |
 | `xfwm4/` | ramki okien Xfwm4 (Xfce) |
+| `cinnamon/` | powłoka Cinnamon: panel, menu, kalendarz, powiadomienia, Alt+Tab |
 
 ## Instalacja
 
@@ -42,6 +46,7 @@ Następnie wybierz **DarkCyan** w ustawieniach wyglądu:
   ikony `mate` i kursor `mate` (tak działają motywy pełne w MATE). Żeby zachować swoje ikony i kursor,
   wybierz zamiast tego *Dostosuj* i ustaw DarkCyan tylko w zakładkach *Kontrolki* i *Krawędź okna*.
 - **Xfce:** *Wygląd* (styl) oraz *Menedżer okien* (motyw).
+- **Cinnamon** (Linux Mint, LMDE): *Motywy* – DarkCyan w polach *Kontrolki* i *Pulpit*.
 
 > **Uwaga:** kopia motywu w katalogu domowym (`~/.themes` lub `~/.local/share/themes`) ma
 > **pierwszeństwo** przed `/usr/share/themes`. Jeśli po aktualizacji nic się nie zmieniło,
@@ -76,6 +81,12 @@ caja -q   # sesja MATE uruchomi Caja ponownie
 ```
 
 Reguła bierze kolor z aktywnego motywu, więc przy innych motywach nic nie psuje.
+
+### Cinnamon: pulpit Nemo
+
+Nemo, podobnie jak Caja, ma własny arkusz z priorytetem wyższym niż motyw i pod kursorem daje
+ikonom na pulpicie czarne tło. DarkCyan kładzie na nie cyjan (50 %), więc najechana ikona ma
+lekką cyjanową poświatę, a kliknięta – pełne zaznaczenie. Nic nie trzeba ustawiać.
 
 ## Paleta
 
@@ -119,7 +130,7 @@ z zachowaniem jasności, nasycenia i przezroczystości, więc faktura oryginału
 *Version: see `VERSION`; changes are listed (in Polish) in `CHANGELOG.md`.*
 
 DarkCyan is a dark GTK theme with a cyan accent (GTK2, GTK3, GTK4, Marco/Metacity and Xfwm4 window
-borders), forked from [DarkCold](https://github.com/originalseed/darkcold) by originalseed via the
+borders, and a Cinnamon shell theme based on Linux Mint's Mint-Y), forked from [DarkCold](https://github.com/originalseed/darkcold) by originalseed via the
 [GTK4 fork](https://github.com/robson-66/DarkCold) by robson-66.
 
 Install it by copying the `DarkCyan` folder to `/usr/share/themes/` (or `~/.local/share/themes/`)

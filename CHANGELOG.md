@@ -10,6 +10,21 @@ Wersje **0.x** to rozwój: motyw jest dopracowywany i wciąż mogą się w nim z
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). Zawartość wydań się nie zmieniła.
 
+## 0.7.0 – 2026-11-12
+
+### Nowość
+- **Motyw powłoki Cinnamon** (katalog `cinnamon/`, Linux Mint / LMDE): panel, menu główne,
+  menu kontekstowe, kalendarz, powiadomienia, podpowiedzi, Alt+Tab. Zbudowany na bazie Mint-Y
+  z kolorami DarkCyan; panel, zaznaczenie w menu i przyciski listy okien mają te same szklane
+  grafiki co GTK i panel MATE. Menu główne w kolorze menu MATE (`#252525`), menu kontekstowe
+  czarne. Obsługuje stare menu (Cinnamon 6.0, Mint 22) i nowe (Cinnamon 6.4+, LMDE 7).
+  Wybór: *Motywy → Pulpit*.
+
+### Poprawki
+- **Menu w dymku** (GTK3, np. menu „hamburger” w Archiwach): pozycja pod kursorem ma cyjanowe tło,
+  jak w GTK4. Wcześniej ciemny tekst zaznaczenia był na ciemnym dymku i znikał.
+- **Ikony na pulpicie Cinnamon** (Nemo): pod kursorem lekka cyjanowa poświata zamiast czarnej.
+
 ## 0.6.2 – 2026-11-12
 
 ### Poprawki
