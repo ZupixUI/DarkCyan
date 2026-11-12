@@ -10,6 +10,13 @@ Wersje **0.x** to rozwój: motyw jest dopracowywany i wciąż mogą się w nim z
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). Zawartość wydań się nie zmieniła.
 
+## 0.6.1 – 2026-11-12
+
+### Poprawki
+- Wyłączone ikony symboliczne (GTK3, GTK4) są przygaszoną szarością, jak zwykłe szare ikony.
+  Wcześniej po wyłączeniu (np. przyciski zablokowane kłódką) robiły się cyjanowe, choć normalnie
+  są szare. Kolorowe ikony z motywu ikon bez zmian.
+
 ## 0.6.0 – 2026-11-10
 
 ### Wygląd

@@ -501,6 +501,11 @@ image:selected {
     color: @theme_selected_fg_color;
 }
 
+/* Wyłączona ikona symboliczna: przygaszona szarość (zamiast cyjanu z *:disabled) */
+image:disabled {
+    color: alpha(@internal_element_color, 0.45);
+}
+
 /*****************
  * Color Chooser *
  *****************/
