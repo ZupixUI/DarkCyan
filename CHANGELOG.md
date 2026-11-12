@@ -10,6 +10,25 @@ Wersje **0.x** to rozwój: motyw jest dopracowywany i wciąż mogą się w nim z
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). Zawartość wydań się nie zmieniła.
 
+## 0.8.0 – 2026-11-12
+
+### Nowość
+- **Programy libadwaita w kolorach DarkCyan** (Linux Mint 22 i LMDE 7): nowe katalogi `libadwaita-1.5`
+  i `libadwaita-1.7`, które czyta poprawiona przez Minta biblioteka libadwaita (np. Dyski, Edytor tekstu,
+  Ustawienia). Okna, listy i karty jak w GTK: tło okna `#252525`, listy i karty w głębokiej czerni,
+  cyjanowy tekst, akcent `#3299BB` z ciemnym tekstem. Pasek tytułu wygląda jak w zwykłych oknach
+  DarkCyan (szkło, 36 px), rogi okien są ostre. Akcent i ciemny tekst na nim są zawsze takie same,
+  także gdy system podaje inny kolor akcentu. Motyw jest tylko ciemny, więc programy libadwaita są
+  ciemne niezależnie od ustawienia jasny/ciemny w systemie.
+
+### Wygląd
+- **Ramki okien w Cinnamon jak w MATE:** Cinnamon (Muffin) nie czyta ramek z `metacity-1`, tylko
+  rysuje je stylem GTK3. Teraz ten styl używa tych samych grafik co Marco – pasek tytułu, boki, dół
+  i kolorowe przyciski (niebieskie „minimalizuj” i „maksymalizuj”, czerwone „zamknij”). Ramki w LMDE
+  i w MATE wyglądają tak samo.
+- **Przyciski okna jak w Marco** także w oknach z własnym paskiem (GTK3, GTK4, libadwaita) – te same
+  kolorowe grafiki, bez jasnej obwódki, która odstawała na grubszym pasku.
+
 ## 0.7.1 – 2026-11-12
 
 ### Poprawki

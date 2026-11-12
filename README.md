@@ -1,7 +1,7 @@
 # DarkCyan
 
-Ciemny motyw GTK z cyjanowym akcentem: GTK2, GTK3, GTK4, ramki okien Marco/Metacity i Xfwm4
-oraz powłoka Cinnamon (panel, menu, powiadomienia).
+Ciemny motyw GTK z cyjanowym akcentem: GTK2, GTK3, GTK4, programy libadwaita (Linux Mint),
+ramki okien Marco/Metacity, Muffin (Cinnamon) i Xfwm4 oraz powłoka Cinnamon (panel, menu, powiadomienia).
 Powstał jako fork motywu **DarkCold**: niebieski akcent zamieniony na cyjan, do tego kilka poprawek błędów.
 
 **Wersja:** zobacz plik `VERSION`, historia zmian w `CHANGELOG.md`.
@@ -15,6 +15,9 @@ Powstał jako fork motywu **DarkCold**: niebieski akcent zamieniony na cyjan, do
 - **DarkCyan**, autor *Zupix*: cyjanowy akcent i poprawki opisane niżej
 - **Motyw Cinnamon** (`cinnamon/`) zbudowany na bazie **Mint-Y** z projektu Linux Mint
   (https://github.com/linuxmint/mint-themes, GPL-3.0), z kolorami i grafikami DarkCyan
+- **Arkusze libadwaita** (`libadwaita-1.5/`, `libadwaita-1.7/`) wzięte z motywu **Mint-L**
+  (https://github.com/linuxmint/mint-l-theme, GPL-3.0; to niezmieniony arkusz libadwaita, LGPL-2.1+),
+  z kolorami i paskiem tytułu DarkCyan
 
 Licencja: GPL-3.0 (pliki `GPL` i `LICENSE`).
 
@@ -26,7 +29,8 @@ Licencja: GPL-3.0 (pliki `GPL` i `LICENSE`).
 | `gtk-3.20/` | aplikacje GTK3 od wersji 3.20, czyli praktycznie wszystkie współczesne |
 | `gtk-3.0/` | aplikacje GTK3 starsze niż 3.20 (fallback) |
 | `gtk-4.0/` | aplikacje GTK4 |
-| `metacity-1/` | ramki okien Marco (MATE) i Metacity |
+| `libadwaita-1.5/`, `libadwaita-1.7/` | aplikacje libadwaita w Linux Mint 22 (1.5) i LMDE 7 (1.7) |
+| `metacity-1/` | ramki okien Marco (MATE) i Metacity; ramki Cinnamon (Muffin) rysuje `gtk-3.20/` tymi samymi grafikami |
 | `xfwm4/` | ramki okien Xfwm4 (Xfce) |
 | `cinnamon/` | powłoka Cinnamon: panel, menu, kalendarz, powiadomienia, Alt+Tab |
 
@@ -46,7 +50,8 @@ Następnie wybierz **DarkCyan** w ustawieniach wyglądu:
   ikony `mate` i kursor `mate` (tak działają motywy pełne w MATE). Żeby zachować swoje ikony i kursor,
   wybierz zamiast tego *Dostosuj* i ustaw DarkCyan tylko w zakładkach *Kontrolki* i *Krawędź okna*.
 - **Xfce:** *Wygląd* (styl) oraz *Menedżer okien* (motyw).
-- **Cinnamon** (Linux Mint, LMDE): *Motywy* – DarkCyan w polach *Kontrolki* i *Pulpit*.
+- **Cinnamon** (Linux Mint, LMDE): *Motywy* – DarkCyan w polach *Programy* (kontrolki i ramki okien)
+  i *Pulpit*.
 
 > **Uwaga:** kopia motywu w katalogu domowym (`~/.themes` lub `~/.local/share/themes`) ma
 > **pierwszeństwo** przed `/usr/share/themes`. Jeśli po aktualizacji nic się nie zmieniło,
@@ -58,9 +63,18 @@ Następnie wybierz **DarkCyan** w ustawieniach wyglądu:
 W środowiskach X11 (MATE, Xfce, Cinnamon) aplikacje GTK4 biorą motyw z ustawień sesji,
 tak samo jak GTK3. **Zmienna `GTK_THEME` nie jest potrzebna.**
 
-Aplikacje oparte na **libadwaita** (np. większość nowych aplikacji GNOME) celowo ignorują motywy
-GTK i rysują własny styl Adwaita. Można je zmusić do użycia DarkCyan przez `GTK_THEME=DarkCyan`,
-ale to obejście nieobsługiwane przez autorów libadwaita i część elementów może wyglądać źle.
+### libadwaita (Linux Mint, LMDE)
+
+Aplikacje oparte na **libadwaita** (np. Dyski, Edytor tekstu, wiele nowych aplikacji GNOME) normalnie
+ignorują motywy GTK. **Linux Mint 22 i LMDE 7** mają poprawioną libadwaitę, która czyta katalog
+`libadwaita-1.5` lub `libadwaita-1.7` z wybranego motywu – DarkCyan je ma, więc takie programy
+dostają kolory i pasek tytułu DarkCyan bez żadnych ustawień.
+
+- Nie ustawiaj `GTK_THEME` – przy tej zmiennej libadwaita Minta pomija motyw.
+- Programy z **Flatpaka** mają własną, niepoprawioną libadwaitę i nadal wyglądają jak Adwaita.
+- W innych dystrybucjach (bez łatki Minta) katalogi libadwaita nic nie zmieniają.
+- Test bez przełączania motywu: `ADW_DEBUG_THEMES=1 ADW_DEBUG_THEME_NAME=DarkCyan gnome-text-editor`
+  (w terminalu widać, który katalog został wczytany).
 
 ### MATE: pulpit Caja
 
@@ -121,6 +135,9 @@ z zachowaniem jasności, nasycenia i przezroczystości, więc faktura oryginału
   okna plików czytelny także w GTK3,
 - **niezdefiniowane kolory odziedziczone po DarkCold** (ok. 120 miejsc) zastąpione jawnymi wartościami,
 - `index.theme` w pełnym formacie – DarkCyan pojawia się w *Wygląd → Motyw*,
+- **ramki okien w Cinnamon** z tymi samymi grafikami co Marco, **przyciski okna** z Marco także
+  w oknach z własnym paskiem (GTK3, GTK4, libadwaita),
+- **libadwaita** (Linux Mint, LMDE): katalogi `libadwaita-1.5` i `libadwaita-1.7` w kolorach DarkCyan,
 - porządki: zdublowane definicje kolorów, nieużywane zmienne w GTK4.
 
 ---
@@ -129,8 +146,9 @@ z zachowaniem jasności, nasycenia i przezroczystości, więc faktura oryginału
 
 *Version: see `VERSION`; changes are listed (in Polish) in `CHANGELOG.md`.*
 
-DarkCyan is a dark GTK theme with a cyan accent (GTK2, GTK3, GTK4, Marco/Metacity and Xfwm4 window
-borders, and a Cinnamon shell theme based on Linux Mint's Mint-Y), forked from [DarkCold](https://github.com/originalseed/darkcold) by originalseed via the
+DarkCyan is a dark GTK theme with a cyan accent (GTK2, GTK3, GTK4, libadwaita apps on Linux Mint/LMDE,
+Marco/Metacity, Muffin (Cinnamon) and Xfwm4 window borders, and a Cinnamon shell theme based on Linux
+Mint's Mint-Y), forked from [DarkCold](https://github.com/originalseed/darkcold) by originalseed via the
 [GTK4 fork](https://github.com/robson-66/DarkCold) by robson-66.
 
 Install it by copying the `DarkCyan` folder to `/usr/share/themes/` (or `~/.local/share/themes/`)
@@ -142,5 +160,8 @@ Changes from DarkCold: blue accent replaced with cyan (CSS and images), horizont
 fix (GTK 3.20+ and GTK4), MATE panel separator fix, GTK4 colour-function syntax fix (no more parser
 warnings), dark selected text on the cyan selection, styled bottom/left/right notebook tabs, readable
 disabled widgets, colour-coded info bars, list-row hover, several GTK4 fixes, ~120 undefined colours
-inherited from DarkCold replaced with explicit values, and some clean-up. On MATE, Caja forces white desktop icon labels; see the Polish section above for a one-line
+inherited from DarkCold replaced with explicit values, and some clean-up. Since 0.8.0: `libadwaita-1.5`
+and `libadwaita-1.7` folders for Linux Mint's patched libadwaita (Mint 22, LMDE 7) – do not set
+`GTK_THEME`, Flatpak apps are not affected; Cinnamon (Muffin) window borders and the window buttons in
+client-side title bars use the same images as the Marco theme. On MATE, Caja forces white desktop icon labels; see the Polish section above for a one-line
 user CSS rule that makes selected desktop labels follow the theme.

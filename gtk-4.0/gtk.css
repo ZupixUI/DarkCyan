@@ -4173,3 +4173,41 @@ expander:disabled {
 .caption-heading { font-weight: 700; font-size: 90%; }
 .caption         { font-weight: 400; font-size: 90%; }
 .monospace       { font-family: monospace; }
+
+/* ==== DarkCyan – przyciski okna jak w ramce Marco (grafiki z metacity-1, 34×24 px) ====
+   Ten sam wygląd w Marco (metacity-1), Muffinie/Cinnamonie (rysuje ramki z tego arkusza),
+   w oknach z własnym paskiem i w libadwaita. Symbol jest w grafice, więc ikona jest ukryta. */
+windowcontrols, headerbar windowcontrols { border-spacing: 3px; }   /* odstęp jak w GTK3/Muffinie */
+windowcontrols > button.close, headerbar windowcontrols > button.close, headerbar.default-decoration windowcontrols > button.close {
+  min-width: 34px; min-height: 24px; padding: 0; margin: 0;
+  border: none; border-image: none; border-radius: 0; box-shadow: none; outline: none;
+  background-color: transparent; background-size: 100% 100%;
+  background-image: url("darkelements/titlebutton/close-focused.png");
+}
+windowcontrols > button.close:hover, headerbar windowcontrols > button.close:hover, headerbar.default-decoration windowcontrols > button.close:hover { background-color: transparent; border-image: none; box-shadow: none; background-image: url("darkelements/titlebutton/close-focused-active.png"); }
+windowcontrols > button.close:active, headerbar windowcontrols > button.close:active, headerbar.default-decoration windowcontrols > button.close:active { background-color: transparent; border-image: none; box-shadow: none; background-image: url("darkelements/titlebutton/close-pressed.png"); }
+windowcontrols > button.close:backdrop, headerbar windowcontrols > button.close:backdrop, headerbar.default-decoration windowcontrols > button.close:backdrop { background-color: transparent; border-image: none; box-shadow: none; background-image: url("darkelements/titlebutton/close-unfocused.png"); }
+windowcontrols > button.close:backdrop:hover, headerbar windowcontrols > button.close:backdrop:hover, headerbar.default-decoration windowcontrols > button.close:backdrop:hover { background-image: url("darkelements/titlebutton/close-focused.png"); }
+windowcontrols > button.close > image, headerbar windowcontrols > button.close > image { opacity: 0; }
+windowcontrols > button.maximize, headerbar windowcontrols > button.maximize, headerbar.default-decoration windowcontrols > button.maximize {
+  min-width: 34px; min-height: 24px; padding: 0; margin: 0;
+  border: none; border-image: none; border-radius: 0; box-shadow: none; outline: none;
+  background-color: transparent; background-size: 100% 100%;
+  background-image: url("darkelements/titlebutton/maximize-focused.png");
+}
+windowcontrols > button.maximize:hover, headerbar windowcontrols > button.maximize:hover, headerbar.default-decoration windowcontrols > button.maximize:hover { background-color: transparent; border-image: none; box-shadow: none; background-image: url("darkelements/titlebutton/maximize-focused-active.png"); }
+windowcontrols > button.maximize:active, headerbar windowcontrols > button.maximize:active, headerbar.default-decoration windowcontrols > button.maximize:active { background-color: transparent; border-image: none; box-shadow: none; background-image: url("darkelements/titlebutton/maximize-pressed.png"); }
+windowcontrols > button.maximize:backdrop, headerbar windowcontrols > button.maximize:backdrop, headerbar.default-decoration windowcontrols > button.maximize:backdrop { background-color: transparent; border-image: none; box-shadow: none; background-image: url("darkelements/titlebutton/maximize-unfocused.png"); }
+windowcontrols > button.maximize:backdrop:hover, headerbar windowcontrols > button.maximize:backdrop:hover, headerbar.default-decoration windowcontrols > button.maximize:backdrop:hover { background-image: url("darkelements/titlebutton/maximize-focused.png"); }
+windowcontrols > button.maximize > image, headerbar windowcontrols > button.maximize > image { opacity: 0; }
+windowcontrols > button.minimize, headerbar windowcontrols > button.minimize, headerbar.default-decoration windowcontrols > button.minimize {
+  min-width: 34px; min-height: 24px; padding: 0; margin: 0;
+  border: none; border-image: none; border-radius: 0; box-shadow: none; outline: none;
+  background-color: transparent; background-size: 100% 100%;
+  background-image: url("darkelements/titlebutton/minimize-focused.png");
+}
+windowcontrols > button.minimize:hover, headerbar windowcontrols > button.minimize:hover, headerbar.default-decoration windowcontrols > button.minimize:hover { background-color: transparent; border-image: none; box-shadow: none; background-image: url("darkelements/titlebutton/minimize-focused-active.png"); }
+windowcontrols > button.minimize:active, headerbar windowcontrols > button.minimize:active, headerbar.default-decoration windowcontrols > button.minimize:active { background-color: transparent; border-image: none; box-shadow: none; background-image: url("darkelements/titlebutton/minimize-pressed.png"); }
+windowcontrols > button.minimize:backdrop, headerbar windowcontrols > button.minimize:backdrop, headerbar.default-decoration windowcontrols > button.minimize:backdrop { background-color: transparent; border-image: none; box-shadow: none; background-image: url("darkelements/titlebutton/minimize-unfocused.png"); }
+windowcontrols > button.minimize:backdrop:hover, headerbar windowcontrols > button.minimize:backdrop:hover, headerbar.default-decoration windowcontrols > button.minimize:backdrop:hover { background-image: url("darkelements/titlebutton/minimize-focused.png"); }
+windowcontrols > button.minimize > image, headerbar windowcontrols > button.minimize > image { opacity: 0; }

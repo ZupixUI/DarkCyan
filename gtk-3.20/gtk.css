@@ -4374,3 +4374,125 @@ label.success {
 .nemo-desktop.nemo-canvas-item:hover:not(:selected) {
     box-shadow: inset 0 0 0 100px alpha(@theme_selected_bg_color, 0.50);
 }
+
+/* ==== DarkCyan – przyciski okna jak w ramce Marco (grafiki z metacity-1, 34×24 px) ====
+   Ten sam wygląd w Marco (metacity-1), Muffinie/Cinnamonie (rysuje ramki z tego arkusza),
+   w oknach z własnym paskiem i w libadwaita. Symbol jest w grafice, więc ikona jest ukryta. */
+headerbar.titlebar button.titlebutton, .titlebar button.titlebutton, headerbar button.titlebutton {
+  min-width: 34px; min-height: 24px; padding: 0; margin: 0;
+  color: transparent; -gtk-icon-shadow: none; -gtk-icon-transform: scale(0);
+  border: none; border-image: none; border-radius: 0; box-shadow: none; outline: none;
+  background-color: transparent; background-size: 100% 100%;
+  background-image: url("darkelements/titlebutton/menu-focused.png");
+}
+headerbar.titlebar button.titlebutton:hover, .titlebar button.titlebutton:hover, headerbar button.titlebutton:hover { background-color: transparent; border-image: none; box-shadow: none; background-image: url("darkelements/titlebutton/menu-focused-active.png"); }
+headerbar.titlebar button.titlebutton:active, .titlebar button.titlebutton:active, headerbar button.titlebutton:active { background-color: transparent; border-image: none; box-shadow: none; background-image: url("darkelements/titlebutton/menu-pressed.png"); }
+headerbar.titlebar button.titlebutton:backdrop, .titlebar button.titlebutton:backdrop, headerbar button.titlebutton:backdrop { background-color: transparent; border-image: none; box-shadow: none; background-image: url("darkelements/titlebutton/menu-unfocused.png"); }
+headerbar.titlebar button.titlebutton:backdrop:hover, .titlebar button.titlebutton:backdrop:hover, headerbar button.titlebutton:backdrop:hover { background-image: url("darkelements/titlebutton/menu-focused.png"); }
+.titlebar button.titlebutton image, headerbar button.titlebutton image { color: transparent; -gtk-icon-shadow: none; -gtk-icon-transform: scale(0); }
+headerbar.titlebar button.titlebutton.close, .titlebar button.titlebutton.close, headerbar button.titlebutton.close {
+  min-width: 34px; min-height: 24px; padding: 0; margin: 0;
+  border: none; border-image: none; border-radius: 0; box-shadow: none; outline: none;
+  background-color: transparent; background-size: 100% 100%;
+  background-image: url("darkelements/titlebutton/close-focused.png");
+}
+headerbar.titlebar button.titlebutton.close:hover, .titlebar button.titlebutton.close:hover, headerbar button.titlebutton.close:hover { background-color: transparent; border-image: none; box-shadow: none; background-image: url("darkelements/titlebutton/close-focused-active.png"); }
+headerbar.titlebar button.titlebutton.close:active, .titlebar button.titlebutton.close:active, headerbar button.titlebutton.close:active { background-color: transparent; border-image: none; box-shadow: none; background-image: url("darkelements/titlebutton/close-pressed.png"); }
+headerbar.titlebar button.titlebutton.close:backdrop, .titlebar button.titlebutton.close:backdrop, headerbar button.titlebutton.close:backdrop { background-color: transparent; border-image: none; box-shadow: none; background-image: url("darkelements/titlebutton/close-unfocused.png"); }
+headerbar.titlebar button.titlebutton.close:backdrop:hover, .titlebar button.titlebutton.close:backdrop:hover, headerbar button.titlebutton.close:backdrop:hover { background-image: url("darkelements/titlebutton/close-focused.png"); }
+.titlebar button.titlebutton.close image, headerbar button.titlebutton.close image { color: transparent; -gtk-icon-shadow: none; -gtk-icon-transform: scale(0); }
+headerbar.titlebar button.titlebutton.maximize, .titlebar button.titlebutton.maximize, headerbar button.titlebutton.maximize {
+  min-width: 34px; min-height: 24px; padding: 0; margin: 0;
+  border: none; border-image: none; border-radius: 0; box-shadow: none; outline: none;
+  background-color: transparent; background-size: 100% 100%;
+  background-image: url("darkelements/titlebutton/maximize-focused.png");
+}
+headerbar.titlebar button.titlebutton.maximize:hover, .titlebar button.titlebutton.maximize:hover, headerbar button.titlebutton.maximize:hover { background-color: transparent; border-image: none; box-shadow: none; background-image: url("darkelements/titlebutton/maximize-focused-active.png"); }
+headerbar.titlebar button.titlebutton.maximize:active, .titlebar button.titlebutton.maximize:active, headerbar button.titlebutton.maximize:active { background-color: transparent; border-image: none; box-shadow: none; background-image: url("darkelements/titlebutton/maximize-pressed.png"); }
+headerbar.titlebar button.titlebutton.maximize:backdrop, .titlebar button.titlebutton.maximize:backdrop, headerbar button.titlebutton.maximize:backdrop { background-color: transparent; border-image: none; box-shadow: none; background-image: url("darkelements/titlebutton/maximize-unfocused.png"); }
+headerbar.titlebar button.titlebutton.maximize:backdrop:hover, .titlebar button.titlebutton.maximize:backdrop:hover, headerbar button.titlebutton.maximize:backdrop:hover { background-image: url("darkelements/titlebutton/maximize-focused.png"); }
+.titlebar button.titlebutton.maximize image, headerbar button.titlebutton.maximize image { color: transparent; -gtk-icon-shadow: none; -gtk-icon-transform: scale(0); }
+headerbar.titlebar button.titlebutton.minimize, .titlebar button.titlebutton.minimize, headerbar button.titlebutton.minimize {
+  min-width: 34px; min-height: 24px; padding: 0; margin: 0;
+  border: none; border-image: none; border-radius: 0; box-shadow: none; outline: none;
+  background-color: transparent; background-size: 100% 100%;
+  background-image: url("darkelements/titlebutton/minimize-focused.png");
+}
+headerbar.titlebar button.titlebutton.minimize:hover, .titlebar button.titlebutton.minimize:hover, headerbar button.titlebutton.minimize:hover { background-color: transparent; border-image: none; box-shadow: none; background-image: url("darkelements/titlebutton/minimize-focused-active.png"); }
+headerbar.titlebar button.titlebutton.minimize:active, .titlebar button.titlebutton.minimize:active, headerbar button.titlebutton.minimize:active { background-color: transparent; border-image: none; box-shadow: none; background-image: url("darkelements/titlebutton/minimize-pressed.png"); }
+headerbar.titlebar button.titlebutton.minimize:backdrop, .titlebar button.titlebutton.minimize:backdrop, headerbar button.titlebutton.minimize:backdrop { background-color: transparent; border-image: none; box-shadow: none; background-image: url("darkelements/titlebutton/minimize-unfocused.png"); }
+headerbar.titlebar button.titlebutton.minimize:backdrop:hover, .titlebar button.titlebutton.minimize:backdrop:hover, headerbar button.titlebutton.minimize:backdrop:hover { background-image: url("darkelements/titlebutton/minimize-focused.png"); }
+.titlebar button.titlebutton.minimize image, headerbar button.titlebutton.minimize image { color: transparent; -gtk-icon-shadow: none; -gtk-icon-transform: scale(0); }
+
+/* ==== DarkCyan – ramki okien Muffina (Cinnamon) jak ramki Marco: te same grafiki z metacity-1 ====
+   Muffin nie czyta metacity-1, tylko rysuje ramkę tym arkuszem (window.ssd). Wysokość paska 24 px,
+   boki i dół 6 px, przyciski 34×24 jak w metacity-theme-1.xml; okna z własnym paskiem tego nie dotyczy. */
+/* Boki i dół jako warstwy TŁA, nie border-image: Muffin (kompozytor) buduje maskę widoczności ramki
+   tylko z tła (gtk_render_background), więc obramowanie zostałoby wycięte jako przezroczyste.
+   Grubość ramki daje padding (Muffin liczy ją z padding + border). Układ jak w Marco (frame-*.png). */
+window.background.ssd decoration {
+  border: none; border-image: none; border-radius: 0; padding: 0 6px 6px 6px;
+  background-color: transparent;
+  background-image: url("darkelements/ramka/boki-bottom-left-focused.png"), url("darkelements/ramka/boki-bottom-right-focused.png"),
+    url("darkelements/ramka/boki-bottom-mid-focused.png"), url("darkelements/ramka/boki-left-focused.png"), url("darkelements/ramka/boki-right-focused.png");
+  /* boki i dół POWTARZANE, nie rozciągane: przy rozciąganiu GTK rozmywa brzegi obrazka w półprzezroczystość
+     (prześwitywałaby tapeta); te grafiki są jednolite wzdłuż krawędzi, więc wynik jest jak w Marco */
+  background-size: 6px 6px, 6px 6px, 10px 6px, 6px 10px, 6px 10px;
+  background-position: left bottom, right bottom, left bottom, left top, right top;
+  background-repeat: no-repeat, no-repeat, repeat-x, repeat-y, repeat-y;
+}
+window.background.ssd decoration:backdrop {
+  background-image: url("darkelements/ramka/boki-bottom-left-unfocused.png"), url("darkelements/ramka/boki-bottom-right-unfocused.png"),
+    url("darkelements/ramka/boki-bottom-mid-unfocused.png"), url("darkelements/ramka/boki-left-unfocused.png"), url("darkelements/ramka/boki-right-unfocused.png");
+}
+window.background.ssd.maximized decoration, window.background.ssd.tiled decoration { padding: 0; background-image: none; }
+/* Geometria jak w Marco (pasek 24 px, przyciski 34×24 stykające się, 6 px od krawędzi, na górze paska).
+   Muffin ma na sztywno 6 px odstępu między przyciskami (titlebar_spacing) i przy centrowaniu przycisków
+   odejmuje dolną krawędź ramki (6 px) i zaokrągla w dół – stąd ujemne marginesy przycisków (−3 px po bokach,
+   −5 px u góry) wyrównane odstępem paska (5 px u góry, 3 px po bokach) i min-height 19 px (19 + 5 = 24). */
+window.background.ssd headerbar.titlebar.default-decoration, window.background.ssd headerbar.titlebar.default-decoration:backdrop {
+  min-height: 19px; padding: 5px 3px 0 3px; margin: 0; border: none; border-radius: 0; box-shadow: none;
+  background-color: #000000;
+  background-image: url("darkelements/ramka/pasek-left-focused.png"), url("darkelements/ramka/pasek-right-focused.png"), url("darkelements/ramka/pasek-mid-focused.png");
+  /* środek z poświatą trzeba rozciągnąć; GTK rozmywa wtedy brzegi obrazka na kilka px (widoczny szew),
+     więc środek zaczyna się od lewej krawędzi – rozmyty brzeg chowa się pod lewym i prawym kawałkiem */
+  background-size: 10px 100%, 10px 100%, 100% 100%;
+  background-position: left top, right top, left top;
+  background-repeat: no-repeat;
+}
+window.background.ssd headerbar.titlebar.default-decoration:backdrop {
+  background-image: url("darkelements/ramka/pasek-left-unfocused.png"), url("darkelements/ramka/pasek-right-unfocused.png"), url("darkelements/ramka/pasek-mid-unfocused.png");
+  /* nieaktywny środek jest jednolity w poziomie – powtarzany, bez rozmytych brzegów (wynik jak w Marco) */
+  background-size: 10px 100%, 10px 100%, 6px 100%;
+  background-repeat: no-repeat, no-repeat, repeat-x;
+}
+window.background.ssd.maximized headerbar.titlebar.default-decoration, window.background.ssd.tiled headerbar.titlebar.default-decoration {
+  min-height: 24px; padding: 0 5px; }   /* bez ramki: przyciski 2 px od krawędzi jak w Marco (5 − 3) */
+/* maksymalizacja: sam środek; aktywny wystaje 4 px poza pasek z obu stron, żeby rozmyte brzegi były poza ekranem */
+window.background.ssd.maximized headerbar.titlebar.default-decoration { background-image: url("darkelements/ramka/pasek-mid-focused.png");
+  background-size: calc(100% + 8px) 100%; background-position: -4px top; background-repeat: no-repeat; }
+window.background.ssd.maximized headerbar.titlebar.default-decoration:backdrop { background-image: url("darkelements/ramka/pasek-mid-unfocused.png");
+  background-size: 6px 100%; background-position: left top; background-repeat: repeat-x; }
+window.background.ssd headerbar.titlebar.default-decoration .title { color: #65d0f0; text-shadow: 1px 1px #000000; }
+window.background.ssd headerbar.titlebar.default-decoration .title:backdrop { color: #427280; }
+/* przyciski 1:1 z Marco (z jasną fazą – pasuje do tego paska); przycisk bez klasy = menu okna */
+window.background.ssd headerbar.titlebar.default-decoration button.titlebutton { background-image: url("darkelements/ramka/menu-focused.png"); margin: -5px -3px 0 -3px; }
+window.background.ssd headerbar.titlebar.default-decoration button.titlebutton:hover { background-image: url("darkelements/ramka/menu-focused-active.png"); }
+window.background.ssd headerbar.titlebar.default-decoration button.titlebutton:active { background-image: url("darkelements/ramka/menu-pressed.png"); }
+window.background.ssd headerbar.titlebar.default-decoration button.titlebutton:backdrop { background-image: url("darkelements/ramka/menu-unfocused.png"); }
+window.background.ssd headerbar.titlebar.default-decoration button.titlebutton:backdrop:hover { background-image: url("darkelements/ramka/menu-focused.png"); }
+window.background.ssd headerbar.titlebar.default-decoration button.titlebutton.close { background-image: url("darkelements/ramka/close-focused.png"); }
+window.background.ssd headerbar.titlebar.default-decoration button.titlebutton.close:hover { background-image: url("darkelements/ramka/close-focused-active.png"); }
+window.background.ssd headerbar.titlebar.default-decoration button.titlebutton.close:active { background-image: url("darkelements/ramka/close-pressed.png"); }
+window.background.ssd headerbar.titlebar.default-decoration button.titlebutton.close:backdrop { background-image: url("darkelements/ramka/close-unfocused.png"); }
+window.background.ssd headerbar.titlebar.default-decoration button.titlebutton.close:backdrop:hover { background-image: url("darkelements/ramka/close-focused.png"); }
+window.background.ssd headerbar.titlebar.default-decoration button.titlebutton.maximize { background-image: url("darkelements/ramka/maximize-focused.png"); }
+window.background.ssd headerbar.titlebar.default-decoration button.titlebutton.maximize:hover { background-image: url("darkelements/ramka/maximize-focused-active.png"); }
+window.background.ssd headerbar.titlebar.default-decoration button.titlebutton.maximize:active { background-image: url("darkelements/ramka/maximize-pressed.png"); }
+window.background.ssd headerbar.titlebar.default-decoration button.titlebutton.maximize:backdrop { background-image: url("darkelements/ramka/maximize-unfocused.png"); }
+window.background.ssd headerbar.titlebar.default-decoration button.titlebutton.maximize:backdrop:hover { background-image: url("darkelements/ramka/maximize-focused.png"); }
+window.background.ssd headerbar.titlebar.default-decoration button.titlebutton.minimize { background-image: url("darkelements/ramka/minimize-focused.png"); }
+window.background.ssd headerbar.titlebar.default-decoration button.titlebutton.minimize:hover { background-image: url("darkelements/ramka/minimize-focused-active.png"); }
+window.background.ssd headerbar.titlebar.default-decoration button.titlebutton.minimize:active { background-image: url("darkelements/ramka/minimize-pressed.png"); }
+window.background.ssd headerbar.titlebar.default-decoration button.titlebutton.minimize:backdrop { background-image: url("darkelements/ramka/minimize-unfocused.png"); }
+window.background.ssd headerbar.titlebar.default-decoration button.titlebutton.minimize:backdrop:hover { background-image: url("darkelements/ramka/minimize-focused.png"); }
