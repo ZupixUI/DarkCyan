@@ -10,6 +10,13 @@ Wersje **0.x** to rozwój: motyw jest dopracowywany i wciąż mogą się w nim z
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). Zawartość wydań się nie zmieniła.
 
+## 0.6.2 – 2026-11-12
+
+### Poprawki
+- Wyłączone ikony (GTK3, GTK4) są przygaszane przezroczystością 45 % – także kolorowe ikony
+  z motywu ikon (np. Iceglass): „Record”, wytnij/kopiuj/wklej, +/− w wyłączonym polu liczbowym.
+  Wcześniej wyglądały jak aktywne. Szare ikony symboliczne wyglądają tak samo jak w 0.6.1.
+
 ## 0.6.1 – 2026-11-12
 
 ### Poprawki
