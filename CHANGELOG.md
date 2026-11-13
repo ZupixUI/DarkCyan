@@ -10,6 +10,27 @@ Wersje **0.x** to rozwój: motyw jest dopracowywany i wciąż mogą się w nim z
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). Zawartość wydań się nie zmieniła.
 
+## 0.10.0 – 2026-11-13
+
+### Wygląd
+- **Okna GTK3 i GTK4 z własnym paskiem tytułu też mają ramkę Marco/Muffina.** Programy, które same rysują pasek
+  (tzw. CSD – np. Dyski, okna dialogowe z przyciskami w pasku, gtk3-/gtk4-widget-factory), wyglądają teraz jak zwykłe
+  okna Cinnamona: pasek 24 px, boki i dół 6 px, przyciski okna 1:1 jak w Marco, przyciski programu w pasku 18 px.
+  Takie okno i okno z ramką Muffina są piksel w piksel takie same (także nieaktywne i zmaksymalizowane).
+  - Okna dialogowe GTK3 i okna ze zwykłym tytułem: jedna linijka tytułu (GTK3 rezerwował miejsce na drugą – pasek 34 px).
+  - Menu i rozwijane listy nie dostają ramki.
+  - Na MATE z GTK-NoCSD bez zmian (tam okna i tak mają ramkę Marco).
+
+### Poprawki (libadwaita)
+- **Archiwa i inne okna z paskiem GtkHeaderBar** miały w 0.9.0 pasek 46 px i przyciski wychodzące poza ramkę – teraz 24 px.
+- **Kalendarz i okna z podzielonym widokiem:** pasek 24 px także wtedy, gdy przyciski stoją w miejscu tytułu, w pudełkach,
+  w grupach albo obok ukrytego pola wyszukiwania; grafika paska widoczna nad zawartością z własnym tłem (wcześniej czarny
+  pas); przycisk ☰ w pasku bocznym 18 px jak pozostałe.
+- **Okna bez przezroczystości** (np. Cinnamon w VirtualBox): pasek, przyciski i treść leżą dokładnie na ramce
+  (wcześniej zjeżdżały o 4–5 px).
+- Po maksymalizacji przyciski okna 2 px od krawędzi ekranu, jak w Marco.
+- Strzałki w przyciskach paska 14 px; ikony i napisy w menu otwieranych z paska bez zmian.
+
 ## 0.9.0 – 2026-11-13
 
 ### Wygląd
