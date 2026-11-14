@@ -4513,7 +4513,6 @@ window.background.csd:not(.popup) > decoration:backdrop, window.background.solid
 /* bez kompozytora (solid-csd) GTK3 daje decoration margines 4 px (strefa zmiany rozmiaru) i rysuje ramkę także na nim:
    z góry 0 (pasek na grafice paska), z boków i na dole 4 + 2 px = 6 px ramki */
 window.background.solid-csd:not(.popup) > decoration, dialog.background.solid-csd:not(.popup) > decoration { margin: 0 4px 4px 4px; padding: 0 2px 2px 2px; }
-window.background.csd:not(.popup), window.background.solid-csd:not(.popup), dialog.background.csd:not(.popup), dialog.background.solid-csd:not(.popup) { background-color: transparent; }
 window.background.csd:not(.popup) > headerbar.titlebar, window.background.solid-csd:not(.popup) > headerbar.titlebar, dialog.background.csd:not(.popup) > headerbar.titlebar, dialog.background.solid-csd:not(.popup) > headerbar.titlebar, window.background.csd:not(.popup) > headerbar.titlebar:backdrop, window.background.solid-csd:not(.popup) > headerbar.titlebar:backdrop, dialog.background.csd:not(.popup) > headerbar.titlebar:backdrop, dialog.background.solid-csd:not(.popup) > headerbar.titlebar:backdrop {
   min-height: 24px; padding: 0 3px 0 2px; margin: 0; border: none; border-radius: 0; box-shadow: none;
   background: none;   /* 3 px z prawej: przyciski okna mają ujemne marginesy −3 px (stykają się) */

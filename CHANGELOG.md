@@ -10,6 +10,14 @@ Wersje **0.x** to rozwój: motyw jest dopracowywany i wciąż mogą się w nim z
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). Zawartość wydań się nie zmieniła.
 
+## 0.11.1 – 2026-11-14
+
+### Poprawki
+- **Czarne tło okien GTK3 z GTK-NoCSD** (błąd z 0.10.0): okna z własnym paskiem tytułu (np. gtk3-widget-factory) przy
+  włączonym GTK-NoCSD miały czarne tło zamiast szarego. Ramka z 0.10.0 ustawiała oknu przezroczyste tło (tło i ramkę
+  rysowała warstwa `decoration`); gdy tej warstwy nie ma, a okno nie obsługuje przezroczystości, zostawała czerń.
+  Reguła usunięta – okno ma zwykłe tło, a wygląd okien z ramką z 0.10.0 jest bez zmian (sprawdzone piksel w piksel).
+
 ## 0.11.0 – 2026-11-14
 
 ### Wygląd
