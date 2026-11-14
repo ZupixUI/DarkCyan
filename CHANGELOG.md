@@ -10,6 +10,15 @@ Wersje **0.x** to rozwój: motyw jest dopracowywany i wciąż mogą się w nim z
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). Zawartość wydań się nie zmieniła.
 
+## 0.11.0 – 2026-11-14
+
+### Wygląd
+- **Przełącznik (GTK3, GTK4) bez napisów ON/OFF.** Pole obok kostki jest czarne, stan widać po kostce:
+  wyłączony – szara szklana kostka po lewej, włączony – cyjanowa szklana kostka po prawej (jak w innych motywach).
+- **Kostka ma ten sam rozmiar w obu stanach** (36 × 22 px). Włączona była mniejsza (34 × 20 px) i miała dookoła czarny
+  odstęp, przez który szara ramka przełącznika urywała się przy kostce. Faktura szkła, gradient i jasna krawędź bez zmian.
+- Nieaktywny przełącznik: szara wersja nowych grafik (ta sama metoda co w 0.5.0).
+
 ## 0.10.0 – 2026-11-13
 
 ### Wygląd

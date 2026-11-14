@@ -141,6 +141,8 @@ z zachowaniem jasności, nasycenia i przezroczystości, więc faktura oryginału
 - **libadwaita** (Linux Mint, LMDE): katalogi `libadwaita-1.5` i `libadwaita-1.7` w kolorach DarkCyan,
   okna libadwaity z tą samą ramką co Marco i Muffin (od 0.9.0),
 - **okna GTK3/GTK4 z własnym paskiem tytułu (CSD)**: ta sama ramka Marco i chudy pasek (od 0.10.0),
+- **przełącznik** (GTK3, GTK4) bez napisów ON/OFF – stan widać po szklanej kostce: szara po lewej
+  (wyłączony), cyjanowa po prawej (włączony), w obu stanach tego samego rozmiaru (od 0.11.0),
 - porządki: zdublowane definicje kolorów, nieużywane zmienne w GTK4.
 
 ---
@@ -168,5 +170,6 @@ and `libadwaita-1.7` folders for Linux Mint's patched libadwaita (Mint 22, LMDE 
 `GTK_THEME`, Flatpak apps are not affected; Cinnamon (Muffin) window borders and the window buttons in
 client-side title bars use the same images as the Marco theme. Since 0.9.0 libadwaita windows are drawn
 with the Marco frame too (24 px title bar, 6 px borders, identical window buttons). Since 0.10.0 the same
-frame is drawn by GTK3/GTK4 windows with client-side title bars (CSD). On MATE, Caja forces white desktop icon labels; see the Polish section above for a one-line
+frame is drawn by GTK3/GTK4 windows with client-side title bars (CSD). Since 0.11.0 the switch has no
+ON/OFF labels: a grey glass knob on the left means off, a cyan one on the right means on. On MATE, Caja forces white desktop icon labels; see the Polish section above for a one-line
 user CSS rule that makes selected desktop labels follow the theme.
