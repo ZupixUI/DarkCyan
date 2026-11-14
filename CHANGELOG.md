@@ -10,6 +10,23 @@ Wersje **0.x** to rozwój: motyw jest dopracowywany i wciąż mogą się w nim z
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). Zawartość wydań się nie zmieniła.
 
+## 0.12.0 – 2026-11-14
+
+### Wygląd (libadwaita, Linux Mint 22 i LMDE 7)
+- **Okna wewnętrzne z ramką Marco.** Dialogi otwierane wewnątrz okna (np. „O programie”, Preferencje, pytania
+  „Zapisać zmiany?”, edytor wydarzenia w Kalendarzu) zamiast zaokrąglonego arkusza mają ramkę jak zwykłe okno:
+  pasek tytułu 24 px z poświatą, boki i dół 6 px, prostokątne rogi, cień; w nieaktywnym oknie wersja nieaktywna.
+  Pytania bez paska dostają pusty pasek 24 px (jak okno komunikatu w Marco).
+- **Przycisk „zamknij” w dialogu** z lewą fazą – w Marco lewą krawędź daje sąsiedni przycisk, a w dialogu „X” stoi
+  sam; osobna grafika 37 × 24 px (`dc-mf-close-solo-*.png`).
+- **Tylko pierwszy wiersz tytułu w pasku 24 px:** tytuł z podtytułem (Adw.WindowTitle, np. Edytor tekstu: plik +
+  katalog) i przycisk „Nowe wydarzenie” w Kalendarzu (tytuł + nazwa kalendarza) wystawały poza pasek – teraz zostaje
+  sam tytuł, a przyciski „Anuluj”/„Zapisz” mają 18 px jak inne przyciski w pasku.
+
+### Poprawki
+- **Ramka okna ściemnia się razem z treścią** pod otwartym dialogiem (boki i dół ramki leżą poza obszarem, który
+  libadwaita przyciemnia, i zostawały jasne).
+
 ## 0.11.1 – 2026-11-14
 
 ### Poprawki
