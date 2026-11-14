@@ -10,6 +10,18 @@ Wersje **0.x** to rozwój: motyw jest dopracowywany i wciąż mogą się w nim z
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). Zawartość wydań się nie zmieniła.
 
+## 0.13.0 – 2026-11-14
+
+### Wygląd (GTK3)
+- **Programy na libhandy z ramką Marco** (np. Dyski / gnome-disks): okno libhandy rysuje się inaczej niż zwykłe okno
+  GTK3 – tło i ramka w samym oknie, paski tytułu głęboko w treści, czasem dwa obok siebie. Teraz: pasek 24 px z poświatą,
+  boki i dół 6 px, przyciski okna z Marco, przyciski programu 18 px; dwa paski tworzą jeden ciągły pasek (separator między
+  nimi nie przecina paska). Także w oknie nieaktywnym, po maksymalizacji i bez kompozytora (bez podwójnej ramki).
+- **Ogólne reguły paska GTK3:** przyciski programu na dowolnej głębokości w pasku (grupy, pudełka, miejsce tytułu), bez
+  menu i dymków; **pola tekstowe** w pasku (np. wyszukiwarka Menedżera oprogramowania) 20 px, przycisk przyklejony do pola
+  tej samej wysokości; przyciski z obrazkiem z Glade (`set_image`) 18 px jak pozostałe – wcześniej pasek rósł do 27 px,
+  a przyciski zjeżdżały w dół.
+
 ## 0.12.0 – 2026-11-14
 
 ### Wygląd (libadwaita, Linux Mint 22 i LMDE 7)

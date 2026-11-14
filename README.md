@@ -142,7 +142,8 @@ z zachowaniem jasności, nasycenia i przezroczystości, więc faktura oryginału
   okna libadwaity z tą samą ramką co Marco i Muffin (od 0.9.0),
   także okna wewnętrzne (dialogi „O programie”, Preferencje, pytania) – od 0.12.0; w pasku 24 px tylko
   pierwszy wiersz tytułu (tytuł z podtytułem, przycisk „Nowe wydarzenie” w Kalendarzu),
-- **okna GTK3/GTK4 z własnym paskiem tytułu (CSD)**: ta sama ramka Marco i chudy pasek (od 0.10.0),
+- **okna GTK3/GTK4 z własnym paskiem tytułu (CSD)**: ta sama ramka Marco i chudy pasek (od 0.10.0), także programy
+  na libhandy, np. Dyski (od 0.13.0); przyciski i pola tekstowe w pasku GTK3 dopasowane niezależnie od układu paska,
 - **przełącznik** (GTK3, GTK4) bez napisów ON/OFF – stan widać po szklanej kostce: szara po lewej
   (wyłączony), cyjanowa po prawej (włączony), w obu stanach tego samego rozmiaru (od 0.11.0),
 - porządki: zdublowane definicje kolorów, nieużywane zmienne w GTK4.
@@ -174,5 +175,6 @@ client-side title bars use the same images as the Marco theme. Since 0.9.0 libad
 with the Marco frame too (24 px title bar, 6 px borders, identical window buttons). Since 0.10.0 the same
 frame is drawn by GTK3/GTK4 windows with client-side title bars (CSD). Since 0.11.0 the switch has no
 ON/OFF labels: a grey glass knob on the left means off, a cyan one on the right means on. Since 0.12.0 libadwaita
-dialogs inside a window (About, Preferences, alerts) get the same Marco frame too. On MATE, Caja forces white desktop icon labels; see the Polish section above for a one-line
+dialogs inside a window (About, Preferences, alerts) get the same Marco frame too. Since 0.13.0 also GTK3 apps
+built on libhandy (e.g. Disks) use it. On MATE, Caja forces white desktop icon labels; see the Polish section above for a one-line
 user CSS rule that makes selected desktop labels follow the theme.
