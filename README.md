@@ -15,7 +15,7 @@ Powstał jako fork motywu **DarkCold**: niebieski akcent zamieniony na cyjan, do
 - **DarkCyan**, autor *Zupix*: cyjanowy akcent i poprawki opisane niżej
 - **Motyw Cinnamon** (`cinnamon/`) zbudowany na bazie **Mint-Y** z projektu Linux Mint
   (https://github.com/linuxmint/mint-themes, GPL-3.0), z kolorami i grafikami DarkCyan
-- **Arkusze libadwaita** (`libadwaita-1.5/`, `libadwaita-1.7/`) wzięte z motywu **Mint-L**
+- **Arkusze libadwaita** (`libadwaita-1.5/`, `libadwaita-1.7/`, `libadwaita-1.9/`) wzięte z motywu **Mint-L**
   (https://github.com/linuxmint/mint-l-theme, GPL-3.0; to niezmieniony arkusz libadwaita, LGPL-2.1+),
   z kolorami DarkCyan i oknem jak ramka Marco/Muffina
 
@@ -30,6 +30,8 @@ Licencja: GPL-3.0 (pliki `GPL` i `LICENSE`).
 | `gtk-3.0/` | aplikacje GTK3 starsze niż 3.20 (fallback) |
 | `gtk-4.0/` | aplikacje GTK4 |
 | `libadwaita-1.5/`, `libadwaita-1.7/` | aplikacje libadwaita w Linux Mint 22 (1.5) i LMDE 7 (1.7) |
+| `libadwaita-1.9/` | aplikacje libadwaita w Linux Mint 27 (1.9, jeden plik `gtk.css`) |
+| `labwc/` | ramka okien kompozytora labwc (Wayland, np. MATE-Wayland) – `themerc` + przyciski PNG |
 | `metacity-1/` | ramki okien Marco (MATE) i Metacity; ramki Cinnamon (Muffin) rysuje `gtk-3.20/` tymi samymi grafikami |
 | `xfwm4/` | ramki okien Xfwm4 (Xfce) |
 | `cinnamon/` | powłoka Cinnamon: panel, menu, kalendarz, powiadomienia, Alt+Tab |
@@ -66,8 +68,8 @@ tak samo jak GTK3. **Zmienna `GTK_THEME` nie jest potrzebna.**
 ### libadwaita (Linux Mint, LMDE)
 
 Aplikacje oparte na **libadwaita** (np. Dyski, Edytor tekstu, wiele nowych aplikacji GNOME) normalnie
-ignorują motywy GTK. **Linux Mint 22 i LMDE 7** mają poprawioną libadwaitę, która czyta katalog
-`libadwaita-1.5` lub `libadwaita-1.7` z wybranego motywu – DarkCyan je ma, więc takie programy
+ignorują motywy GTK. **Linux Mint 22, LMDE 7 i Linux Mint 27** mają poprawioną libadwaitę, która czyta katalog
+`libadwaita-1.5`, `libadwaita-1.7` lub `libadwaita-1.9` z wybranego motywu – DarkCyan je ma, więc takie programy
 dostają kolory DarkCyan bez żadnych ustawień, a ich okna wyglądają jak okna z ramką Marco/Muffina
 (chudy pasek 24 px, boki i dół ramki, te same przyciski okna).
 
@@ -76,6 +78,35 @@ dostają kolory DarkCyan bez żadnych ustawień, a ich okna wyglądają jak okna
 - W innych dystrybucjach (bez łatki Minta) katalogi libadwaita nic nie zmieniają.
 - Test bez przełączania motywu: `ADW_DEBUG_THEMES=1 ADW_DEBUG_THEME_NAME=DarkCyan gnome-text-editor`
   (w terminalu widać, który katalog został wczytany).
+
+### labwc (Wayland, np. MATE-Wayland)
+
+labwc nie wybiera motywu ramki z ustawień Wyglądu – nazwę podaje się w jego pliku `rc.xml`, w sekcji `<theme>`:
+
+```xml
+<name>DarkCyan</name>
+<cornerRadius>0</cornerRadius>
+<titlebar><layout>menu:iconify,max,close</layout></titlebar>
+```
+
+`cornerRadius 0` daje kanciaste rogi, a `layout` – przycisk menu z lewej, jak w Marco (oba opcjonalne).
+
+- **MATE-Wayland** uruchamia labwc z katalogu `/etc/xdg/mate-wayland-desktop`, a jeśli istnieje
+  `~/.config/mate-wayland-desktop/rc.xml` – z tej kopii użytkownika (ma pierwszeństwo, nie wymaga uprawnień
+  administratora i nie nadpisze jej aktualizacja). Kopiuje się cały katalog, bo są w nim też `autostart`, `environment`
+  i `menu.xml`:
+
+  ```
+  cp -r /etc/xdg/mate-wayland-desktop ~/.config/
+  sed -i 's|<cornerRadius>[0-9]*</cornerRadius>|<name>DarkCyan</name>\n    <cornerRadius>0</cornerRadius>|; s|<layout>icon:iconify,max,close</layout>|<layout>menu:iconify,max,close</layout>|' ~/.config/mate-wayland-desktop/rc.xml
+  ```
+
+  i wylogowuje się (przełączenie na kopię użytkownika działa od następnego logowania; późniejsze zmiany w niej
+  wystarczy przeładować poleceniem `labwc --reconfigure`).
+- **Inne sesje labwc:** ten sam fragment w `~/.config/labwc/rc.xml`, potem `labwc --reconfigure`.
+
+labwc rysuje pasek gradientem (bez grafik), więc ramka jest uproszczoną wersją ramki Marco: te same przyciski, pasek
+z szarym połyskiem i cyjanową poświatą od dołu, ramka 1 px. Czcionkę paska ustawia `rc.xml` (MATE-Wayland: Noto Sans 10).
 
 ### MATE: pulpit Caja
 
@@ -138,12 +169,13 @@ z zachowaniem jasności, nasycenia i przezroczystości, więc faktura oryginału
 - `index.theme` w pełnym formacie – DarkCyan pojawia się w *Wygląd → Motyw*,
 - **ramki okien w Cinnamon** z tymi samymi grafikami co Marco, **przyciski okna** z Marco także
   w oknach z własnym paskiem (GTK3, GTK4, libadwaita),
-- **libadwaita** (Linux Mint, LMDE): katalogi `libadwaita-1.5` i `libadwaita-1.7` w kolorach DarkCyan,
+- **libadwaita** (Linux Mint, LMDE): katalogi `libadwaita-1.5`, `libadwaita-1.7` i (od 0.14.0) `libadwaita-1.9` w kolorach DarkCyan,
   okna libadwaity z tą samą ramką co Marco i Muffin (od 0.9.0),
   także okna wewnętrzne (dialogi „O programie”, Preferencje, pytania) – od 0.12.0; w pasku 24 px tylko
   pierwszy wiersz tytułu (tytuł z podtytułem, przycisk „Nowe wydarzenie” w Kalendarzu),
 - **okna GTK3/GTK4 z własnym paskiem tytułu (CSD)**: ta sama ramka Marco i chudy pasek (od 0.10.0), także programy
   na libhandy, np. Dyski (od 0.13.0); przyciski i pola tekstowe w pasku GTK3 dopasowane niezależnie od układu paska,
+- **okna komunikatów GTK3** rysowane przez program (CSD, Linux Mint 27): ta sama ramka Marco z pustym paskiem 24 px (od 0.14.0),
 - **przełącznik** (GTK3, GTK4) bez napisów ON/OFF – stan widać po szklanej kostce: szara po lewej
   (wyłączony), cyjanowa po prawej (włączony), w obu stanach tego samego rozmiaru (od 0.11.0),
 - porządki: zdublowane definicje kolorów, nieużywane zmienne w GTK4.
@@ -176,5 +208,6 @@ with the Marco frame too (24 px title bar, 6 px borders, identical window button
 frame is drawn by GTK3/GTK4 windows with client-side title bars (CSD). Since 0.11.0 the switch has no
 ON/OFF labels: a grey glass knob on the left means off, a cyan one on the right means on. Since 0.12.0 libadwaita
 dialogs inside a window (About, Preferences, alerts) get the same Marco frame too. Since 0.13.0 also GTK3 apps
-built on libhandy (e.g. Disks) use it. On MATE, Caja forces white desktop icon labels; see the Polish section above for a one-line
+built on libhandy (e.g. Disks) use it. Since 0.14.0: a `libadwaita-1.9` folder for Linux Mint 27, a `labwc` window frame (Wayland), and GTK3
+message dialogs, which Mint 27 draws client-side, get the Marco frame as well. On MATE, Caja forces white desktop icon labels; see the Polish section above for a one-line
 user CSS rule that makes selected desktop labels follow the theme.

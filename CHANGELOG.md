@@ -10,6 +10,39 @@ Wersje **0.x** to rozwój: motyw jest dopracowywany i wciąż mogą się w nim z
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). Zawartość wydań się nie zmieniła.
 
+## 0.14.0 – 2026-11-16
+
+### Linux Mint 27 (libadwaita 1.9, Cinnamon 6.8)
+- **Nowy katalog `libadwaita-1.9`.** libadwaita 1.9.1 Minta czyta z motywu jeden plik `libadwaita-1.9/gtk.css`
+  (tryb ciemny i wysoki kontrast są w nim jako `@media`), a nie cztery jak 1.5/1.7. Zbudowany z arkusza Mint-L 1.9
+  tymi samymi regułami co 1.5/1.7: kolory DarkCyan, ramka Marco, dialogi wewnętrzne, przyciski okna z Marco.
+  Sprawdzone na libadwaicie 1.9.1 Minta z GTK 4.22 (Ubuntu 26.04): okna i dialogi jak w 1.7, Kalendarz 50 i Archiwa
+  44.6, tryb ciemny systemu bez zmian, 0 ostrzeżeń parsera.
+- **Przyciski okna w libadwaicie 1.9:** GTK 4.22 dodaje im klasę `.image-button`, przez co łapały je reguły płaskich
+  przycisków paska Mint-L (5–7 klas, zerowały tło) i znikały grafiki Marco – te reguły pomijają teraz przyciski okna.
+- **Okna komunikatów GTK3 z ramką Marco.** W Mincie 27 komunikaty (np. „Przenieść do kosza?” w Nemo) rysują własną
+  ramkę (CSD) i Muffin ich nie obramowuje – były bez ramki (tak samo w motywach Minta). Teraz: ramka jak w zwykłym
+  oknie – pasek 24 px z poświatą (pusty: bez tytułu i przycisków), boki i dół 6 px, wersja dla okna nieaktywnego,
+  także bez kompozytora. Wcześniej w miejscu paska mógł się pojawić biały pas 16 px. GTK3 Minta 27 daje komunikatom
+  pusty pasek nagłówka (18 px) i dokłada do niego własny CSS o wyższym priorytecie niż motyw (tło w kolorze okna,
+  `min-height: 0`) – motyw robi ten pasek przezroczystym (`opacity: 0`) i dopełnia go marginesem do 24 px, więc spod
+  spodu widać grafikę ramki.
+
+### labwc (Wayland – np. MATE-Wayland na Ubuntu 26.04)
+- **Nowy katalog `labwc/`: ramka okien dla kompozytora labwc.** labwc nie obsługuje grafik paska ani ramki, więc:
+  przyciski to grafiki Marco (z wersjami po najechaniu i dla okna nieaktywnego), pasek to gradient z kolorów grafiki
+  Marco (szary połysk u góry, cyjanowa poświata od dołu; w oknie nieaktywnym bez poświaty), ramka – ciemna linia 1 px,
+  tytuł cyjanowy / przygaszony, menu okna i przełącznik okien w kolorach DarkCyan. Kanciaste rogi i kolejność
+  przycisków jak w Marco ustawia się w `rc.xml` labwc (opis w README): `<cornerRadius>0</cornerRadius>`,
+  `<titlebar><layout>menu:iconify,max,close</layout></titlebar>`. Sprawdzone na labwc 0.9.3 i w MATE-Wayland.
+- **labwc w README:** jak włączyć ramkę DarkCyan w MATE-Wayland (kopia `/etc/xdg/mate-wayland-desktop` w
+  `~/.config/mate-wayland-desktop`) i w innych sesjach labwc.
+
+### Poprawki
+- **Okno GTK4 w tle (np. Archiwa pod „O programie”):** pasek tytułu wchodził na prawą ramkę i przyciski okna stały
+  przy samej krawędzi – reguła paska dla okna nieaktywnego była silniejsza od odsunięcia paska od ramki. Dotyczy też
+  libadwaity 1.5/1.7.
+
 ## 0.13.0 – 2026-11-14
 
 ### Wygląd (GTK3)

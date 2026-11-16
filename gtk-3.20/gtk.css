@@ -4525,6 +4525,29 @@ window.background.csd:not(.popup).unified > deck > *, window.background.solid-cs
 window.background.csd:not(.popup).unified > deck leaflet > separator, window.background.solid-csd:not(.popup).unified > deck leaflet > separator, dialog.background.csd:not(.popup).unified > deck leaflet > separator, dialog.background.solid-csd:not(.popup).unified > deck leaflet > separator { opacity: 0; }   /* deck (HdyDeck) nie zna marginesów CSS, jego dziecko tak */
 window.background.csd:not(.popup).maximized.unified > deck > *, window.background.csd:not(.popup).fullscreen.unified > deck > *, window.background.csd:not(.popup).tiled.unified > deck > *, window.background.csd:not(.popup).tiled-top.unified > deck > *, window.background.csd:not(.popup).tiled-left.unified > deck > *, window.background.csd:not(.popup).tiled-right.unified > deck > *, window.background.csd:not(.popup).tiled-bottom.unified > deck > *, window.background.solid-csd:not(.popup).maximized.unified > deck > *, window.background.solid-csd:not(.popup).fullscreen.unified > deck > *, window.background.solid-csd:not(.popup).tiled.unified > deck > *, window.background.solid-csd:not(.popup).tiled-top.unified > deck > *, window.background.solid-csd:not(.popup).tiled-left.unified > deck > *, window.background.solid-csd:not(.popup).tiled-right.unified > deck > *, window.background.solid-csd:not(.popup).tiled-bottom.unified > deck > *, dialog.background.csd:not(.popup).maximized.unified > deck > *, dialog.background.csd:not(.popup).fullscreen.unified > deck > *, dialog.background.csd:not(.popup).tiled.unified > deck > *, dialog.background.csd:not(.popup).tiled-top.unified > deck > *, dialog.background.csd:not(.popup).tiled-left.unified > deck > *, dialog.background.csd:not(.popup).tiled-right.unified > deck > *, dialog.background.csd:not(.popup).tiled-bottom.unified > deck > *, dialog.background.solid-csd:not(.popup).maximized.unified > deck > *, dialog.background.solid-csd:not(.popup).fullscreen.unified > deck > *, dialog.background.solid-csd:not(.popup).tiled.unified > deck > *, dialog.background.solid-csd:not(.popup).tiled-top.unified > deck > *, dialog.background.solid-csd:not(.popup).tiled-left.unified > deck > *, dialog.background.solid-csd:not(.popup).tiled-right.unified > deck > *, dialog.background.solid-csd:not(.popup).tiled-bottom.unified > deck > * { margin: 0; }
 
+/* ==== DarkCyan – okna komunikatów z własną ramką (CSD, Mint 27) jak ramka Marco ==== */
+messagedialog.background.csd > decoration, messagedialog.background.solid-csd > decoration {
+  border: none; border-radius: 0; box-shadow: none; padding: 0 6px 6px 6px;
+  background-color: @theme_bg_color;
+  background-image: url("darkelements/ramka/pasek-left-focused.png"), url("darkelements/ramka/pasek-right-focused.png"), url("darkelements/ramka/pasek-mid-focused.png"), url("darkelements/ramka/boki-bottom-left-focused.png"), url("darkelements/ramka/boki-bottom-right-focused.png"), url("darkelements/ramka/boki-bottom-mid-focused.png"), url("darkelements/ramka/boki-left-focused.png"), url("darkelements/ramka/boki-right-focused.png");
+  background-size: 10px 24px, 10px 24px, 100% 24px, 6px 6px, 6px 6px, 10px 6px, 6px 10px, 6px 10px; background-position: left top, right top, left top, left bottom, right bottom, left bottom, left top, right top; background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, repeat-x, repeat-y, repeat-y;
+}
+messagedialog.background.csd > decoration:backdrop, messagedialog.background.solid-csd > decoration:backdrop {
+  background-image: url("darkelements/ramka/pasek-left-unfocused.png"), url("darkelements/ramka/pasek-right-unfocused.png"), url("darkelements/ramka/pasek-mid-unfocused.png"), url("darkelements/ramka/boki-bottom-left-unfocused.png"), url("darkelements/ramka/boki-bottom-right-unfocused.png"), url("darkelements/ramka/boki-bottom-mid-unfocused.png"), url("darkelements/ramka/boki-left-unfocused.png"), url("darkelements/ramka/boki-right-unfocused.png");
+  background-size: 10px 24px, 10px 24px, 6px 24px, 6px 6px, 6px 6px, 10px 6px, 6px 10px, 6px 10px; background-repeat: no-repeat, no-repeat, repeat-x, no-repeat, no-repeat, repeat-x, repeat-y, repeat-y;
+}
+messagedialog.background.solid-csd > decoration { margin: 0 4px 4px 4px; padding: 0 2px 2px 2px; }
+messagedialog.background.csd > box.titlebar, messagedialog.background.csd > box.titlebar:backdrop, messagedialog.background.solid-csd > box.titlebar, messagedialog.background.solid-csd > box.titlebar:backdrop {
+  min-height: 24px; padding: 0; margin: 0; border: none; border-radius: 0; box-shadow: none; background: none;
+}
+/* GTK3 Minta 27: pusty headerbar + własny CSS (provider „<data>”, priorytet wyższy niż motyw: tło @theme_bg_color,
+   min-height 0, padding 0, bez obramowania) – motyw nie przebije tych właściwości, więc pasek jest niewidoczny
+   (opacity – tej właściwości tamten CSS nie ustawia), a margin-bottom dopełnia jego 18 px do 24 px paska ramki */
+messagedialog.background.csd > headerbar.titlebar, messagedialog.background.csd > headerbar.titlebar:backdrop, messagedialog.background.solid-csd > headerbar.titlebar, messagedialog.background.solid-csd > headerbar.titlebar:backdrop {
+  min-height: 18px; padding: 0; margin: 0 0 6px 0; border: none; border-radius: 0; box-shadow: none; background: none;
+  opacity: 0;
+}
+
 /* ==== DarkCyan – okna z własnym paskiem (CSD) jak ramka Marco/Muffina (GTK3) ====
    Okno samo rysuje ramkę w węźle `decoration` (jak Muffin dla zwykłych okien): pasek 24 px, boki i dół 6 px.
    Grubość ramki = padding decoration; treść i pasek tytułu leżą w środku, pasek jest przezroczysty. */
