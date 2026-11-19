@@ -10,6 +10,23 @@ Wersje **0.x** to rozwój: motyw jest dopracowywany i wciąż mogą się w nim z
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). Zawartość wydań się nie zmieniła.
 
+## 0.15.0 – 2026-11-20
+
+### Wygląd
+- **Jaśniejszy, bardziej cyjanowy przycisk pod kursorem, wciśnięty i zaznaczony** (np. lista rozwijana w MATE Tweak,
+  przełączniki, przyciski pasków narzędzi, nagłówki kolumn; także wypełnienie paska postępu) – grafika
+  `button-hover.png` w GTK3 i GTK4: środek gradientu #035170 → #0e83ab, połysk i poświata zachowane (wariant B z 4).
+  Dotąd ciemny, mocno nasycony cyjan wyglądał na niebieski obok płaskiego #3299BB suwaków. Tekst, ikony i strzałki na
+  tym tle są ciemne (#060A0F, jak w zaznaczonych wierszach) – kontrast 4,8:1 (cyjanowy tekst miałby ~2,5:1).
+  To samo w libadwaicie (1.5/1.7/1.9): przyciski paska po najechaniu i wciśnięte oraz „Zapisz” – jasny cyjan, ciemny napis
+  (przełącznik widoków w pasku bez zmian – libadwaita rysuje mu tło paska, więc napis zostaje cyjanowy).
+- **Pozostałe cyjanowe akcenty w tym samym odcieniu:** poświata u dołu zwykłych przycisków i list rozwijanych, aktywne
+  karty (u góry, na dole i z boku – tekst zostaje cyjanowy) i włączony przełącznik. Przemalowane tylko cyjanowe piksele
+  grafik, płynnie – wygaszające się końcówki gradientów zostają ciemne, więc przejścia są takie jak wcześniej.
+- **Podświetlona pozycja menu** (menu Caja na pulpicie, menu kontekstowe, paski menu programów, podmenu): ten sam
+  połysk co przycisk zamiast prostego przejścia w starym odcieniu i ciemny tekst, strzałka podmenu, skrót i znacznik wyboru
+  (wariant M3; wcześniej cyjanowy tekst miał 3,8:1). Menu w dymkach GTK3/GTK4 bez zmian (płaskie, 0.7.0).
+
 ## 0.14.0 – 2026-11-16
 
 ### Linux Mint 27 (libadwaita 1.9, Cinnamon 6.8)
