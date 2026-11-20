@@ -178,6 +178,11 @@ z zachowaniem jasności, nasycenia i przezroczystości, więc faktura oryginału
 - **okna komunikatów GTK3** rysowane przez program (CSD, Linux Mint 27): ta sama ramka Marco z pustym paskiem 24 px (od 0.14.0),
 - **przełącznik** (GTK3, GTK4) bez napisów ON/OFF – stan widać po szklanej kostce: szara po lewej
   (wyłączony), cyjanowa po prawej (włączony), w obu stanach tego samego rozmiaru (od 0.11.0),
+- **jaśniejszy, bardziej cyjanowy akcent** (od 0.15.0): przycisk pod kursorem, wciśnięty i zaznaczony, aktywne karty,
+  przełącznik, podświetlona pozycja menu – z ciemnym tekstem na jasnym cyjanie; od 0.15.1 także GTK2, Cinnamon,
+  suwaki i paski przewijania oraz poświata paska tytułu aktywnego okna,
+- **strzałki GTK2** (od 0.15.1): jednolite jak w GTK3 – cyjanowe na ciemnym tle, ciemne na jasnym cyjanie
+  (wcześniej złote, po motywie bazowym),
 - porządki: zdublowane definicje kolorów, nieużywane zmienne w GTK4.
 
 ---
@@ -209,5 +214,8 @@ frame is drawn by GTK3/GTK4 windows with client-side title bars (CSD). Since 0.1
 ON/OFF labels: a grey glass knob on the left means off, a cyan one on the right means on. Since 0.12.0 libadwaita
 dialogs inside a window (About, Preferences, alerts) get the same Marco frame too. Since 0.13.0 also GTK3 apps
 built on libhandy (e.g. Disks) use it. Since 0.14.0: a `libadwaita-1.9` folder for Linux Mint 27, a `labwc` window frame (Wayland), and GTK3
-message dialogs, which Mint 27 draws client-side, get the Marco frame as well. On MATE, Caja forces white desktop icon labels; see the Polish section above for a one-line
+message dialogs, which Mint 27 draws client-side, get the Marco frame as well. Since 0.15.0 hovered, pressed
+and selected buttons, active tabs, the switch and highlighted menu items use a brighter cyan with dark text;
+0.15.1 extends this to GTK2, Cinnamon, sliders, scrollbars and the active title bar glow, and GTK2 arrows now
+match GTK3 (flat cyan, dark on a cyan background). On MATE, Caja forces white desktop icon labels; see the Polish section above for a one-line
 user CSS rule that makes selected desktop labels follow the theme.

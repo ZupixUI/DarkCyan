@@ -3310,6 +3310,7 @@ On-Screen Keyboard (<= Cinnamon 6.4)
 }
 .window-list-item-box:hover, .window-list-item-box:groupFocus,
 .grouped-window-list-item-box:hover, .grouped-window-list-item-box:focus {
+  color: #060a0f; /* 0.15.1: ciemny tekst na jasnym cyjanie */
   background-color: transparent;
   border-image: url("dc-assets/button-hover.png") 3 3 3 3;
 }

@@ -10,6 +10,33 @@ Wersje **0.x** to rozwój: motyw jest dopracowywany i wciąż mogą się w nim z
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). Zawartość wydań się nie zmieniła.
 
+## 0.15.1 – 2026-11-20
+
+Dokończenie jaśniejszego cyjanu z 0.15.0 – miejsca, w których został jeszcze stary, ciemny odcień.
+
+### Wygląd
+- **Pasek tytułu aktywnego okna:** cyjanowa poświata u dołu paska jaśniejsza i bardziej cyjanowa w środku, przy
+  brzegach okna dalej gaśnie do czerni (wariant B – ten sam przepis co aktywne karty). Marco, Muffin (Cinnamon), okna
+  GTK3/GTK4 z własnym paskiem i libadwaita (1.5/1.7/1.9); w labwc dolny kolor gradientu paska #005c82 → #0f91bc.
+  Pasek okna nieaktywnego bez zmian.
+- **GTK3 i GTK4:** kostka wyłączonego przełącznika (cyjanowa poświata), pionowy pasek postępu (jak poziomy od 0.15.0),
+  gałka suwaka pod kursorem, wciśnięty suwak i strzałki paska przewijania pod kursorem, uchwyt podziału okna.
+  Grafiki, które były już jasne, nie jaśnieją ponad nowy przycisk (nie bieleją).
+- **GTK2 (stare programy, wtyczka GTK2 w qt5ct):** to samo co w GTK3 – jasny cyjan przycisku pod kursorem i wciśniętego
+  (też na pasku narzędzi i w liście rozwijanej), podświetlonej pozycji menu, nagłówka kolumny, paska postępu, aktywnej
+  karty, suwaków i pasków przewijania – i ciemny tekst na nim (#060A0F). Na pasku postępu tekst nad wypełnieniem jest
+  ciemny, nad pustą częścią cyjanowy. Pola wyboru i opcji oraz pozycje paska menu zostają cyjanowe (ciemne tło).
+- **Strzałki GTK2 jak w GTK3/GTK4:** jednolity trójkąt (kształt ikon strzałek GTK3 w MATE, 16 px) – cyjanowy #65d0f0
+  na ciemnym tle, ciemny #060A0F na jasnym cyjanie (lista rozwijana i nagłówek kolumny pod kursorem, wciśnięte,
+  podświetlona pozycja menu), przygaszony cyjan w wyłączonych. Od początku motywu strzałki GTK2 były złote, cieniowane
+  (spadek po motywie bazowym), a nieaktywne zawsze wskazywały w dół.
+- **Cinnamon:** podświetlona pozycja menu z tym samym połyskiem co przycisk (jak w GTK3) i ciemnym tekstem, przycisk
+  listy okien pod kursorem w jasnym cyjanie z ciemnym tekstem, aktywny przycisk listy okien z nową poświatą.
+
+### Poprawki
+- **GTK2: tekst listy rozwijanej pod kursorem** był cyjanowy na jasnym cyjanie (słabo czytelny) – napis leży obok
+  przycisku, nie w nim, więc nie łapała go reguła ciemnego tekstu.
+
 ## 0.15.0 – 2026-11-20
 
 ### Wygląd

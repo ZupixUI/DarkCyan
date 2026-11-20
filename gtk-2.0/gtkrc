@@ -272,7 +272,7 @@ style "optionmenu" = "default"{
 		image{
 			function		= TAB
 			state			= PRELIGHT
-			overlay_file	= "Arrows/arrow-down.png"
+			overlay_file	= "Arrows/arrow-down-dark.png"
 			overlay_border	= {0,0,0,0}
 			overlay_stretch	= FALSE
 		}
@@ -837,7 +837,7 @@ image
 }
 
 style "progressbar" {
-    fg[PRELIGHT] 	= "#65d0f0"
+    fg[PRELIGHT] 	= "#060A0F"
     text[PRELIGHT] = "#65d0f0"
     xthickness 	= 2
     ythickness 	= 2
@@ -1071,7 +1071,7 @@ image
 {
     function		= ARROW
     state			= PRELIGHT
-    overlay_file	= "Arrows/arrow-right.png"
+    overlay_file	= "Arrows/arrow-right-dark.png"
     overlay_stretch	= FALSE
     arrow_direction	= RIGHT
 }
@@ -1460,3 +1460,45 @@ style "separator" {
     bg[NORMAL] = "#191919"
 }
 widget "*nautilus*side*" 		style:highest "separator"
+
+# ===== 0.15.1: ciemny tekst na jasnym cyjanie (przycisk pod kursorem/wciśnięty, pozycja menu, nagłówek kolumny) =====
+style "dc-ciemny-tekst" {
+	fg[PRELIGHT]		= "#060A0F"
+	fg[ACTIVE]		= "#060A0F"
+	text[PRELIGHT]		= "#060A0F"
+	text[ACTIVE]		= "#060A0F"
+}
+style "dc-cyjan-tekst" {
+	fg[PRELIGHT]		= "#65d0f0"
+	fg[ACTIVE]		= "#65d0f0"
+	text[PRELIGHT]		= "#65d0f0"
+	text[ACTIVE]		= "#65d0f0"
+}
+# strzałki w przyciskach (lista rozwijana, nagłówek kolumny): cyjanowe, a na jasnym cyjanie (pod kursorem, wciśnięte) ciemne
+style "dc-strzalki" {
+	engine "pixmap" {
+		image { function = ARROW state = INSENSITIVE arrow_direction = UP overlay_file = "Arrows/arrow-up-insens.png" overlay_stretch = FALSE }
+		image { function = ARROW state = INSENSITIVE arrow_direction = DOWN overlay_file = "Arrows/arrow-down-insens.png" overlay_stretch = FALSE }
+		image { function = ARROW state = INSENSITIVE arrow_direction = LEFT overlay_file = "Arrows/arrow-left-insens.png" overlay_stretch = FALSE }
+		image { function = ARROW state = INSENSITIVE arrow_direction = RIGHT overlay_file = "Arrows/arrow-right-insens.png" overlay_stretch = FALSE }
+		image { function = ARROW state = PRELIGHT arrow_direction = UP overlay_file = "Arrows/arrow-up-dark.png" overlay_stretch = FALSE }
+		image { function = ARROW state = PRELIGHT arrow_direction = DOWN overlay_file = "Arrows/arrow-down-dark.png" overlay_stretch = FALSE }
+		image { function = ARROW state = PRELIGHT arrow_direction = LEFT overlay_file = "Arrows/arrow-left-dark.png" overlay_stretch = FALSE }
+		image { function = ARROW state = PRELIGHT arrow_direction = RIGHT overlay_file = "Arrows/arrow-right-dark.png" overlay_stretch = FALSE }
+		image { function = ARROW state = ACTIVE arrow_direction = UP overlay_file = "Arrows/arrow-up-dark.png" overlay_stretch = FALSE }
+		image { function = ARROW state = ACTIVE arrow_direction = DOWN overlay_file = "Arrows/arrow-down-dark.png" overlay_stretch = FALSE }
+		image { function = ARROW state = ACTIVE arrow_direction = LEFT overlay_file = "Arrows/arrow-left-dark.png" overlay_stretch = FALSE }
+		image { function = ARROW state = ACTIVE arrow_direction = RIGHT overlay_file = "Arrows/arrow-right-dark.png" overlay_stretch = FALSE }
+		image { function = ARROW arrow_direction = UP overlay_file = "Arrows/arrow-up.png" overlay_stretch = FALSE }
+		image { function = ARROW arrow_direction = DOWN overlay_file = "Arrows/arrow-down.png" overlay_stretch = FALSE }
+		image { function = ARROW arrow_direction = LEFT overlay_file = "Arrows/arrow-left.png" overlay_stretch = FALSE }
+		image { function = ARROW arrow_direction = RIGHT overlay_file = "Arrows/arrow-right.png" overlay_stretch = FALSE }
+	}
+}
+widget_class "*<GtkButton>*"			style "dc-ciemny-tekst"
+widget_class "*<GtkMenuItem>*"			style "dc-ciemny-tekst"
+# tekst listy rozwijanej (GtkCellView) leży obok przycisku, nie w nim – dostaje stan przycisku, więc też ciemny
+widget_class "*<GtkComboBox>.<GtkCellView>"	style "dc-ciemny-tekst"
+widget_class "*<GtkButton>*<GtkArrow>"		style "dc-strzalki"
+widget_class "*<GtkCheckButton>*"		style "dc-cyjan-tekst"
+widget_class "*<GtkMenuBar>.<GtkMenuItem>*"	style "dc-cyjan-tekst"

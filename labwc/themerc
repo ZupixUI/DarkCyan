@@ -16,7 +16,7 @@ window.active.title.bg: Gradient SplitVertical
 window.active.title.bg.color.splitTo: #565656
 window.active.title.bg.color: #202020
 window.active.title.bg.colorTo: #000000
-window.active.title.bg.colorTo.splitTo: #005c82
+window.active.title.bg.colorTo.splitTo: #0f91bc
 window.inactive.title.bg: Gradient SplitVertical
 window.inactive.title.bg.color.splitTo: #565656
 window.inactive.title.bg.color: #404040
