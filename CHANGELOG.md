@@ -10,6 +10,17 @@ Wersje **0.x** to rozwój: motyw jest dopracowywany i wciąż mogą się w nim z
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). Zawartość wydań się nie zmieniła.
 
+## 0.16.1 – 2026-12-08
+
+Poprawka błędu z 0.15.0: niewidoczne napisy pod ikonami na pulpicie Xfce.
+
+### Poprawki
+- **Napisy ikon na pulpicie Xfce** (xfdesktop) są białe z czarnym cieniem – jak na pulpitach MATE i Cinnamona.
+  Motyw nie miał reguł dla pulpitu Xfce, więc xfdesktop brał swój zapasowy wygląd, a w nim kolor tekstu
+  zaznaczenia – od 0.15.0 ciemny (pod jasny cyjan). Na ciemnej tapecie napisów nie było widać (kontrast 1,2:1,
+  teraz 17:1 na tle #1c1c1c). Zaznaczona ikona bez zmian (ciemny napis na cyjanie, 6,1:1), tylko bez rozmytego
+  czarnego cienia pod napisem. Sprawdzone w xfdesktop 4.20.1 (Linux Mint 27).
+
 ## 0.16.0 – 2026-12-08
 
 Ramka okien Xfwm4 (Xfce) jak Marco – ostatnia ramka, która wyglądała jeszcze jak w DarkCold.

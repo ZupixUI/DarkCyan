@@ -4744,3 +4744,37 @@ statusbar button:checked > *:not(window):not(popover):not(menu) > *:not(window):
 }
 
 /* ==== koniec: pasek ścieżki ==== */
+
+/* ==== DarkCyan – napisy ikon na pulpicie Xfce (pulpit_xfce.py) ==== */
+/* xfdesktop ma własny zapasowy wygląd ikon pulpitu, ale bierze w nim kolor tekstu zaznaczenia
+   (u nas ciemny, pod jasny cyjan) – na ciemnej tapecie napisów nie było widać. Gdy motyw ma
+   te reguły, xfdesktop swoich nie wczytuje, więc tu jest komplet (jak w xfdesktop 4.20). */
+XfdesktopIconView.view {
+    background-color: transparent;
+}
+XfdesktopIconView.view:active {
+    color: @theme_selected_bg_color;
+}
+XfdesktopIconView.view.label {
+    background-color: transparent;
+    border-radius: 3px;
+    color: #ffffff;
+    text-shadow: 1px 1px 2px black;
+}
+XfdesktopIconView.view.label:backdrop {
+    background-color: transparent;
+}
+XfdesktopIconView.view.label:selected {
+    background-color: @theme_selected_bg_color;
+    color: @theme_selected_fg_color;
+    text-shadow: none;
+}
+XfdesktopIconView.view.label:selected:backdrop {
+    background-color: alpha(@theme_selected_bg_color, 0.5);
+}
+XfdesktopIconView.rubberband {
+    background-color: alpha(@theme_selected_bg_color, 0.2);
+    border: 1px solid @theme_selected_bg_color;
+    border-radius: 0;
+}
+/* ==== koniec: pulpit Xfce ==== */

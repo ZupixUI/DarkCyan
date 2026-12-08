@@ -12,6 +12,17 @@ Versions **0.x** are the development phase: the theme is being polished and thin
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). The contents of the releases did not change.
 
+## 0.16.1 – 2026-12-08
+
+A fix for a bug from 0.15.0: invisible labels under desktop icons in Xfce.
+
+### Fixes
+- **Desktop icon labels in Xfce** (xfdesktop) are white with a black shadow – as on the MATE and Cinnamon desktops.
+  The theme had no rules for the Xfce desktop, so xfdesktop used its fallback look, which takes the selected text
+  colour – dark since 0.15.0 (for the bright cyan). On a dark wallpaper the labels could not be seen (contrast 1.2:1,
+  now 17:1 on #1c1c1c). A selected icon is unchanged (dark label on cyan, 6.1:1), only without the blurred black
+  shadow under the label. Tested with xfdesktop 4.20.1 (Linux Mint 27).
+
 ## 0.16.0 – 2026-12-08
 
 The Xfwm4 (Xfce) window frame like Marco – the last frame that still looked like DarkCold.
