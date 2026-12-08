@@ -6,6 +6,9 @@ Powstał jako fork motywu **DarkCold**: niebieski akcent zamieniony na cyjan, do
 
 **Wersja:** zobacz plik `VERSION`, historia zmian w `CHANGELOG.md`.
 
+**Zmiany z porównaniami zrzutów przed/po:** [zupixui.github.io/DarkCyan](https://zupixui.github.io/DarkCyan/)
+– każda wersja od 0.1.0, z opisem i suwakiem pokazującym stan przed zmianą i po niej.
+
 *English summary below.*
 
 ## Pochodzenie
@@ -190,6 +193,8 @@ z zachowaniem jasności, nasycenia i przezroczystości, więc faktura oryginału
 ## English summary
 
 *Version: see `VERSION`; changes are listed (in Polish) in `CHANGELOG.md`.*
+
+*Every change with before/after screenshots (in Polish): [zupixui.github.io/DarkCyan](https://zupixui.github.io/DarkCyan/)*
 
 DarkCyan is a dark GTK theme with a cyan accent (GTK2, GTK3, GTK4, libadwaita apps on Linux Mint/LMDE,
 Marco/Metacity, Muffin (Cinnamon) and Xfwm4 window borders, and a Cinnamon shell theme based on Linux
