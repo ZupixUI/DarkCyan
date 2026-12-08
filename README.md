@@ -10,6 +10,9 @@ It started as a fork of the **DarkCold** theme: the blue accent replaced with cy
 **Every change with before/after screenshots:** [zupixui.github.io/DarkCyan](https://zupixui.github.io/DarkCyan/)
 – every version since 0.1.0, with a description and a slider showing the state before and after the change.
 
+![DarkCyan on MATE: gtk3-widget-factory and Pluma with the Marco window frame](https://zupixui.github.io/DarkCyan/screenshots/mate.png)
+*MATE (Marco): gtk3-widget-factory and Pluma.*
+
 *Polish version below: [Polski](#polski).*
 
 ## Origin
@@ -39,6 +42,36 @@ Licence: GPL-3.0 (the `GPL` and `LICENSE` files).
 | `metacity-1/` | Marco (MATE) and Metacity window borders; Cinnamon (Muffin) borders are drawn by `gtk-3.20/` with the same images |
 | `xfwm4/` | Xfwm4 (Xfce) window borders |
 | `cinnamon/` | Cinnamon shell: panel, menus, calendar, notifications, Alt+Tab |
+
+## Screenshots
+
+### GTK3
+![GTK3: gtk3-widget-factory](https://zupixui.github.io/DarkCyan/screenshots/gtk3.png)
+*gtk3-widget-factory, page 1 – a window that draws its own title bar (CSD) gets the same frame as Marco.*
+
+### GTK4
+![GTK4: gtk4-widget-factory](https://zupixui.github.io/DarkCyan/screenshots/gtk4.png)
+*gtk4-widget-factory, page 1.*
+
+### GTK2
+![GTK2 test window](https://zupixui.github.io/DarkCyan/screenshots/gtk2.png)
+*Old GTK2 apps (and Qt apps using the GTK2 style): the author's test window (Polish labels) under Marco.*
+
+### libadwaita (Linux Mint)
+![libadwaita 1.9 test window](https://zupixui.github.io/DarkCyan/screenshots/libadwaita.png)
+*libadwaita 1.9 as in Linux Mint 27, under Muffin – the window is drawn with the Marco frame images (test window with Polish labels).*
+
+### Cinnamon
+![Cinnamon: main menu, panel and Pluma](https://zupixui.github.io/DarkCyan/screenshots/cinnamon.png)
+*Cinnamon shell theme (main menu, panel) and a Muffin window frame identical to Marco.*
+
+### Xfce (Xfwm4)
+![Xfwm4 window frames](https://zupixui.github.io/DarkCyan/screenshots/xfce.png)
+*Xfwm4 window frames: an inactive and an active window (test windows with Polish labels).*
+
+### labwc (Wayland)
+![labwc window frames](https://zupixui.github.io/DarkCyan/screenshots/labwc.png)
+*labwc (e.g. MATE-Wayland): an inactive window and Pluma.*
 
 ## Installation
 
@@ -205,6 +238,9 @@ Powstał jako fork motywu **DarkCold**: niebieski akcent zamieniony na cyjan, do
 **Zmiany z porównaniami zrzutów przed/po:** [zupixui.github.io/DarkCyan/pl](https://zupixui.github.io/DarkCyan/pl/)
 – każda wersja od 0.1.0, z opisem i suwakiem pokazującym stan przed zmianą i po niej.
 
+![DarkCyan w MATE: gtk3-widget-factory i Pluma w ramce Marco](https://zupixui.github.io/DarkCyan/screenshots/mate.png)
+*MATE (Marco): gtk3-widget-factory i Pluma.*
+
 *English version above.*
 
 ## Pochodzenie
@@ -234,6 +270,36 @@ Licencja: GPL-3.0 (pliki `GPL` i `LICENSE`).
 | `metacity-1/` | ramki okien Marco (MATE) i Metacity; ramki Cinnamon (Muffin) rysuje `gtk-3.20/` tymi samymi grafikami |
 | `xfwm4/` | ramki okien Xfwm4 (Xfce) |
 | `cinnamon/` | powłoka Cinnamon: panel, menu, kalendarz, powiadomienia, Alt+Tab |
+
+## Zrzuty ekranu
+
+### GTK3
+![GTK3: gtk3-widget-factory](https://zupixui.github.io/DarkCyan/screenshots/gtk3.png)
+*gtk3-widget-factory, strona 1 – okno rysujące własny pasek (CSD) dostaje tę samą ramkę co Marco.*
+
+### GTK4
+![GTK4: gtk4-widget-factory](https://zupixui.github.io/DarkCyan/screenshots/gtk4.png)
+*gtk4-widget-factory, strona 1.*
+
+### GTK2
+![Okno testowe GTK2](https://zupixui.github.io/DarkCyan/screenshots/gtk2.png)
+*Stare programy GTK2 (i programy Qt ze stylem GTK2): okno testowe pod Marco.*
+
+### libadwaita (Linux Mint)
+![Okno testowe libadwaita 1.9](https://zupixui.github.io/DarkCyan/screenshots/libadwaita.png)
+*libadwaita 1.9 jak w Linux Mint 27, pod Muffinem – okno rysowane grafikami ramki Marco.*
+
+### Cinnamon
+![Cinnamon: menu główne, panel i Pluma](https://zupixui.github.io/DarkCyan/screenshots/cinnamon.png)
+*Motyw powłoki Cinnamon (menu główne, panel) i ramka okna Muffina identyczna z Marco.*
+
+### Xfce (Xfwm4)
+![Ramki okien Xfwm4](https://zupixui.github.io/DarkCyan/screenshots/xfce.png)
+*Ramki okien Xfwm4: okno nieaktywne i aktywne.*
+
+### labwc (Wayland)
+![Ramki okien labwc](https://zupixui.github.io/DarkCyan/screenshots/labwc.png)
+*labwc (np. MATE-Wayland): okno nieaktywne i Pluma.*
 
 ## Instalacja
 
