@@ -10,6 +10,24 @@ Wersje **0.x** to rozwój: motyw jest dopracowywany i wciąż mogą się w nim z
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). Zawartość wydań się nie zmieniła.
 
+## 0.16.2 – 2026-12-08
+
+Libadwaita: dialogi w wąskich oknach (np. Kalkulator GNOME) z ramką Marco i ikona programu w pasku (Xfce).
+
+### Poprawki
+- **Dialog w wąskim oknie** („O programie”, Preferencje…): gdy okno jest węższe niż ok. 450 px, libadwaita nie pokazuje
+  dialogu na środku, tylko wysuwa go od dołu jako arkusz. Od 0.12.0 ramkę Marco miały tylko dialogi na środku okna –
+  arkusz od dołu był zaokrąglony, z czarnym pasem pod paskiem tytułu i „X” bez lewej fazy, a do tego wystawał w prawo
+  poza okno (np. „X” w Preferencjach widać było w połowie; libadwaita ostrzegała „exceeds AdwBreakpointBin width”).
+  Teraz arkusz ma pełną ramkę Marco (pasek 24 px z poświatą, boki i dół) leżącą na ramce okna – jak drugie okno dosunięte
+  od dołu – prostokątne rogi, „X” z fazą jak w innych dialogach i pełną szerokość okna; przyciemnienie pod nim obejmuje też
+  ramkę okna. Libadwaita 1.5, 1.7 i 1.9 (Mint 22, LMDE 7, Mint 27). Dialogi w szerokich oknach bez zmian.
+- **Pasek okna libadwaity z ikoną programu** (np. Kalkulator GNOME w Xfce): Xfce przenosi ustawienie przycisków z Xfwm4
+  do programów GTK, więc w pasku z lewej jest ikona programu. libadwaita daje jej odstęp 9 px z każdej strony (pod swój
+  pasek 46 px) – w naszym pasku 24 px rozpychało to pasek do 34 px: przyciski i treść zjeżdżały w dół, a tło paska Marco
+  kończyło się w połowie. Teraz ikona ma 16 px z odstępem 4 px i pasek znowu 24 px. Libadwaita 1.5, 1.7 i 1.9; okna bez
+  ikony (MATE, Cinnamon) bez zmian. Programy GTK3/GTK4 bez libadwaity miały to dobrze.
+
 ## 0.16.1 – 2026-12-08
 
 Poprawka błędu z 0.15.0: niewidoczne napisy pod ikonami na pulpicie Xfce.

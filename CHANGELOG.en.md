@@ -12,6 +12,26 @@ Versions **0.x** are the development phase: the theme is being polished and thin
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). The contents of the releases did not change.
 
+## 0.16.2 – 2026-12-08
+
+libadwaita: dialogs in narrow windows (e.g. GNOME Calculator) with the Marco frame and the application icon in the title bar (Xfce).
+
+### Fixes
+- **A dialog in a narrow window** (About, Preferences…): when a window is narrower than about 450 px, libadwaita does
+  not show the dialog in the middle but slides it up from the bottom as a sheet. Since 0.12.0 only dialogs in the middle
+  of the window had the Marco frame – the bottom sheet was rounded, with a black strip under the title bar and an “X”
+  without the left bevel, and it stuck out to the right past the window (e.g. only half of the “X” in Preferences was
+  visible; libadwaita warned “exceeds AdwBreakpointBin width”). Now the sheet has the full Marco frame (24 px title bar
+  with the glow, sides and bottom) lying on the window frame – like a second window docked at the bottom – square
+  corners, the bevelled “X” used in other dialogs and the full window width; the dimming under it also covers the window
+  frame. libadwaita 1.5, 1.7 and 1.9 (Mint 22, LMDE 7, Mint 27). Dialogs in wide windows are unchanged.
+- **A libadwaita title bar with the application icon** (e.g. GNOME Calculator on Xfce): Xfce passes the Xfwm4 button
+  layout on to GTK applications, so there is an application icon on the left of the bar. libadwaita gives it a 9 px gap
+  on every side (for its 46 px bar) – in our 24 px bar this stretched the bar to 34 px: the buttons and the content moved
+  down and the Marco title bar background ended halfway. Now the icon is 16 px with a 4 px gap and the bar is 24 px
+  again. libadwaita 1.5, 1.7 and 1.9; windows without the icon (MATE, Cinnamon) are unchanged. GTK3/GTK4 applications
+  without libadwaita were already fine.
+
 ## 0.16.1 – 2026-12-08
 
 A fix for a bug from 0.15.0: invisible labels under desktop icons in Xfce.
