@@ -40,7 +40,7 @@ Licence: GPL-3.0 (the `GPL` and `LICENSE` files).
 | `libadwaita-1.9/` | libadwaita apps on Linux Mint 27 (1.9, a single `gtk.css` file) |
 | `labwc/` | window frame for the labwc compositor (Wayland, e.g. MATE-Wayland) – `themerc` + PNG buttons |
 | `metacity-1/` | Marco (MATE) and Metacity window borders; Cinnamon (Muffin) borders are drawn by `gtk-3.20/` with the same images |
-| `xfwm4/` | Xfwm4 (Xfce) window borders |
+| `xfwm4/` | Xfwm4 (Xfce) window borders – the same images as Marco (since 0.16.0) |
 | `cinnamon/` | Cinnamon shell: panel, menus, calendar, notifications, Alt+Tab |
 
 ## Screenshots
@@ -67,7 +67,7 @@ Licence: GPL-3.0 (the `GPL` and `LICENSE` files).
 
 ### Xfce (Xfwm4)
 ![Xfwm4 window frames](https://zupixui.github.io/DarkCyan/screenshots/xfce.png)
-*Xfwm4 window frames: an inactive and an active window (test windows with Polish labels).*
+*Xfwm4 window frames, made from the Marco images: an inactive window and Pluma.*
 
 ### labwc (Wayland)
 ![labwc window frames](https://zupixui.github.io/DarkCyan/screenshots/labwc.png)
@@ -206,7 +206,7 @@ keeping lightness, saturation and transparency, so the original texture is uncha
   sidebar is readable in GTK3 too,
 - **undefined colours inherited from DarkCold** (about 120 places) replaced with explicit values,
 - `index.theme` in the full format – DarkCyan shows up in *Appearance → Theme*,
-- **window borders in Cinnamon** with the same images as Marco, **Marco window buttons** also
+- **window borders in Cinnamon** and (since 0.16.0) **Xfwm4 (Xfce)** with the same images as Marco, **Marco window buttons** also
   in windows with their own title bar (GTK3, GTK4, libadwaita),
 - **libadwaita** (Linux Mint, LMDE): the `libadwaita-1.5`, `libadwaita-1.7` and (since 0.14.0) `libadwaita-1.9` folders in DarkCyan colours,
   libadwaita windows with the same frame as Marco and Muffin (since 0.9.0),
@@ -268,7 +268,7 @@ Licencja: GPL-3.0 (pliki `GPL` i `LICENSE`).
 | `libadwaita-1.9/` | aplikacje libadwaita w Linux Mint 27 (1.9, jeden plik `gtk.css`) |
 | `labwc/` | ramka okien kompozytora labwc (Wayland, np. MATE-Wayland) – `themerc` + przyciski PNG |
 | `metacity-1/` | ramki okien Marco (MATE) i Metacity; ramki Cinnamon (Muffin) rysuje `gtk-3.20/` tymi samymi grafikami |
-| `xfwm4/` | ramki okien Xfwm4 (Xfce) |
+| `xfwm4/` | ramki okien Xfwm4 (Xfce) – te same grafiki co Marco (od 0.16.0) |
 | `cinnamon/` | powłoka Cinnamon: panel, menu, kalendarz, powiadomienia, Alt+Tab |
 
 ## Zrzuty ekranu
@@ -295,7 +295,7 @@ Licencja: GPL-3.0 (pliki `GPL` i `LICENSE`).
 
 ### Xfce (Xfwm4)
 ![Ramki okien Xfwm4](https://zupixui.github.io/DarkCyan/screenshots/xfce.png)
-*Ramki okien Xfwm4: okno nieaktywne i aktywne.*
+*Ramki okien Xfwm4 z grafik Marco: okno nieaktywne i Pluma.*
 
 ### labwc (Wayland)
 ![Ramki okien labwc](https://zupixui.github.io/DarkCyan/screenshots/labwc.png)
@@ -434,7 +434,7 @@ z zachowaniem jasności, nasycenia i przezroczystości, więc faktura oryginału
   okna plików czytelny także w GTK3,
 - **niezdefiniowane kolory odziedziczone po DarkCold** (ok. 120 miejsc) zastąpione jawnymi wartościami,
 - `index.theme` w pełnym formacie – DarkCyan pojawia się w *Wygląd → Motyw*,
-- **ramki okien w Cinnamon** z tymi samymi grafikami co Marco, **przyciski okna** z Marco także
+- **ramki okien w Cinnamon** i (od 0.16.0) **Xfwm4 (Xfce)** z tymi samymi grafikami co Marco, **przyciski okna** z Marco także
   w oknach z własnym paskiem (GTK3, GTK4, libadwaita),
 - **libadwaita** (Linux Mint, LMDE): katalogi `libadwaita-1.5`, `libadwaita-1.7` i (od 0.14.0) `libadwaita-1.9` w kolorach DarkCyan,
   okna libadwaity z tą samą ramką co Marco i Muffin (od 0.9.0),

@@ -12,6 +12,29 @@ Versions **0.x** are the development phase: the theme is being polished and thin
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). The contents of the releases did not change.
 
+## 0.16.0 – 2026-12-08
+
+The Xfwm4 (Xfce) window frame like Marco – the last frame that still looked like DarkCold.
+
+### Appearance
+- **Xfwm4 frame made from the Marco images** (`xfwm4/`): title bar corners, sides, bottom and window buttons 1:1 as in
+  Marco – a pixel-by-pixel comparison shows 0 differences, also in inactive windows and with a hovered button. A 24 px
+  title bar instead of 27 px, the title as in Marco (cyan, dimmed in inactive windows, a 1 px black shadow). Previously
+  the bar had no cyan glow (DarkCold's grey sheen and black).
+- **Title bar glow** (variant C of three): bright across the bar, fading about 60 px before the buttons. Marco stretches
+  the glow across the window width, but Xfwm4 cannot scale images (it only tiles them), so the glow cannot grow with
+  the window.
+- **A Marco menu button instead of the app icon** (`show_app_icon=false`). Previously the left corner of the bar showed
+  the app icon – and an empty white square in apps without an icon.
+
+### Known differences from Marco (Xfwm4 limitations)
+- A long title is cut about 120 px earlier (the glow fade takes space in the bar), and the title may be 1 px off.
+- After maximising, the buttons sit right at the screen edge (Marco: 2 px from the edge).
+- A hovered button in an inactive window looks like a hovered button in an active window (Xfwm4 has no separate image).
+
+### Clean-up
+- DarkCold's old XPM images of the Xfwm4 frame removed – the frame is now made of PNG images from `metacity-1`.
+
 ## 0.15.2 – 2026-12-08
 
 A fix for a 0.15.0 bug: dark text in buttons that do not get the bright cyan on hover.

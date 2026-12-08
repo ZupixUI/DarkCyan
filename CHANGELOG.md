@@ -10,6 +10,29 @@ Wersje **0.x** to rozwój: motyw jest dopracowywany i wciąż mogą się w nim z
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). Zawartość wydań się nie zmieniła.
 
+## 0.16.0 – 2026-12-08
+
+Ramka okien Xfwm4 (Xfce) jak Marco – ostatnia ramka, która wyglądała jeszcze jak w DarkCold.
+
+### Wygląd
+- **Ramka Xfwm4 z grafik Marco** (`xfwm4/`): narożniki paska, boki, dół i przyciski okna 1:1 jak w Marco – porównanie
+  piksel po pikselu: 0 różnic, także w oknie nieaktywnym i z przyciskiem pod kursorem. Pasek 24 px zamiast 27 px, tytuł
+  jak w Marco (cyjanowy, w oknie nieaktywnym przygaszony, czarny cień 1 px). Wcześniej pasek nie miał cyjanowej
+  poświaty (szary połysk i czerń z DarkCold).
+- **Poświata paska** (wariant C z trzech): jasna na całym pasku, wygasa ok. 60 px przed przyciskami. Marco rozciąga
+  poświatę na szerokość okna, a Xfwm4 grafik nie skaluje (tylko je powtarza), więc jej zasięg nie może rosnąć razem
+  z oknem.
+- **Przycisk menu jak w Marco zamiast ikony programu** (`show_app_icon=false`). Wcześniej w lewym rogu paska była ikona
+  programu, a w programach bez ikony – pusty biały kwadrat.
+
+### Znane różnice względem Marco (ograniczenia Xfwm4)
+- Długi tytuł ucina się ok. 120 px wcześniej (wygaszanie poświaty zajmuje miejsce na pasku), tytuł bywa przesunięty o 1 px.
+- Po maksymalizacji przyciski stoją przy samej krawędzi ekranu (Marco: 2 px od krawędzi).
+- Przycisk okna nieaktywnego pod kursorem wygląda jak w oknie aktywnym pod kursorem (Xfwm4 nie ma osobnej grafiki).
+
+### Porządki
+- Usunięte stare grafiki XPM ramki Xfwm4 z DarkCold – ramka składa się teraz z grafik PNG z `metacity-1`.
+
 ## 0.15.2 – 2026-12-08
 
 Poprawka błędu z 0.15.0: ciemny napis w przyciskach, które pod kursorem nie dostają jasnego cyjanu.
