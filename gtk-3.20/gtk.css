@@ -4689,3 +4689,58 @@ menu menuitem:hover > label, menu menuitem:hover > arrow, menu menuitem:hover > 
 .menu menuitem:hover > label, .menu menuitem:hover > arrow, .menu menuitem:hover > check, .menu menuitem:hover > radio, .menu menuitem:hover > accelerator, .menu menuitem:hover > image, .menu menuitem:hover > cellview, .menu menuitem:hover > *:not(window):not(popover):not(menu) > label, .menu menuitem:hover > *:not(window):not(popover):not(menu) > arrow, .menu menuitem:hover > *:not(window):not(popover):not(menu) > check, .menu menuitem:hover > *:not(window):not(popover):not(menu) > radio, .menu menuitem:hover > *:not(window):not(popover):not(menu) > accelerator, .menu menuitem:hover > *:not(window):not(popover):not(menu) > image, .menu menuitem:hover > *:not(window):not(popover):not(menu) > cellview, .menu menuitem:hover > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > label, .menu menuitem:hover > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > arrow, .menu menuitem:hover > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > check, .menu menuitem:hover > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > radio, .menu menuitem:hover > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > accelerator, .menu menuitem:hover > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > image, .menu menuitem:hover > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > cellview, .menu menuitem:hover > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > label, .menu menuitem:hover > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > arrow, .menu menuitem:hover > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > check, .menu menuitem:hover > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > radio, .menu menuitem:hover > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > accelerator, .menu menuitem:hover > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > image, .menu menuitem:hover > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > cellview {
     color: @theme_selected_fg_color;
 }
+
+/* ==== DarkCyan – pasek ścieżki GTK3 i przyciski paska stanu (pasek_sciezki.py) ==== */
+
+/* pasek ścieżki: pod kursorem i bieżący folder jasny cyjan jak każdy przycisk (i jak pasek ścieżki GTK4), ciemny napis i ikony */
+.linked.path-bar > button:hover:not(.dc-1):not(.dc-2),
+.linked.path-bar > button:checked:not(.dc-1):not(.dc-2) {
+	border: solid;
+	background-image: url("darkelements/button-hover.png");
+	border-image: url("darkelements/button-hover-border.png") 2 2 2 2 / 2px 2px 2px 2px stretch stretch;
+	border-width: 2px;
+	background-size: 100% 100%;
+	background-color: transparent;
+	color: @theme_selected_fg_color;
+}
+
+.linked.path-bar > button:hover:not(.dc-1):not(.dc-2) > image,
+.linked.path-bar > button:hover:not(.dc-1):not(.dc-2) > *:not(window):not(popover):not(menu) > image,
+.linked.path-bar > button:hover:not(.dc-1):not(.dc-2) > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > image,
+.linked.path-bar > button:hover:not(.dc-1):not(.dc-2) > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > image,
+.linked.path-bar > button:hover:not(.dc-1):not(.dc-2) > arrow,
+.linked.path-bar > button:hover:not(.dc-1):not(.dc-2) > *:not(window):not(popover):not(menu) > arrow,
+.linked.path-bar > button:hover:not(.dc-1):not(.dc-2) > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > arrow,
+.linked.path-bar > button:hover:not(.dc-1):not(.dc-2) > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > arrow,
+.linked.path-bar > button:hover:not(.dc-1):not(.dc-2) > label,
+.linked.path-bar > button:hover:not(.dc-1):not(.dc-2) > *:not(window):not(popover):not(menu) > label,
+.linked.path-bar > button:hover:not(.dc-1):not(.dc-2) > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > label,
+.linked.path-bar > button:hover:not(.dc-1):not(.dc-2) > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > label,
+.linked.path-bar > button:checked:not(.dc-1):not(.dc-2) > image,
+.linked.path-bar > button:checked:not(.dc-1):not(.dc-2) > *:not(window):not(popover):not(menu) > image,
+.linked.path-bar > button:checked:not(.dc-1):not(.dc-2) > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > image,
+.linked.path-bar > button:checked:not(.dc-1):not(.dc-2) > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > image,
+.linked.path-bar > button:checked:not(.dc-1):not(.dc-2) > arrow,
+.linked.path-bar > button:checked:not(.dc-1):not(.dc-2) > *:not(window):not(popover):not(menu) > arrow,
+.linked.path-bar > button:checked:not(.dc-1):not(.dc-2) > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > arrow,
+.linked.path-bar > button:checked:not(.dc-1):not(.dc-2) > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > arrow,
+.linked.path-bar > button:checked:not(.dc-1):not(.dc-2) > label,
+.linked.path-bar > button:checked:not(.dc-1):not(.dc-2) > *:not(window):not(popover):not(menu) > label,
+.linked.path-bar > button:checked:not(.dc-1):not(.dc-2) > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > label,
+.linked.path-bar > button:checked:not(.dc-1):not(.dc-2) > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > label {
+	color: @theme_selected_fg_color;
+}
+
+/* pasek stanu: reguła „statusbar label { color: cyjan }” barwiła też napisy w przycisku pod kursorem (jasny cyjan) */
+statusbar button:hover > label,
+statusbar button:hover > *:not(window):not(popover):not(menu) > label,
+statusbar button:hover > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > label,
+statusbar button:hover > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > label,
+statusbar button:checked > label,
+statusbar button:checked > *:not(window):not(popover):not(menu) > label,
+statusbar button:checked > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > label,
+statusbar button:checked > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > *:not(window):not(popover):not(menu) > label {
+	color: @theme_selected_fg_color;
+}
+
+/* ==== koniec: pasek ścieżki ==== */

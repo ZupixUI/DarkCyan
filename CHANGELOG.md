@@ -10,6 +10,20 @@ Wersje **0.x** to rozwój: motyw jest dopracowywany i wciąż mogą się w nim z
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). Zawartość wydań się nie zmieniła.
 
+## 0.15.2 – 2026-12-08
+
+Poprawka błędu z 0.15.0: ciemny napis w przyciskach, które pod kursorem nie dostają jasnego cyjanu.
+
+### Poprawki
+- **Pasek ścieżki w oknie otwierania/zapisu pliku (GTK3 – m.in. Firefox, Pluma):** przycisk folderu pod kursorem
+  i przycisk bieżącego folderu miały szare tło z czarnym napisem (kontrast 1,7:1 – prawie nieczytelne). Reguła
+  z motywu bazowego zostawiała tym przyciskom zawsze zwykłe tło, a od 0.15.0 napis przycisku pod kursorem jest ciemny.
+  Teraz pod kursorem i w bieżącym folderze jasny cyjan z ciemnym napisem i ikonami (5,2:1) – tak jak każdy inny przycisk,
+  pasek ścieżki GTK4 i pasek ścieżki Caja (wariant C). Przed 0.15.0 pasek w ogóle nie reagował na kursor, a bieżący
+  folder nie był wyróżniony.
+- **Przyciski w pasku stanu pod kursorem (GTK3 – np. „Szerokość tabulacji” i wybór języka w Plumie):** napis zostawał
+  cyjanowy na jasnym cyjanie (2,0:1), bo reguła z motywu bazowego koloruje każdy napis w pasku stanu. Teraz ciemny (5,3:1).
+
 ## 0.15.1 – 2026-11-20
 
 Dokończenie jaśniejszego cyjanu z 0.15.0 – miejsca, w których został jeszcze stary, ciemny odcień.
