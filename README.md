@@ -4,7 +4,8 @@ A dark GTK theme with a cyan accent: GTK2, GTK3, GTK4, libadwaita apps (Linux Mi
 Marco/Metacity, Muffin (Cinnamon) and Xfwm4 window borders, and a Cinnamon shell theme (panel, menus, notifications).
 It started as a fork of the **DarkCold** theme: the blue accent replaced with cyan, plus a number of bug fixes.
 
-**Version:** see the `VERSION` file; the change history (in Polish) is in `CHANGELOG.md`.
+**Version:** see the `VERSION` file; the change history is in [`CHANGELOG.en.md`](CHANGELOG.en.md)
+(the Polish original: [`CHANGELOG.md`](CHANGELOG.md)).
 
 **Every change with before/after screenshots:** [zupixui.github.io/DarkCyan](https://zupixui.github.io/DarkCyan/)
 – every version since 0.1.0, with a description and a slider showing the state before and after the change.
