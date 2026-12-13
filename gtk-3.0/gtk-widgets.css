@@ -160,7 +160,7 @@ GtkImage {
 }
 
 *:insensitive {
-    background-color: @insensitive_bg_color;
+    background-color: @insensitive_bg_transparent;
     color: @insensitive_fg_color;
     border-color: @insensitive_border_color;
 }
@@ -203,7 +203,7 @@ combobox button.combo:insensitive {
     background-image: url("darkelements/column-header.png");
     border-image: url("darkelements/button-normal-border.png") 2 2 2 2 / 2px 2px 2px 2px stretch stretch;
     border-width:2px;
-    background-color: @insensitive_bg_color;
+    background-color: @insensitive_bg_transparent;
     color: @insensitive_fg_color;
 	background-size: 100% 100%;
 	border-width: 2px;

@@ -65,7 +65,8 @@
 
 @define-color button_raised_linked_shadow alpha(#000000, 0.14);
 
-@define-color insensitive_bg_color alpha(#0b0b0d, 0.0);
+@define-color insensitive_bg_transparent alpha(#0b0b0d, 0.0); /* tło wyłączonych elementów GTK (przezroczyste) */
+@define-color insensitive_bg_color @theme_bg_color; /* pełny kolor: Qt 6.5+ bierze z niego tło okien (qt_tlo.py) */
 @define-color insensitive_fg_color alpha(#65d0f0, 0.45); /* przygaszony cyjan (było alpha(#717171, 0.50), kontrast 1,8:1 -> 2,9:1) */
 @define-color insensitive_border_color alpha(#717171, 0.50);
 
@@ -187,7 +188,7 @@ window {
 }
 
 *:disabled {
-    background-color: @insensitive_bg_color;
+    background-color: @insensitive_bg_transparent;
     color: @insensitive_fg_color;
     text-shadow: none; /* było @insensitive_text_shadow_color – kolor niezdefiniowany, GTK używał tej wartości */
     border-color: @insensitive_border_color;
@@ -1040,7 +1041,7 @@ border: solid;
     background-image: url("darkelements/column-header.png");
     border-image: url("darkelements/button-normal-border.png") 2 2 2 2 / 2px 2px 2px 2px stretch stretch;
     border-width:2px;
-    background-color: @insensitive_bg_color;
+    background-color: @insensitive_bg_transparent;
     color: @insensitive_fg_color;
 	background-size: 100% 100%;
 	border-width: 2px;
@@ -1240,7 +1241,7 @@ combobox button.combo:disabled {
     background-image: url("darkelements/column-header.png");
     border-image: url("darkelements/button-normal-border.png") 2 2 2 2 / 2px 2px 2px 2px stretch stretch;
     border-width:2px;
-    background-color: @insensitive_bg_color;
+    background-color: @insensitive_bg_transparent;
     color: @insensitive_fg_color;
 	background-size: 100% 100%;
 	border-width: 2px;
@@ -3476,7 +3477,7 @@ treeview:selected {
 view:disabled,
 .view:disabled,
 treeview:disabled {
-    background-color: @insensitive_bg_color;
+    background-color: @insensitive_bg_transparent;
     color: @insensitive_fg_color;
 }
 
@@ -3551,7 +3552,7 @@ treeview header button:focus:hover {
 }
 
 treeview header button:disabled {
-    background-color: @insensitive_bg_color;
+    background-color: @insensitive_bg_transparent;
 }
 
 treeview header button:hover,

@@ -10,6 +10,17 @@ Wersje **0.x** to rozwój: motyw jest dopracowywany i wciąż mogą się w nim z
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). Zawartość wydań się nie zmieniła.
 
+## 0.16.3 – 2026-12-13
+
+Szare zamiast czarnych okna programów Qt 6.5+, które biorą kolory z GTK3 (np. VirtualBox 7.2).
+
+### Poprawki
+- **Tło okien Qt 6.5+** (moduł `gtk3` / `xdgdesktopportal`, np. VirtualBox 7.2 z własnym Qt 6.8): Qt bierze tło okien,
+  list i przycisków z nazwanego koloru GTK3 `insensitive_bg_color`, a w motywie (po DarkCold) był on całkiem przezroczysty,
+  bo GTK używa go jako tła wyłączonych elementów – Qt rysował to jako czarne okna. Teraz GTK ma do tego osobny kolor
+  `insensitive_bg_transparent` (dalej przezroczysty – wygląd GTK bez zmian), a `insensitive_bg_color` jest pełnym
+  kolorem tła okna #252525. Programy Qt5 i Qt 6.4 (np. z `qt6gtk2`) tego koloru nie czytają – bez zmian.
+
 ## 0.16.2 – 2026-12-08
 
 Libadwaita: dialogi w wąskich oknach (np. Kalkulator GNOME) z ramką Marco i ikona programu w pasku (Xfce).

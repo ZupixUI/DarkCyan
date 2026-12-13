@@ -12,6 +12,18 @@ Versions **0.x** are the development phase: the theme is being polished and thin
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). The contents of the releases did not change.
 
+## 0.16.3 – 2026-12-13
+
+Grey instead of black windows in Qt 6.5+ applications that take their colours from GTK3 (e.g. VirtualBox 7.2).
+
+### Fixes
+- **Window background in Qt 6.5+** (the `gtk3` / `xdgdesktopportal` platform theme, e.g. VirtualBox 7.2 with its own
+  Qt 6.8): Qt takes the background of windows, lists and buttons from the named GTK3 colour `insensitive_bg_color`, and in
+  the theme (inherited from DarkCold) it was fully transparent, because GTK uses it as the background of disabled
+  widgets – Qt drew that as black windows. GTK now has a separate colour for this, `insensitive_bg_transparent` (still
+  transparent – GTK looks the same), and `insensitive_bg_color` is the solid window background #252525. Qt5 and Qt 6.4
+  applications (e.g. with `qt6gtk2`) do not read this colour – unchanged.
+
 ## 0.16.2 – 2026-12-08
 
 libadwaita: dialogs in narrow windows (e.g. GNOME Calculator) with the Marco frame and the application icon in the title bar (Xfce).
