@@ -10,6 +10,23 @@ Wersje **0.x** to rozwój: motyw jest dopracowywany i wciąż mogą się w nim z
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). Zawartość wydań się nie zmieniła.
 
+## 0.17.0 – 2026-12-29
+
+Przyciski płynnie przenikają pod kursorem – w GTK3, GTK4 i programach libadwaity.
+
+### Nowości
+- **Płynne przejście przycisków:** po najechaniu i zjechaniu kursorem tło, obwódka, napis, ikona i strzałka zmieniają się razem
+  przez 200 ms (czas i krzywa jak w libadwaicie), zamiast przeskakiwać od razu. Dotyczy zwykłych przycisków, przełączników,
+  pasków narzędzi, list rozwijanych, pokręteł, paska ścieżki i nagłówków kolumn w GTK3 i GTK4.
+- **Libadwaita:** przyciski w pasku miały płynne tylko tło, a obwódka, ikona i napis przeskakiwały od razu – teraz wszystko idzie
+  razem (1.5, 1.7 i 1.9).
+- Przyciski okna (minimalizuj, maksymalizuj, zamknij) zmieniają się od razu, jak w Marco. W nagłówkach kolumn od razu zmienia się
+  sama obwódka. Przy wyłączonych animacjach w systemie wszystko działa jak dotąd.
+
+### Technicznie
+- Grafika obwódki podświetlonego przycisku ma rozmiar obwódki zwykłej (79×25 zamiast 25×25) – GTK przy przenikaniu grafik
+  o różnych rozmiarach gubił boczne krawędzie. Wygląd w spoczynku i pod kursorem bez widocznych zmian.
+
 ## 0.16.4 – 2026-12-29
 
 Celluloid (i inne zwykłe okna GTK4 z paskiem libadwaity) z ramką Marco.

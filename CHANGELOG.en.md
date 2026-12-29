@@ -12,6 +12,23 @@ Versions **0.x** are the development phase: the theme is being polished and thin
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). The contents of the releases did not change.
 
+## 0.17.0 – 2026-12-29
+
+Buttons fade smoothly under the pointer – in GTK3, GTK4 and libadwaita applications.
+
+### New
+- **Smooth button transitions:** when the pointer enters or leaves a button, its background, border, label, icon and arrow change
+  together over 200 ms (the same duration and curve as in libadwaita) instead of switching at once. This covers normal and toggle
+  buttons, toolbars, combo boxes, spin buttons, the path bar and column headers in GTK3 and GTK4.
+- **libadwaita:** in header bar buttons only the background was smooth, while the border, icon and label switched at once – now
+  everything changes together (1.5, 1.7 and 1.9).
+- Window buttons (minimize, maximize, close) still change at once, as in Marco. In column headers only the border changes at once.
+  With animations turned off in the system everything works as before.
+
+### Technical
+- The border image of a hovered button has the size of the normal border (79×25 instead of 25×25) – when GTK faded between images
+  of different sizes, the side edges disappeared. No visible change at rest or under the pointer.
+
 ## 0.16.4 – 2026-12-29
 
 Celluloid (and other plain GTK4 windows with a libadwaita header bar) with the Marco frame.

@@ -221,6 +221,8 @@ keeping lightness, saturation and transparency, so the original texture is uncha
   the switch, the highlighted menu item – with dark text on the bright cyan; since 0.15.1 also GTK2, Cinnamon,
   sliders and scrollbars, and the title bar glow of the active window; since 0.15.2 also the path bar in the GTK3
   file chooser and status bar buttons,
+- **smooth button transitions** (since 0.17.0): under the pointer the background, border, label and icon fade together over 200 ms
+  in GTK3, GTK4 and libadwaita header bars (window buttons change at once, as in Marco),
 - **GTK2 arrows** (since 0.15.1): flat like in GTK3 – cyan on a dark background, dark on bright cyan
   (previously golden, inherited from the base theme),
 - clean-up: duplicate colour definitions, unused variables in GTK4.
@@ -449,6 +451,8 @@ z zachowaniem jasności, nasycenia i przezroczystości, więc faktura oryginału
   przełącznik, podświetlona pozycja menu – z ciemnym tekstem na jasnym cyjanie; od 0.15.1 także GTK2, Cinnamon,
   suwaki i paski przewijania oraz poświata paska tytułu aktywnego okna; od 0.15.2 także pasek ścieżki w oknie
   wyboru plików GTK3 i przyciski paska stanu,
+- **płynne przejście przycisków** (od 0.17.0): pod kursorem tło, obwódka, napis i ikona przenikają razem przez 200 ms
+  w GTK3, GTK4 i pasku programów libadwaity (przyciski okna zmieniają się od razu, jak w Marco),
 - **strzałki GTK2** (od 0.15.1): jednolite jak w GTK3 – cyjanowe na ciemnym tle, ciemne na jasnym cyjanie
   (wcześniej złote, po motywie bazowym),
 - porządki: zdublowane definicje kolorów, nieużywane zmienne w GTK4.
