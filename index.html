@@ -1612,28 +1612,28 @@ figcaption { font-size: var(--step--1); color: var(--muted); max-width: 80ch; }
 </article></div>
 </section>
   <section class="ver" id="v0170" aria-labelledby="v0170-h">
-  <div class="ver-head"><h2 id="v0170-h"><span class="vnum">0.17.0</span></h2><time>29 December 2026</time><p>Buttons fade smoothly under the pointer – in GTK3, GTK4 and libadwaita applications. Animations: 0.16.4 at the top, 0.17.0 at the bottom.</p></div>
+  <div class="ver-head"><h2 id="v0170-h"><span class="vnum">0.17.0</span></h2><time>29 December 2026</time><p>Buttons fade smoothly under the pointer – in GTK3, GTK4 and libadwaita applications. The animations are slowed down 5×: 0.16.4 at the top, 0.17.0 at the bottom.</p></div>
   <div class="cards"><h3 class="group">New</h3><article class="change " id="przenikanie">
   <header><h3>Smooth button transitions</h3><div class="chips"><span class="chip">GTK3</span><span class="chip">GTK4</span><span class="chip">whole theme</span></div></header>
   <div class="txt"><p>When the pointer enters or leaves a button, its background, border, label, icon and arrow change <strong>together over 200 ms</strong> instead of switching at once. The duration and the curve are the same as in libadwaita. This covers normal and toggle buttons, toolbars, combo boxes, spin buttons, the path bar and column headers (in the headers only the border changes at once).</p><p>Window buttons (minimize, maximize, close) change at once, as in Marco. With animations turned off in the system everything works as before.</p></div>
   <figure class="one" style="--w:708px">
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="anim/anim-gtk-stop.png"><img src="anim/anim-gtk.webp" alt="Buttons and a combo box in GTK3, normal speed (Polish labels)." width="506" height="278" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px"></picture>
-  <figcaption>Buttons and a combo box in GTK3, normal speed (Polish labels).</figcaption>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="anim/anim-gtk-scena-stop.png"><img src="anim/anim-gtk-scena.webp" alt="Buttons and a combo box in GTK3, the transition 5× slower than in reality (1 s instead of 0.2 s; Polish labels)." width="506" height="278" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px"></picture>
+  <figcaption>Buttons and a combo box in GTK3, the transition 5× slower than in reality (1 s instead of 0.2 s; Polish labels).</figcaption>
 </figure>
   <figure class="one" style="--w:526px">
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="anim/anim-gtk-wolno-stop.png"><img src="anim/anim-gtk-wolno.webp" alt="The same button 5× slower (zoom ×3)." width="526" height="378" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px"></picture>
-  <figcaption>The same button 5× slower (zoom ×3).</figcaption>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="anim/anim-gtk-wolno-stop.png"><img src="anim/anim-gtk-wolno.webp" alt="One button close up, also 5× slower (zoom ×3)." width="526" height="378" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px"></picture>
+  <figcaption>One button close up, also 5× slower (zoom ×3).</figcaption>
 </figure>
 </article><article class="change " id="przenikanie-adw">
   <header><h3>Header bar buttons in libadwaita applications</h3><div class="chips"><span class="chip">libadwaita</span><span class="chip">Mint 27</span><span class="chip">LMDE 7</span><span class="chip">Mint 22</span></div></header>
   <div class="txt"><p>libadwaita itself fades only the button background. The border, icon and label <strong>switched at once</strong>, so for a moment a dark label lay on a still dark background. Now everything changes together – in versions 1.5, 1.7 and 1.9.</p></div>
   <figure class="one" style="--w:708px">
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="anim/anim-adw-stop.png"><img src="anim/anim-adw.webp" alt="A libadwaita 1.9 header bar, normal speed (zoom ×2)." width="708" height="226" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px"></picture>
-  <figcaption>A libadwaita 1.9 header bar, normal speed (zoom ×2).</figcaption>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="anim/anim-adw-scena-stop.png"><img src="anim/anim-adw-scena.webp" alt="A libadwaita 1.9 header bar, the transition 5× slower (zoom ×2)." width="708" height="226" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px"></picture>
+  <figcaption>A libadwaita 1.9 header bar, the transition 5× slower (zoom ×2).</figcaption>
 </figure>
   <figure class="one" style="--w:526px">
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="anim/anim-adw-wolno-stop.png"><img src="anim/anim-adw-wolno.webp" alt="One button 5× slower (zoom ×5): in 0.16.4 the label turns dark before the background gets bright." width="526" height="326" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px"></picture>
-  <figcaption>One button 5× slower (zoom ×5): in 0.16.4 the label turns dark before the background gets bright.</figcaption>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="anim/anim-adw-wolno-stop.png"><img src="anim/anim-adw-wolno.webp" alt="One button close up (zoom ×5): in 0.16.4 the label turns dark before the background gets bright." width="526" height="326" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px"></picture>
+  <figcaption>One button close up (zoom ×5): in 0.16.4 the label turns dark before the background gets bright.</figcaption>
 </figure>
 </article></div>
 </section>

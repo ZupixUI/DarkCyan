@@ -1612,28 +1612,28 @@ figcaption { font-size: var(--step--1); color: var(--muted); max-width: 80ch; }
 </article></div>
 </section>
   <section class="ver" id="v0170" aria-labelledby="v0170-h">
-  <div class="ver-head"><h2 id="v0170-h"><span class="vnum">0.17.0</span></h2><time>29 grudnia 2026</time><p>Przyciski płynnie przenikają pod kursorem – w GTK3, GTK4 i programach libadwaity. Animacje: u góry 0.16.4, na dole 0.17.0.</p></div>
+  <div class="ver-head"><h2 id="v0170-h"><span class="vnum">0.17.0</span></h2><time>29 grudnia 2026</time><p>Przyciski płynnie przenikają pod kursorem – w GTK3, GTK4 i programach libadwaity. Animacje są zwolnione 5×: u góry 0.16.4, na dole 0.17.0.</p></div>
   <div class="cards"><h3 class="group">Nowości</h3><article class="change " id="przenikanie">
   <header><h3>Płynne przejście przycisków</h3><div class="chips"><span class="chip">GTK3</span><span class="chip">GTK4</span><span class="chip">cały motyw</span></div></header>
   <div class="txt"><p>Po najechaniu i zjechaniu kursorem tło, obwódka, napis, ikona i strzałka zmieniają się <strong>razem przez 200 ms</strong>, zamiast przeskakiwać od razu. Czas i krzywa są takie same jak w libadwaicie. Dotyczy zwykłych przycisków, przełączników, pasków narzędzi, list rozwijanych, pokręteł, paska ścieżki i nagłówków kolumn (w nagłówkach sama obwódka zmienia się od razu).</p><p>Przyciski okna (minimalizuj, maksymalizuj, zamknij) zmieniają się od razu, jak w Marco. Przy wyłączonych animacjach w systemie wszystko działa jak dotąd.</p></div>
   <figure class="one" style="--w:708px">
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="../anim/anim-gtk-stop.png"><img src="../anim/anim-gtk.webp" alt="Przyciski i lista rozwijana w GTK3, normalna prędkość." width="506" height="278" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px"></picture>
-  <figcaption>Przyciski i lista rozwijana w GTK3, normalna prędkość.</figcaption>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="../anim/anim-gtk-scena-stop.png"><img src="../anim/anim-gtk-scena.webp" alt="Przyciski i lista rozwijana w GTK3, przejście 5× wolniej niż naprawdę (1 s zamiast 0,2 s)." width="506" height="278" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px"></picture>
+  <figcaption>Przyciski i lista rozwijana w GTK3, przejście 5× wolniej niż naprawdę (1 s zamiast 0,2 s).</figcaption>
 </figure>
   <figure class="one" style="--w:526px">
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="../anim/anim-gtk-wolno-stop.png"><img src="../anim/anim-gtk-wolno.webp" alt="Ten sam przycisk 5× wolniej (powiększenie ×3)." width="526" height="378" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px"></picture>
-  <figcaption>Ten sam przycisk 5× wolniej (powiększenie ×3).</figcaption>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="../anim/anim-gtk-wolno-stop.png"><img src="../anim/anim-gtk-wolno.webp" alt="Jeden przycisk z bliska, też 5× wolniej (powiększenie ×3)." width="526" height="378" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px"></picture>
+  <figcaption>Jeden przycisk z bliska, też 5× wolniej (powiększenie ×3).</figcaption>
 </figure>
 </article><article class="change " id="przenikanie-adw">
   <header><h3>Przyciski w pasku programów libadwaity</h3><div class="chips"><span class="chip">libadwaita</span><span class="chip">Mint 27</span><span class="chip">LMDE 7</span><span class="chip">Mint 22</span></div></header>
   <div class="txt"><p>Libadwaita sama przenika tylko tło przycisku. Obwódka, ikona i napis <strong>przeskakiwały od razu</strong>, więc przez chwilę ciemny napis leżał na jeszcze ciemnym tle. Teraz wszystko idzie razem – w wersjach 1.5, 1.7 i 1.9.</p></div>
   <figure class="one" style="--w:708px">
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="../anim/anim-adw-stop.png"><img src="../anim/anim-adw.webp" alt="Pasek okna libadwaity 1.9, normalna prędkość (powiększenie ×2)." width="708" height="226" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px"></picture>
-  <figcaption>Pasek okna libadwaity 1.9, normalna prędkość (powiększenie ×2).</figcaption>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="../anim/anim-adw-scena-stop.png"><img src="../anim/anim-adw-scena.webp" alt="Pasek okna libadwaity 1.9, przejście 5× wolniej (powiększenie ×2)." width="708" height="226" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px"></picture>
+  <figcaption>Pasek okna libadwaity 1.9, przejście 5× wolniej (powiększenie ×2).</figcaption>
 </figure>
   <figure class="one" style="--w:526px">
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="../anim/anim-adw-wolno-stop.png"><img src="../anim/anim-adw-wolno.webp" alt="Jeden przycisk 5× wolniej (powiększenie ×5): w 0.16.4 napis ciemnieje, zanim tło zdąży się rozjaśnić." width="526" height="326" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px"></picture>
-  <figcaption>Jeden przycisk 5× wolniej (powiększenie ×5): w 0.16.4 napis ciemnieje, zanim tło zdąży się rozjaśnić.</figcaption>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="../anim/anim-adw-wolno-stop.png"><img src="../anim/anim-adw-wolno.webp" alt="Jeden przycisk z bliska (powiększenie ×5): w 0.16.4 napis ciemnieje, zanim tło zdąży się rozjaśnić." width="526" height="326" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px"></picture>
+  <figcaption>Jeden przycisk z bliska (powiększenie ×5): w 0.16.4 napis ciemnieje, zanim tło zdąży się rozjaśnić.</figcaption>
 </figure>
 </article></div>
 </section>
