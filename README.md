@@ -41,7 +41,7 @@ Licence: GPL-3.0 (the `GPL` and `LICENSE` files).
 | `labwc/` | window frame for the labwc compositor (Wayland, e.g. MATE-Wayland) – `themerc` + PNG buttons |
 | `metacity-1/` | Marco (MATE) and Metacity window borders; Cinnamon (Muffin) borders are drawn by `gtk-3.20/` with the same images |
 | `xfwm4/` | Xfwm4 (Xfce) window borders – the same images as Marco (since 0.16.0) |
-| `openbox-3/` | Openbox window borders and menu – gradients in the Marco colours (since 0.18.0) |
+| `openbox-3/` | Openbox title bar, window borders and menu – gradients in the Marco colours (since 0.18.0) |
 | `cinnamon/` | Cinnamon shell: panel, menus, calendar, notifications, Alt+Tab |
 
 ## Screenshots
@@ -76,8 +76,8 @@ Slow motion and a comparison with the previous version: [zupixui.github.io/DarkC
 *Xfwm4 window frames, made from the Marco images: an inactive window and Pluma.*
 
 ### Openbox
-![Openbox window borders and menu](https://zupixui.github.io/DarkCyan/screenshots/openbox.png)
-*Openbox (e.g. Mabox): window borders and the menu, made of gradients only (since 0.18.0).*
+![Openbox title bar, window borders and menu](https://zupixui.github.io/DarkCyan/screenshots/openbox.png)
+*Openbox (e.g. Mabox): the title bar, window borders and the menu, made of gradients only (since 0.18.0).*
 
 ### labwc (Wayland)
 ![labwc window frames](https://zupixui.github.io/DarkCyan/screenshots/labwc.png)
@@ -238,7 +238,7 @@ keeping lightness, saturation and transparency, so the original texture is uncha
   file chooser and status bar buttons,
 - **smooth button transitions** (since 0.17.0): under the pointer the background, border, label and icon fade together over 200 ms
   in GTK3, GTK4 and libadwaita header bars (window buttons change at once, as in Marco),
-- **Openbox window borders and menu** (since 0.18.0) as close to Marco as Openbox allows without images,
+- **Openbox title bar, window borders and menu** (since 0.18.0) as close to Marco as Openbox allows without images,
 - **GTK2 arrows** (since 0.15.1): flat like in GTK3 – cyan on a dark background, dark on bright cyan
   (previously golden, inherited from the base theme),
 - clean-up: duplicate colour definitions, unused variables in GTK4.
@@ -287,7 +287,7 @@ Licencja: GPL-3.0 (pliki `GPL` i `LICENSE`).
 | `labwc/` | ramka okien kompozytora labwc (Wayland, np. MATE-Wayland) – `themerc` + przyciski PNG |
 | `metacity-1/` | ramki okien Marco (MATE) i Metacity; ramki Cinnamon (Muffin) rysuje `gtk-3.20/` tymi samymi grafikami |
 | `xfwm4/` | ramki okien Xfwm4 (Xfce) – te same grafiki co Marco (od 0.16.0) |
-| `openbox-3/` | ramki okien i menu Openboxa – gradienty w kolorach Marco (od 0.18.0) |
+| `openbox-3/` | pasek tytułu, ramki okien i menu Openboxa – gradienty w kolorach Marco (od 0.18.0) |
 | `cinnamon/` | powłoka Cinnamon: panel, menu, kalendarz, powiadomienia, Alt+Tab |
 
 ## Zrzuty ekranu
@@ -322,8 +322,8 @@ Zwolnione tempo i porównanie z poprzednią wersją: [zupixui.github.io/DarkCyan
 *Ramki okien Xfwm4 z grafik Marco: okno nieaktywne i Pluma.*
 
 ### Openbox
-![Ramki okien i menu Openboxa](https://zupixui.github.io/DarkCyan/screenshots/openbox.png)
-*Openbox (np. Mabox): ramki okien i menu, zrobione z samych gradientów (od 0.18.0).*
+![Pasek tytułu, ramki okien i menu Openboxa](https://zupixui.github.io/DarkCyan/screenshots/openbox.png)
+*Openbox (np. Mabox): pasek tytułu, ramki okien i menu, zrobione z samych gradientów (od 0.18.0).*
 
 ### labwc (Wayland)
 ![Ramki okien labwc](https://zupixui.github.io/DarkCyan/screenshots/labwc.png)
@@ -484,7 +484,7 @@ z zachowaniem jasności, nasycenia i przezroczystości, więc faktura oryginału
   wyboru plików GTK3 i przyciski paska stanu,
 - **płynne przejście przycisków** (od 0.17.0): pod kursorem tło, obwódka, napis i ikona przenikają razem przez 200 ms
   w GTK3, GTK4 i pasku programów libadwaity (przyciski okna zmieniają się od razu, jak w Marco),
-- **ramki okien i menu Openboxa** (od 0.18.0) tak bliskie Marco, jak Openbox pozwala bez grafik,
+- **pasek tytułu, ramki okien i menu Openboxa** (od 0.18.0) tak bliskie Marco, jak Openbox pozwala bez grafik,
 - **strzałki GTK2** (od 0.15.1): jednolite jak w GTK3 – cyjanowe na ciemnym tle, ciemne na jasnym cyjanie
   (wcześniej złote, po motywie bazowym),
 - porządki: zdublowane definicje kolorów, nieużywane zmienne w GTK4.

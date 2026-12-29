@@ -14,7 +14,7 @@ Versions **0.x** are the development phase: the theme is being polished and thin
 
 ## 0.18.0 – 2026-12-29
 
-Openbox window borders and menu in the style of Marco.
+Openbox title bar, window borders and menu in the style of Marco.
 
 ### New
 - **Openbox** (`openbox-3/`, e.g. Mabox, BunsenLabs): a glass title bar with the cyan glow at the bottom edge, cyan buttons and a red “X”,

@@ -12,7 +12,7 @@ Wersje **0.x** to rozwój: motyw jest dopracowywany i wciąż mogą się w nim z
 
 ## 0.18.0 – 2026-12-29
 
-Ramki okien i menu Openboxa w stylu Marco.
+Pasek tytułu, ramki okien i menu Openboxa w stylu Marco.
 
 ### Nowości
 - **Openbox** (`openbox-3/`, np. Mabox, BunsenLabs): szklany pasek tytułu z cyjanową poświatą przy dolnej krawędzi, cyjanowe przyciski
