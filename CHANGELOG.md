@@ -10,6 +10,24 @@ Wersje **0.x** to rozwój: motyw jest dopracowywany i wciąż mogą się w nim z
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). Zawartość wydań się nie zmieniła.
 
+## 0.16.4 – 2026-12-29
+
+Celluloid (i inne zwykłe okna GTK4 z paskiem libadwaity) z ramką Marco.
+
+### Poprawki
+- **Celluloid** ma zwykłe okno GTK4 z paskiem libadwaity w środku, a reguły ramki obejmowały tylko okna libadwaity – zostawał
+  wysoki pasek 36 px (w starszych wersjach 46 px) bez poświaty, z czarnym pasem na dole i przyciskami bez fazy. Teraz pasek ma
+  24 px, poświatę i przyciski Marco jak inne okna. Celluloid 0.29 (Mint 27), 0.27 (LMDE 7) i 0.26 (Mint 22).
+- **Dialogi libadwaity otwierane jako osobne okna** („O programie”, Preferencje i komunikaty w takich programach) – pasek 24 px,
+  „X” z lewą fazą, proste rogi.
+- **Celluloid 0.29 – playlista:** spod panelu nie prześwitują już przyciski okna, czas i ikony odtwarzania.
+- **Celluloid 0.29 – pełny ekran:** nad filmem tylko przyciski, bez szarej belki za nimi.
+- **Przyciski w pasku programów libadwaity** (wszystkich, nie tylko Celluloida): pod kursorem, wciśnięte i z otwartym menu mają
+  jasnocyjanowe szkło z ciemną ikoną/napisem, a w zwykłym stanie szkło z poświatą u dołu – jak w programach GTK3/GTK4.
+  Reguły libadwaity zerowały grafikę przycisku, więc od 0.15.0 ciemna ikona była na czarnym tle.
+- **Przyciski w pasku libadwaity schowane w pudełku** (Skaner dokumentów: „Skanuj” i „⋮”, Kalendarz GNOME: tytuł, Zegary: „+”):
+  prostokątne z obwódką w każdym stanie – były zaokrąglone, pod kursorem prostokątne, a z fokusem w „kółku”.
+
 ## 0.16.3 – 2026-12-13
 
 Szare zamiast czarnych okna programów Qt 6.5+, które biorą kolory z GTK3 (np. VirtualBox 7.2).

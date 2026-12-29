@@ -12,6 +12,25 @@ Versions **0.x** are the development phase: the theme is being polished and thin
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). The contents of the releases did not change.
 
+## 0.16.4 – 2026-12-29
+
+Celluloid (and other plain GTK4 windows with a libadwaita header bar) with the Marco frame.
+
+### Fixes
+- **Celluloid** has a plain GTK4 window with a libadwaita header bar inside, and the frame rules covered only libadwaita
+  windows – it kept a tall 36 px bar (46 px in older versions) without the glow, with a black strip at the bottom and buttons
+  without the bevel. Now the bar is 24 px with the glow and the Marco buttons, like other windows. Celluloid 0.29 (Mint 27),
+  0.27 (LMDE 7) and 0.26 (Mint 22).
+- **libadwaita dialogs opened as separate windows** (About, Preferences and messages in such applications) – a 24 px title
+  bar, the “X” with the left bevel, square corners.
+- **Celluloid 0.29 – playlist:** the window buttons, the time and the playback icons no longer show through the panel.
+- **Celluloid 0.29 – full screen:** only the buttons over the video, without the grey bar behind them.
+- **Header bar buttons in libadwaita applications** (all of them, not only Celluloid): hovered, pressed and with an open menu
+  they have the bright cyan glass with a dark icon/label, and in the normal state glass with the glow at the bottom – as in
+  GTK3/GTK4 applications. libadwaita rules cleared the button image, so since 0.15.0 the dark icon was on a black background.
+- **libadwaita header bar buttons inside a box** (Document Scanner: “Scan” and “⋮”, GNOME Calendar: the title, Clocks: “+”):
+  rectangular with a border in every state – they were rounded, rectangular when hovered, and in a “circle” when focused.
+
 ## 0.16.3 – 2026-12-13
 
 Grey instead of black windows in Qt 6.5+ applications that take their colours from GTK3 (e.g. VirtualBox 7.2).
