@@ -1,7 +1,7 @@
 # DarkCyan
 
 A dark GTK theme with a cyan accent: GTK2, GTK3, GTK4, libadwaita apps (Linux Mint),
-Marco/Metacity, Muffin (Cinnamon) and Xfwm4 window borders, and a Cinnamon shell theme (panel, menus, notifications).
+Marco/Metacity, Muffin (Cinnamon), Xfwm4 and Openbox window borders, and a Cinnamon shell theme (panel, menus, notifications).
 It started as a fork of the **DarkCold** theme: the blue accent replaced with cyan, plus a number of bug fixes.
 
 **Version:** see the `VERSION` file; the change history is in [`CHANGELOG.en.md`](CHANGELOG.en.md)
@@ -41,6 +41,7 @@ Licence: GPL-3.0 (the `GPL` and `LICENSE` files).
 | `labwc/` | window frame for the labwc compositor (Wayland, e.g. MATE-Wayland) – `themerc` + PNG buttons |
 | `metacity-1/` | Marco (MATE) and Metacity window borders; Cinnamon (Muffin) borders are drawn by `gtk-3.20/` with the same images |
 | `xfwm4/` | Xfwm4 (Xfce) window borders – the same images as Marco (since 0.16.0) |
+| `openbox-3/` | Openbox window borders and menu – gradients in the Marco colours (since 0.18.0) |
 | `cinnamon/` | Cinnamon shell: panel, menus, calendar, notifications, Alt+Tab |
 
 ## Screenshots
@@ -74,6 +75,10 @@ Slow motion and a comparison with the previous version: [zupixui.github.io/DarkC
 ![Xfwm4 window frames](https://zupixui.github.io/DarkCyan/screenshots/xfce.png)
 *Xfwm4 window frames, made from the Marco images: an inactive window and Pluma.*
 
+### Openbox
+![Openbox window borders and menu](https://zupixui.github.io/DarkCyan/screenshots/openbox.png)
+*Openbox (e.g. Mabox): window borders and the menu, made of gradients only (since 0.18.0).*
+
 ### labwc (Wayland)
 ![labwc window frames](https://zupixui.github.io/DarkCyan/screenshots/labwc.png)
 *labwc (e.g. MATE-Wayland): an inactive window and Pluma.*
@@ -98,6 +103,8 @@ Then select **DarkCyan** in your appearance settings:
 - **Xfce:** *Appearance* (style) and *Window Manager* (theme).
 - **Cinnamon** (Linux Mint, LMDE): *Themes* – DarkCyan in the *Applications* (controls and window borders)
   and *Desktop* fields.
+- **Openbox** (e.g. Mabox): `obconf` or lxappearance → *Window Border*. The glow of the title bar comes in five strengths: the package
+  `DarkCyan-openbox-X.Y.Z.tar.gz` under Releases has `DarkCyan_OB1` (weakest) to `DarkCyan_OB5` (strongest); DarkCyan itself contains number 3.
 
 > **Note:** a copy of the theme in your home folder (`~/.themes` or `~/.local/share/themes`) takes
 > **precedence** over `/usr/share/themes`. If nothing changed after an update,
@@ -108,6 +115,9 @@ Then select **DarkCyan** in your appearance settings:
 
 On X11 desktops (MATE, Xfce, Cinnamon), GTK4 apps take the theme from the session settings,
 just like GTK3. **The `GTK_THEME` variable is not needed.**
+
+Without a full desktop (Openbox and other window managers) GTK4 reads the theme name from `xsettingsd`, if it is running,
+otherwise from `~/.config/gtk-4.0/settings.ini` (`[Settings]`, `gtk-theme-name=DarkCyan`) – not from the GTK3 file.
 
 ### libadwaita (Linux Mint, LMDE)
 
@@ -228,6 +238,7 @@ keeping lightness, saturation and transparency, so the original texture is uncha
   file chooser and status bar buttons,
 - **smooth button transitions** (since 0.17.0): under the pointer the background, border, label and icon fade together over 200 ms
   in GTK3, GTK4 and libadwaita header bars (window buttons change at once, as in Marco),
+- **Openbox window borders and menu** (since 0.18.0) as close to Marco as Openbox allows without images,
 - **GTK2 arrows** (since 0.15.1): flat like in GTK3 – cyan on a dark background, dark on bright cyan
   (previously golden, inherited from the base theme),
 - clean-up: duplicate colour definitions, unused variables in GTK4.
@@ -237,7 +248,7 @@ keeping lightness, saturation and transparency, so the original texture is uncha
 # Polski
 
 **DarkCyan** – ciemny motyw GTK z cyjanowym akcentem: GTK2, GTK3, GTK4, programy libadwaita (Linux Mint),
-ramki okien Marco/Metacity, Muffin (Cinnamon) i Xfwm4 oraz powłoka Cinnamon (panel, menu, powiadomienia).
+ramki okien Marco/Metacity, Muffin (Cinnamon), Xfwm4 i Openboxa oraz powłoka Cinnamon (panel, menu, powiadomienia).
 Powstał jako fork motywu **DarkCold**: niebieski akcent zamieniony na cyjan, do tego kilka poprawek błędów.
 
 **Wersja:** zobacz plik `VERSION`, historia zmian w `CHANGELOG.md`.
@@ -276,6 +287,7 @@ Licencja: GPL-3.0 (pliki `GPL` i `LICENSE`).
 | `labwc/` | ramka okien kompozytora labwc (Wayland, np. MATE-Wayland) – `themerc` + przyciski PNG |
 | `metacity-1/` | ramki okien Marco (MATE) i Metacity; ramki Cinnamon (Muffin) rysuje `gtk-3.20/` tymi samymi grafikami |
 | `xfwm4/` | ramki okien Xfwm4 (Xfce) – te same grafiki co Marco (od 0.16.0) |
+| `openbox-3/` | ramki okien i menu Openboxa – gradienty w kolorach Marco (od 0.18.0) |
 | `cinnamon/` | powłoka Cinnamon: panel, menu, kalendarz, powiadomienia, Alt+Tab |
 
 ## Zrzuty ekranu
@@ -309,6 +321,10 @@ Zwolnione tempo i porównanie z poprzednią wersją: [zupixui.github.io/DarkCyan
 ![Ramki okien Xfwm4](https://zupixui.github.io/DarkCyan/screenshots/xfce.png)
 *Ramki okien Xfwm4 z grafik Marco: okno nieaktywne i Pluma.*
 
+### Openbox
+![Ramki okien i menu Openboxa](https://zupixui.github.io/DarkCyan/screenshots/openbox.png)
+*Openbox (np. Mabox): ramki okien i menu, zrobione z samych gradientów (od 0.18.0).*
+
 ### labwc (Wayland)
 ![Ramki okien labwc](https://zupixui.github.io/DarkCyan/screenshots/labwc.png)
 *labwc (np. MATE-Wayland): okno nieaktywne i Pluma.*
@@ -333,6 +349,8 @@ Następnie wybierz **DarkCyan** w ustawieniach wyglądu:
 - **Xfce:** *Wygląd* (styl) oraz *Menedżer okien* (motyw).
 - **Cinnamon** (Linux Mint, LMDE): *Motywy* – DarkCyan w polach *Programy* (kontrolki i ramki okien)
   i *Pulpit*.
+- **Openbox** (np. Mabox): `obconf` albo lxappearance → *Obramowanie okien*. Poświata paska ma pięć stopni: paczka
+  `DarkCyan-openbox-X.Y.Z.tar.gz` w Releases zawiera `DarkCyan_OB1` (najsłabsza) … `DarkCyan_OB5` (najmocniejsza); w samym DarkCyan jest numer 3.
 
 > **Uwaga:** kopia motywu w katalogu domowym (`~/.themes` lub `~/.local/share/themes`) ma
 > **pierwszeństwo** przed `/usr/share/themes`. Jeśli po aktualizacji nic się nie zmieniło,
@@ -343,6 +361,9 @@ Następnie wybierz **DarkCyan** w ustawieniach wyglądu:
 
 W środowiskach X11 (MATE, Xfce, Cinnamon) aplikacje GTK4 biorą motyw z ustawień sesji,
 tak samo jak GTK3. **Zmienna `GTK_THEME` nie jest potrzebna.**
+
+Bez pełnego środowiska (Openbox i inne menedżery okien) GTK4 bierze nazwę motywu z `xsettingsd`, jeśli działa,
+a w przeciwnym razie z `~/.config/gtk-4.0/settings.ini` (`[Settings]`, `gtk-theme-name=DarkCyan`) – nie z pliku GTK3.
 
 ### libadwaita (Linux Mint, LMDE)
 
@@ -463,6 +484,7 @@ z zachowaniem jasności, nasycenia i przezroczystości, więc faktura oryginału
   wyboru plików GTK3 i przyciski paska stanu,
 - **płynne przejście przycisków** (od 0.17.0): pod kursorem tło, obwódka, napis i ikona przenikają razem przez 200 ms
   w GTK3, GTK4 i pasku programów libadwaity (przyciski okna zmieniają się od razu, jak w Marco),
+- **ramki okien i menu Openboxa** (od 0.18.0) tak bliskie Marco, jak Openbox pozwala bez grafik,
 - **strzałki GTK2** (od 0.15.1): jednolite jak w GTK3 – cyjanowe na ciemnym tle, ciemne na jasnym cyjanie
   (wcześniej złote, po motywie bazowym),
 - porządki: zdublowane definicje kolorów, nieużywane zmienne w GTK4.

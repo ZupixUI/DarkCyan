@@ -12,6 +12,18 @@ Versions **0.x** are the development phase: the theme is being polished and thin
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). The contents of the releases did not change.
 
+## 0.18.0 – 2026-12-29
+
+Openbox window borders and menu in the style of Marco.
+
+### New
+- **Openbox** (`openbox-3/`, e.g. Mabox, BunsenLabs): a glass title bar with the cyan glow at the bottom edge, cyan buttons and a red “X”,
+  highlighting under the pointer, a greyed inactive window, and the menu and the Alt+Tab window in the same colours. Openbox does not load
+  PNG images, so everything is made of gradients with colours taken from the Marco images. To select it: `obconf` or lxappearance → “Window Border”.
+- **Five strengths of the title bar glow** – the theme contains the middle one (3); all of them, from the weakest `DarkCyan_OB1` to the strongest
+  `DarkCyan_OB5`, are in a separate package, `DarkCyan-openbox-0.18.0.tar.gz`, attached to this release.
+- Different from Marco (Openbox limitations): square buttons, the application icon instead of the menu button, an even glow along the whole bar.
+
 ## 0.17.0 – 2026-12-29
 
 Buttons fade smoothly under the pointer – in GTK3, GTK4 and libadwaita applications.

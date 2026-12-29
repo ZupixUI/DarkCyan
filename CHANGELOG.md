@@ -10,6 +10,18 @@ Wersje **0.x** to rozwój: motyw jest dopracowywany i wciąż mogą się w nim z
 > 1.0.0–1.2.2 (1.0.0 → 0.4.0, 1.0.1 → 0.4.1, 1.1.0 → 0.5.0, 1.2.0 → 0.6.0, 1.2.1 → 0.6.1,
 > 1.2.2 → 0.6.2). Zawartość wydań się nie zmieniła.
 
+## 0.18.0 – 2026-12-29
+
+Ramki okien i menu Openboxa w stylu Marco.
+
+### Nowości
+- **Openbox** (`openbox-3/`, np. Mabox, BunsenLabs): szklany pasek tytułu z cyjanową poświatą przy dolnej krawędzi, cyjanowe przyciski
+  i czerwony „X”, podświetlenie pod kursorem, wyszarzone okno nieaktywne, menu i okienko Alt+Tab w tych samych kolorach. Openbox nie
+  wczytuje PNG, więc wszystko jest zrobione z gradientów o kolorach wziętych z grafik Marco. Wybór: `obconf` albo lxappearance → „Obramowanie okien”.
+- **Pięć stopni poświaty paska** – w motywie jest środkowy (3); wszystkie, od najsłabszego `DarkCyan_OB1` do najmocniejszego `DarkCyan_OB5`,
+  są w osobnej paczce `DarkCyan-openbox-0.18.0.tar.gz` przy tym wydaniu.
+- Inaczej niż w Marco (ograniczenia Openboxa): kwadratowe przyciski, ikona programu zamiast przycisku menu, poświata równa na całej szerokości.
+
 ## 0.17.0 – 2026-12-29
 
 Przyciski płynnie przenikają pod kursorem – w GTK3, GTK4 i programach libadwaity.

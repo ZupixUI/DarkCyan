@@ -1,0 +1,175 @@
+! DarkCyan – ramki okien i menu Openboxa, poświata 3 z 5 (same gradienty, kolory z grafik Marco)
+! DarkCyan – Openbox window borders and menu, glow 3 of 5 (gradients only, colours taken from the Marco images)
+
+! Ramka
+border.width: 1
+padding.width: 3
+padding.height: 3
+window.client.padding.width: 2
+window.client.padding.height: 1
+window.handle.width: 2
+window.active.handle.bg: Flat Solid
+window.active.handle.bg.color: #1b1b1b
+window.inactive.handle.bg: Flat Solid
+window.inactive.handle.bg.color: #1b1b1b
+window.active.grip.bg: Parentrelative
+window.inactive.grip.bg: Parentrelative
+window.active.border.color: #8a8a8a
+window.inactive.border.color: #5a5a5a
+window.active.client.color: #040404
+window.inactive.client.color: #040404
+
+! Pasek aktywnego okna. Openbox dzieli gradient zawsze w połowie wysokości, więc gradient jest słaby, a jasną poświatę przy dolnej krawędzi
+! robią: linia pod paskiem (separator) i rozjaśniona dolna krawędź (Sunken Bevel1 + highlight) – niezależnie od czcionki.
+! Siła poświaty / glow strength: window.active.title.bg.colorTo.splitTo + highlight
+!   1: #074053 236   2: #084b62 188   3: #095771 152   4: #0a6380 125   5: #0b6e8f 99
+window.label.text.justify: center
+window.active.title.separator.color: #0f91bc
+window.active.label.text.color: #65d0f0
+window.active.title.bg: Sunken Bevel1 Gradient SplitVertical
+window.active.title.bg.highlight: 152
+window.active.title.bg.shadow: 1
+window.active.title.bg.color.splitTo: #5a5a5a
+window.active.title.bg.color: #202020
+window.active.title.bg.colorTo: #000000
+window.active.title.bg.colorTo.splitTo: #095771
+window.active.label.bg: Parentrelative
+
+! Pasek nieaktywnego okna
+window.inactive.title.bg.color: #404040
+window.inactive.title.bg.color.splitTo: #565656
+window.inactive.title.bg.colorTo: #050505
+window.inactive.title.bg.colorTo.splitTo: #040404
+window.inactive.title.separator.color: #040404
+window.inactive.label.bg: Parentrelative
+window.inactive.label.text.color: #427280
+window.inactive.title.bg: Raised Bevel1 Gradient SplitVertical
+window.inactive.title.bg.highlight: 270
+
+! Przyciski aktywnego okna („X” osobno)
+window.active.button.unpressed.bg: Flat Gradient SplitVertical Border
+window.active.button.unpressed.bg.color.splitTo: #1f93b8
+window.active.button.unpressed.bg.color: #157a9c
+window.active.button.unpressed.bg.colorTo: #065672
+window.active.button.unpressed.bg.colorTo.splitTo: #0f91bc
+window.active.button.unpressed.bg.border.color: #0b0b0b
+window.active.button.toggled.bg: Flat Gradient SplitVertical Border
+window.active.button.toggled.bg.color.splitTo: #1f93b8
+window.active.button.toggled.bg.color: #157a9c
+window.active.button.toggled.bg.colorTo: #065672
+window.active.button.toggled.bg.colorTo.splitTo: #0f91bc
+window.active.button.toggled.bg.border.color: #0b0b0b
+window.active.button.hover.bg: Flat Gradient SplitVertical Border
+window.active.button.hover.bg.color.splitTo: #5fd0f2
+window.active.button.hover.bg.color: #25b4e0
+window.active.button.hover.bg.colorTo: #0f91bc
+window.active.button.hover.bg.colorTo.splitTo: #35c4f0
+window.active.button.hover.bg.border.color: #0b0b0b
+window.active.button.pressed.bg: Flat Gradient SplitVertical Border
+window.active.button.pressed.bg.color.splitTo: #065672
+window.active.button.pressed.bg.color: #065672
+window.active.button.pressed.bg.colorTo: #043c50
+window.active.button.pressed.bg.colorTo.splitTo: #0b6f90
+window.active.button.pressed.bg.border.color: #0b0b0b
+window.active.button.disabled.bg: Flat Gradient SplitVertical Border
+window.active.button.disabled.bg.color.splitTo: #404040
+window.active.button.disabled.bg.color: #2a2a2a
+window.active.button.disabled.bg.colorTo: #101010
+window.active.button.disabled.bg.colorTo.splitTo: #202020
+window.active.button.disabled.bg.border.color: #0b0b0b
+window.active.button.close.unpressed.bg: Flat Gradient SplitVertical Border
+window.active.button.close.unpressed.bg.color.splitTo: #b03040
+window.active.button.close.unpressed.bg.color: #8c1c2a
+window.active.button.close.unpressed.bg.colorTo: #6a0a16
+window.active.button.close.unpressed.bg.colorTo.splitTo: #a81c2c
+window.active.button.close.unpressed.bg.border.color: #0b0b0b
+window.active.button.close.hover.bg: Flat Gradient SplitVertical Border
+window.active.button.close.hover.bg.color.splitTo: #ff6070
+window.active.button.close.hover.bg.color: #e03044
+window.active.button.close.hover.bg.colorTo: #c01428
+window.active.button.close.hover.bg.colorTo.splitTo: #f03a50
+window.active.button.close.hover.bg.border.color: #0b0b0b
+window.active.button.close.pressed.bg: Flat Gradient SplitVertical Border
+window.active.button.close.pressed.bg.color.splitTo: #6a0a16
+window.active.button.close.pressed.bg.color: #6a0a16
+window.active.button.close.pressed.bg.colorTo: #4a0610
+window.active.button.close.pressed.bg.colorTo.splitTo: #80101e
+window.active.button.close.pressed.bg.border.color: #0b0b0b
+window.active.button.unpressed.image.color: #ffffff
+window.active.button.hover.image.color: #ffffff
+window.active.button.pressed.image.color: #ffffff
+window.active.button.toggled.image.color: #ffffff
+window.active.button.disabled.image.color: #606060
+
+! Przyciski nieaktywnego okna
+window.inactive.button.unpressed.bg: Flat Gradient SplitVertical Border
+window.inactive.button.unpressed.bg.color.splitTo: #505050
+window.inactive.button.unpressed.bg.color: #383838
+window.inactive.button.unpressed.bg.colorTo: #101010
+window.inactive.button.unpressed.bg.colorTo.splitTo: #1c1c1c
+window.inactive.button.unpressed.bg.border.color: #0b0b0b
+window.inactive.button.disabled.bg: Flat Gradient SplitVertical Border
+window.inactive.button.disabled.bg.color.splitTo: #505050
+window.inactive.button.disabled.bg.color: #383838
+window.inactive.button.disabled.bg.colorTo: #101010
+window.inactive.button.disabled.bg.colorTo.splitTo: #1c1c1c
+window.inactive.button.disabled.bg.border.color: #0b0b0b
+window.inactive.button.toggled.bg: Flat Gradient SplitVertical Border
+window.inactive.button.toggled.bg.color.splitTo: #505050
+window.inactive.button.toggled.bg.color: #383838
+window.inactive.button.toggled.bg.colorTo: #101010
+window.inactive.button.toggled.bg.colorTo.splitTo: #1c1c1c
+window.inactive.button.toggled.bg.border.color: #0b0b0b
+window.inactive.button.hover.bg: Flat Gradient SplitVertical Border
+window.inactive.button.hover.bg.color.splitTo: #1f93b8
+window.inactive.button.hover.bg.color: #157a9c
+window.inactive.button.hover.bg.colorTo: #065672
+window.inactive.button.hover.bg.colorTo.splitTo: #0f91bc
+window.inactive.button.hover.bg.border.color: #0b0b0b
+window.inactive.button.pressed.bg: Flat Gradient SplitVertical Border
+window.inactive.button.pressed.bg.color.splitTo: #065672
+window.inactive.button.pressed.bg.color: #065672
+window.inactive.button.pressed.bg.colorTo: #043c50
+window.inactive.button.pressed.bg.colorTo.splitTo: #0b6f90
+window.inactive.button.pressed.bg.border.color: #0b0b0b
+window.inactive.button.unpressed.image.color: #8a8a8a
+window.inactive.button.hover.image.color: #ffffff
+window.inactive.button.pressed.image.color: #ffffff
+window.inactive.button.toggled.image.color: #ffffff
+window.inactive.button.disabled.image.color: #606060
+
+! Menu
+menu.border.width: 1
+menu.border.color: #1f8eb0
+menu.overlap.x: 0
+menu.separator.color: #404040
+menu.title.bg: Flat Gradient SplitVertical
+menu.title.bg.color.splitTo: #565656
+menu.title.bg.color: #202020
+menu.title.bg.colorTo: #000000
+menu.title.bg.colorTo.splitTo: #0f91bc
+menu.title.text.color: #65d0f0
+menu.title.text.justify: center
+menu.items.bg: Flat Solid
+menu.items.bg.color: #252525
+menu.items.text.color: #65d0f0
+menu.items.disabled.text.color: #427280
+menu.items.active.bg: Flat Gradient SplitVertical Border
+menu.items.active.bg.border.color: #3eb0d3
+menu.items.active.bg.color.splitTo: #18b8f0
+menu.items.active.bg.color: #1093c0
+menu.items.active.bg.colorTo: #0c6f92
+menu.items.active.bg.colorTo.splitTo: #11a8dc
+menu.items.active.text.color: #060a0f
+
+! Alt+Tab i okienka
+osd.border.width: 1
+osd.border.color: #1f8eb0
+osd.bg: Flat Solid
+osd.bg.color: #252525
+osd.label.bg: Parentrelative
+osd.label.text.color: #65d0f0
+osd.hilight.bg: Flat Solid
+osd.hilight.bg.color: #18b8f0
+osd.unhilight.bg: Flat Solid
+osd.unhilight.bg.color: #165872
