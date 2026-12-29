@@ -49,6 +49,11 @@ Licence: GPL-3.0 (the `GPL` and `LICENSE` files).
 ![GTK3: gtk3-widget-factory](https://zupixui.github.io/DarkCyan/screenshots/gtk3.png)
 *gtk3-widget-factory, page 1 – a window that draws its own title bar (CSD) gets the same frame as Marco.*
 
+### Smooth buttons
+![Buttons fading under the pointer](https://zupixui.github.io/DarkCyan/screenshots/buttons.webp)
+*Buttons fade under the pointer (200 ms) in GTK3, GTK4 and libadwaita header bars – since 0.17.0.
+Slow motion and a comparison with the previous version: [zupixui.github.io/DarkCyan](https://zupixui.github.io/DarkCyan/#v0170).*
+
 ### GTK4
 ![GTK4: gtk4-widget-factory](https://zupixui.github.io/DarkCyan/screenshots/gtk4.png)
 *gtk4-widget-factory, page 1.*
@@ -278,6 +283,11 @@ Licencja: GPL-3.0 (pliki `GPL` i `LICENSE`).
 ### GTK3
 ![GTK3: gtk3-widget-factory](https://zupixui.github.io/DarkCyan/screenshots/gtk3.png)
 *gtk3-widget-factory, strona 1 – okno rysujące własny pasek (CSD) dostaje tę samą ramkę co Marco.*
+
+### Płynne przyciski
+![Przyciski przenikające pod kursorem](https://zupixui.github.io/DarkCyan/screenshots/buttons.webp)
+*Przyciski przenikają pod kursorem (200 ms) w GTK3, GTK4 i pasku programów libadwaity – od 0.17.0.
+Zwolnione tempo i porównanie z poprzednią wersją: [zupixui.github.io/DarkCyan/pl](https://zupixui.github.io/DarkCyan/pl/#v0170).*
 
 ### GTK4
 ![GTK4: gtk4-widget-factory](https://zupixui.github.io/DarkCyan/screenshots/gtk4.png)
